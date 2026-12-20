@@ -1,0 +1,4842 @@
+{
+ "chorales": [
+  {
+   "riemenschneider": 1,
+   "bwv": "269",
+   "title": "Aus meines Herzens Grunde",
+   "key": "G:major",
+   "text": [
+    "Aus mei- nes Her- _ zens Grun- _ _ de sag' ich dir Lob und Dank, o Gott _ in dei- _ nem Thron, dir zu Lob, Preis und Eh- ren durch Chri- stum, un- sern Her- _ _ ren, dein' ein- ge- bor- nen Sohn.",
+    "in die- ser Mor- _ gen- stun- _ _ de, dar- zu mein Le- be- lang,"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 2,
+   "bwv": "347",
+   "title": "Ich dank’ dir, lieber Herre",
+   "key": "A:major",
+   "text": [
+    "Ich dank' dir, lie- ber Her- _ re, dass du mich hast _ _ _ be- wahrt mit Fin- ster- niss um- fan- _ _ gen, da- zu in gro- sser Noth, da- raus ich bin ent- gan- _ _ gen, halfst du mir Her- _ _ _ _ _ _ re Gott!",
+    "in die- ser Nacht Ge- fäh- _ re, da- rin ich lag _ _ _ so hart"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 3,
+   "bwv": "153.1",
+   "title": "Ach Gott, vom Himmel sieh’ darein",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Ach Gott, vom Him- mel sieh _ da- rein und lass dich dess er- _ _ bar- _ men, dein Wort _ man lässt nicht _ ha- ben wahr, der Glaub' _ ist auch ver- _ lo- schen gar bei al- len Men- schen- kin- _ dern.",
+    "wie we- nig sind der Heil'- _ gen dein, ver- las- sen sind wir _ _ Ar- _ men:"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 4,
+   "bwv": "86.6",
+   "title": "Es ist das Heil uns kommen her",
+   "key": "E:major",
+   "text": [
+    "Es ist das Heil uns kom- men her von Gnad und _ lau- ter Gü- _ te, Der Glaub' sieht Je- sum Chri- _ stum an, der hat g'nug für uns _ all' ge- than, er ist der Mitt- ler wor- _ den.",
+    "die Werk', die hel- fen nim- mer- mehr, sie mö- gen _ nicht be- hü- _ ten."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 5,
+   "bwv": "267",
+   "title": "An Wasserflüssen Babylon",
+   "key": "G:major",
+   "text": [
+    "1._An Was- ser- _ flüs- _ sen Ba- _ by- lon, da sa- ssen wir mit _ Schmer- _ _ zen, Wir hing- en auf _ mit schwe- rem Muth die _ Har- fen und die Or- geln gut an _ ih- re Bäum' _ der Wei- den, die drin- nen sind in ih- rem Land; da muss- ten wir viel _ Schmach und Schand' täg- lich von ih- _ _ nen _ lei- _ _ _ den.",
+    "als wir ge- _ dach- _ ten an _ Zi- on, da wein- ten wir von _ Her- _ _ zen.",
+    "2._Ein Lämm- lein _ geht _ und trägt _ die Schuld der Welt und ih- rer _ Kin- _ _ der; Es geht da- hin, _ wird matt und krank, er- _ giebt sich auf die Wür- ge- bank, ver- _ zeiht sich al- _ ler Freu- den; es nim- met an Schmach, Hohn und Spott, Angst, Wun- den, Strie- men, _ Kreuz und Tod, und spricht: Ich will _ _ gern _ lei- _ _ _ den.",
+    "es geht und _ bü- _ sset in _ Ge- duld die Sün- den al- ler _ Sün- _ _ der."
+   ],
+   "repeats": [
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 6,
+   "bwv": "281",
+   "title": "Christus, der ist mein Leben",
+   "key": "F:major"
+  },
+  {
+   "riemenschneider": 7,
+   "bwv": "17.7",
+   "title": "Nun lob’, mein’ Seel’, den Herren",
+   "key": "A:major",
+   "text": [
+    "Nun lob', mein' Seel', den Her- _ ren, was in _ mir ist, den Na- men sein, hat dir _ dein' Sünd' ver- ge- _ ben und heilt _ dein' Schwach- heit gross, er- rett' dein ar- mes Le- _ _ ben, nimmt dich in sei- _ nen Schoss, mit rei- chem Trost be- schüt- tet, ver- jüngt _ dem Ad- ler gleich, der Kön'g schafft recht, be- hü- _ tet, die lei- _ den in _ _ _ sei- nem Reich.",
+    "sein' Wohl- that thut er meh- _ ren, ver- giss _ es nicht, o Her- ze mein,"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 8,
+   "bwv": "40.8",
+   "title": "Freuet euch, ihr Christen alle",
+   "key": "F:minor",
+   "text": [
+    "Freu- et euch, ihr Chri- sten al- le, freu- e sich wer im- mer kann! Gott hat viel an uns ge- than. Freu- et euch mit gros- sem Schal- le, dass er uns aus To- des Macht durch sein Ster- ben frei ge- macht. Freu- de, Freu- de ü- ber Freu- de! Chri- stus weh- ret al- lem Lei- de. Won- ne, Won- ne ü- ber Won- ne! er ist die Ge- na- den- son- ne."
+   ]
+  },
+  {
+   "riemenschneider": 9,
+   "bwv": "248.12-2",
+   "title": "Ermuntre dich, mein schwacher Geist",
+   "key": "G:major",
+   "text": [
+    "1._Er- mun- tre dich _ mein schwa- cher Geist, und tra- ge gross' Ver- lan- gen, Dies ist die Nacht, da- rin _ es kam, und mensch- lich We- _ sen an sich nahm, da- durch die Welt mit Treu- en als sei- ne Bräut zu _ frei- en.",
+    "ein klei- nes Kind, _ das Va- ter heisst, mit Freu- den zu em- pfan- gen:",
+    "2._Du Le- bens- fürst, _ Herr Je- su Christ, der du bist auf- ge- nom- men wie soll ich dei- nen gro- _ ssen Sieg, den du durch ei- _ nen schwe- ren krieg er- wor- ben hast, recht prei- sen, und dir g'nug Ehr' er- _ wei- sen?",
+    "gen Him- mel, da _ dein Va- ter ist und die Ge- mein' der From- men:"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 10,
+   "bwv": "38.6",
+   "title": "Aus tiefer Not schrei’ ich zu dir",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Aus tie- fer Noth schrei _ ich zu dir, Herr Gott er- höhr' _ mein Ru- _ fen! Denn so du willst das se- _ hen an, was Sünd und Un- recht ist ge- than, wer kann Herr vor dir blei- _ ben.",
+    "Dein gnä- dig Ohr'n neig' _ her zu mir und mei- ner Bitt _ sie öff- _ ne."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 12,
+   "bwv": "65.2",
+   "title": "Puer natus in Bethlehem",
+   "key": "A:minor",
+   "text": [
+    "Ein Kind ge- born zu Beth- _ le- hem, Beth- _ _ le- hem, des freu- et sich Je- ru- _ sa- lem. Al- le- lu- ja, Al- le- _ _ lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 13,
+   "bwv": "33.6",
+   "title": "Allein zu dir, Herr Jesu Christ",
+   "key": "A:minor",
+   "text": [
+    "Al- lein zu _ dir, _ Herr Je- _ su Christ, mein Hoff- nung steht _ auf Er- _ _ _ _ _ _ _ den. Von An- _ be- ginn _ ist Nichts er- kor'n, auf Er- _ den ist _ kein Mensch ge- bor'n, der mir aus Nö- then hel- _ fen kann, ich ruf' _ dich an, zu dem ich mein _ _ _ Ver- trau- en han.",
+    "Ich weiss, dass _ du _ mein Trö- _ ster bist, kein Trost mag mir _ sonst wer- _ _ _ _ _ _ _ den."
+   ],
+   "repeats": [
+    [
+     0,
+     25
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 14,
+   "bwv": "184.5",
+   "title": "O Herre Gott, dein göttlich Wort",
+   "key": "D:major",
+   "text": [
+    "O Her- re Gott, dein gött- lich Wort ist lang _ _ ver- dun- kelt _ blie- _ _ ben, und an- de- re A- po- stel mehr, aus dein- em gött- li- chen Mun- de: Dass dank'n wir dir mit Fleiss, dass wir er- le- bet hab'n die _ Stun- _ _ de.",
+    "bis durch dein Gnad' uns ist ge- sagt, was Pau- _ _ lus hat ge- _ schrie- _ _ ben,"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 15,
+   "bwv": "277",
+   "title": "Christ lag in Todesbanden",
+   "key": "D:minor",
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 16,
+   "bwv": "311",
+   "title": "Es woll’ uns Gott genädig sein",
+   "key": "F#:phrygian",
+   "key_music21": "B:minor",
+   "text": [
+    "Es woll' uns Gott ge- _ nä- _ _ dig sein und sei- nen Se- gen ge- _ _ _ _ ben; das wir er- ken- nen sei- ne Werk' und, was ihn liebt, auf _ Er _ den, und Je- _ sus _ Chri- stus Heil und Stärk' be- kannt den Hei- _ den wer- _ den und sie zu Gott _ be- _ keh- _ ren.",
+    "sein Ant- litz uns mit _ hel- _ _ lem Schein er- leucht' zum ew'- gen Le- _ _ _ _ ben,"
+   ],
+   "repeats": [
+    [
+     0,
+     21
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 17,
+   "bwv": "145.5",
+   "title": "Erschienen ist der herrliche Tag",
+   "key": "F#:dorian",
+   "key_music21": "F#:minor",
+   "text": [
+    "Er- schie- nen ist der herr- _ lich' Tag, dran _ sich Nie- mand gnug' freuen mag; Christ, un- _ ser Herr, _ heut tri- um- phiert, all' sein' Feind er ge- fan- gen führt. Al- le- lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 18,
+   "bwv": "318",
+   "title": "Gottes Sohn ist kommen",
+   "key": "G:major",
+   "text": [
+    "Got- tes _ Sohn ist kom- _ men uns Al- len zu From- _ men hie auf die- se Er- _ den in ar- men Ge- bär- _ _ _ den, dass er _ uns von Sün- _ de frei- e und ent- bin- _ de."
+   ]
+  },
+  {
+   "riemenschneider": 19,
+   "bwv": "351",
+   "title": "Ich hab’ mein’ Sach’ Gott heimgestellt",
+   "key": "G:minor",
+   "text": [
+    "Ich hab' mein' Sach' Gott heim- ge- stellt, er mach's mit mir, wie's ihm ge- fällt, soll ich all hier noch län- ger leb'n, nicht wi- der- streb'n- sei'm Will'n thu ich mich ganz er- geb'n"
+   ]
+  },
+  {
+   "riemenschneider": 20,
+   "bwv": "302",
+   "title": "Ein’ feste Burg ist unser Gott",
+   "key": "D:major",
+   "text": [
+    "Ein' fe- ste Burg _ ist un- _ ser Gott, ein' gu- te Wehr und Waf- _ _ fen. Der alt' _ bö- se Feind, mit Ernst er's jetzt meint, gross Macht und viel List sein grau- sam' Rüst- _ zeug ist, auf Erd'n ist nicht sein's _ Glei- _ _ chen.",
+    "Er hilft uns frei _ aus al- _ ler Noth, die uns jetzt hat be- trof- _ _ fen."
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 21,
+   "bwv": "153.5",
+   "title": "Herzlich tut mich verlangen",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Herz- lich thut mich ver- lan- ben nach ei- nem sel- gen End, Ich hab' Lust ab- zu- schei- den von die- ser ar- gen Welt, sehn' mich _ nach ew'- gen Freu- den, o Je- su, komm nur bald.",
+    "weil ich hier bin um- fan- gen mit Trüb- sal und E- lend."
+   ],
+   "repeats": [
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 22,
+   "bwv": "180.7",
+   "title": "Schmücke dich, o liebe Seele",
+   "key": "F:major",
+   "text": [
+    "Schmü- cke dich, o lie- _ be See- le, lass die dunk- le _ Sün- _ den- höh- le; denn der _ Herr voll Heil _ und _ Gna- den will dich _ jetzt zu Ga- _ ste _ la- den: Der den Him- mel kann _ ver- _ wal- ten, will jetzt Her- berg _ in _ dir hal- ten.",
+    "komm an's hel- le Licht _ ge- gan- gen, fan- ge herr- lich _ an _ zu pran- gen;"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 23,
+   "bwv": "28.6",
+   "title": "Zeuch ein zu deinen Toren",
+   "key": "A:minor",
+   "text": [
+    "Zeuch ein zu dein- en Tor- _ en, sei mein- es Herz- ens Gaste, o hoch- ge- lieb- ter Geist des Vat- ers und des Sohn- _ es. mit bie- den gleich- es Thron- _ es, mit bei- _ den gleich ge- preist.",
+    "der Du, da ich ge- bor- _ en, mich neu ge- bor- en hast,",
+    "Helft mir Gott's Gü- te prei- _ sen, ihr lie- ben Kin- der- lein, vor- nehm- lich zu der Zeit, da sich das Jahr thut en- _ den, die Sonn' sich zu uns wen- _ den, das neu' _ Jahr ist nicht weit.",
+    "mit G'sang und an- dern Wei- _ sen ihm all- zeit dank- bar sein;"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 24,
+   "bwv": "415",
+   "title": "Valet will ich dir geben",
+   "key": "D:major",
+   "text": [
+    "Va- let will ich dir ge- ben, du ar- ge, fal- sche Welt, Im _ Him- mel ist gut woh- _ _ nen, hin- auf steht mein Be- gier da wird _ Gott e- wig loh- _ _ nen dem, der ihm dient all- hier.",
+    "dein sünd- lich bö- ses Le- ben durch- aus mir nicht ge- fällt."
+   ],
+   "repeats": [
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 25,
+   "bwv": "148.6",
+   "title": "Wo soll ich fliehen hin",
+   "key": "F#:minor",
+   "text": [
+    "Wo soll ich flie- hen hin weil ich be- schwe- ret bin mit vie- len gros- sen Sün- den? Wo kann ich Ret- tung _ fin- _ _ den? Wann al- le Welt her- kä- me, mein Angst sie nicht weg- _ neh- me."
+   ]
+  },
+  {
+   "riemenschneider": 26,
+   "bwv": "20.11",
+   "title": "O Ewigkeit, du Donnerwort",
+   "key": "F:major",
+   "text": [
+    "O _ E- wig- keit, du Don- ner- wort! O _ Schwert, das durch die See- le bohrt! O An- fang son- der En- de! Denn wird sich en- den die- se Pein, wenn Gott nicht mehr wird e- wig sein.",
+    "O _ E- wig- keit, Zeit oh- ne Zeit! Ich _ weiss vor gro- sser Trau- rig- keit nicht, wo ich mich hin- wen- de."
+   ],
+   "repeats": [
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 27,
+   "bwv": "308",
+   "title": "Es spricht der Unweisen Mund",
+   "key": "B-:major",
+   "text": [
+    "Es spricht der _ Un- wei- sen Mund wohl: Den rech- ten Gott wir mei- _ _ nen; Ihr We- sen ist _ ver- der- bet zwar, für Gott ist es ein Gräu- el gar; es thut Ihr'- Kei- _ ner kein _ _ Gut.",
+    "doch ist ihr _ Herz Un- glau- bens voll, mit That sie ihn ver- nei- _ _ nen."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 28,
+   "bwv": "36.8-2",
+   "title": "Nun komm, der Heiden Heiland",
+   "key": "B:minor",
+   "text": [
+    "Nun komm, der Hei- den _ Hei- land, der _ Jung- frau- en Kind er- kannt, des sich wun- _ dert al- _ le Welt, Gott solch' Ge- burt ihm _ be- stellt."
+   ]
+  },
+  {
+   "riemenschneider": 29,
+   "bwv": "32.6",
+   "title": "Freu’ dich sehr, o meine Seele",
+   "key": "G:major",
+   "text": [
+    "Freu dich sehr, o mei- ne See- le, und ver- giss all Noth und Qual, Sei- ne Freud und Herr- lich- keit sollst du sehn' in E- wig- keit, mit den Eng- eln _ ju- bi- lier- en, e- _ wig, e- wig tri- um- phie- ren.",
+    "weil dich nun Chris- tus, dein Her- re, ruft aus die- sem Jam- mer- thal."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 30,
+   "bwv": "363",
+   "title": "Jesus Christus, unser Heiland",
+   "key": "E:minor",
+   "text": [
+    "Je- sus Chri- _ _ stus, _ un- ser Hei- _ land, der von uns den Got- tes- zorn _ _ _ wandt, durch das bit- ter Lei- _ _ den sein half er uns _ aus _ der _ Höl- _ len- _ pein."
+   ]
+  },
+  {
+   "riemenschneider": 31,
+   "bwv": "256",
+   "title": "Ach lieben Christen, seid getrost",
+   "key": "A:minor",
+   "text": [
+    "Ach lie- ben _ Chri- _ sten, seid _ _ ge- trost; wie thut ihr _ so ver- _ za- gen? die Straf' wir wohl _ ver- die- net han solch' muss be- _ ken- nen Je- _ _ der- mann; Nie- mand darf _ sich aus- _ schlie- ssen.",
+    "Weil uns der _ Herr _ heim- su- _ _ chen thut? lasst uns von _ Her- zen _ sa- gen:"
+   ],
+   "repeats": [
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 32,
+   "bwv": "386",
+   "title": "Nun danket alle Gott",
+   "key": "A:major",
+   "text": [
+    "Nun dan- ket al- le Gott mit Her- zen, Mund und _ Hän- den, der uns von Mut- ter- leib und Kin- _ des- bei- nen an un- zäh- lig viel zu gut, und noch jetz- _ und ge- than.",
+    "der gro- sse Din- ge thut an uns und al- len _ En- den;"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 33,
+   "bwv": "330",
+   "title": "Herr, ich habe mißgehandelt",
+   "key": "A:minor",
+   "text": [
+    "Herr, ich _ ha- be miss- _ _ ge- _ han- delt, ja mich drückt der Sün- den Last; und jetzt wollt' ich gern aus Schre- cken mich vor dei- nem Zorn ver- _ ste- cken.",
+    "ich bin _ nicht den Weg _ _ ge- _ wan- delt, den du mir ge- zei- get hast,"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 34,
+   "bwv": "305",
+   "title": "Erbarm’ dich mein, o Herre Gott",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Er- barm' dich mein, o Her- re Gott, nach dei- ner gross'n Barm- her- zig- keit, Al- lein ich dir ge- sün- digt hab, das ist wi- der mich ste- _ tig- lich; das Bös' vor dir _ nicht mag be- stahn, du bleibst _ ge- recht, ob man ur- thei- le dich.",
+    "wasch' ab, mach' rein mein' Mis- se- that, ich kenn' mein' Sünd' und ist mir leid."
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 35,
+   "bwv": "248.53-5",
+   "title": "Gott des Himmels und der Erden",
+   "key": "A:major",
+   "text": [
+    "Gott des Him- _ mels und der Er- den, Va- ter, Sohn und Heil'- _ ger Geist, Des- sen star- ke Hand die _ Welt _ _ und was drin- nen ist, _ _ er- _ hält.",
+    "der es Tag _ und Nacht lässt wer- den, Sonn' und Mond uns schei- _ nen heisst,"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 36,
+   "bwv": "385",
+   "title": "Nun bitten wir den heiligen Geist",
+   "key": "A:major",
+   "text": [
+    "Nun bit- ten wir den hei- _ _ li- gen Geist um _ _ den rech- ten Glau- ben _ al- ler- meist, dass er uns be- hü- te an un- serm En- de, wenn wir heim _ fahr'n _ aus die- sem E- _ len- de. Ky- ri- e e- leis'."
+   ]
+  },
+  {
+   "riemenschneider": 37,
+   "bwv": "352",
+   "title": "Jesu, der du meine Seele",
+   "key": "A:minor",
+   "text": [
+    "Je- su, der du mei- ne _ See- le hast durch dei- nen bit- tern Tod kräf- tig- lich _ her- aus- ge- _ ris- sen und mich Sol- _ ches las- sen wis- sen durch dein an- ge- neh- mes Wort: sei doch itzt, _ o Gott, mein _ Hort.",
+    "aus des Teu- fels fin- strer _ Höh- le und der schwe- ren Sün- den- noth"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 38,
+   "bwv": "115.6",
+   "title": "Straf’ mich nicht in deinem Zorn",
+   "key": "G:major",
+   "text": [
+    "Straf mich nicht in dei- nem Zorn, gro- sser Gott, ver- scho- ne; Hat die Sünd dich ent- zündt, lass um Chri- _ sti wil- _ len dein- en Zorn sich stil- len.",
+    "Ach lass mich nicht sein ver- lorn, nach Ver- dienst nicht loh- ne."
+   ],
+   "repeats": [
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 39,
+   "bwv": "259",
+   "title": "Ach was soll ich Sünder machen",
+   "key": "E:minor",
+   "text": [
+    "Ach, was soll ich Sün- der ma- chen? Ach was soll ich fan- gen an, mein Ge- wis- sen klagt mich an, es be- gin- net auf- zu- wa- chen: dies is mei- ne Zu- ver- sicht, mei- nen Je- sum lass' ich nicht."
+   ]
+  },
+  {
+   "riemenschneider": 40,
+   "bwv": "255",
+   "title": "Ach Gott und Herr",
+   "key": "C:major",
+   "key_music21": "G:major",
+   "text": [
+    "Ach Gott und Herr, wie gross un schwer sind mein' be- gang- ne _ Sün- den Da ist Nie- mand, der hel- fen _ kann, in die- ser Welt _ zu _ fin- den."
+   ]
+  },
+  {
+   "riemenschneider": 41,
+   "bwv": "65.7",
+   "title": "Was mein Gott will, das g’scheh’ allzeit",
+   "key": "A:minor",
+   "text": [
+    "Was mein Gott will, das g'scheh' all- zeit, sein Will' der ist der be- _ _ ste; Er hilft aus Noth, der From- _ _ me Gott, und züch- ti- get mit Ma- ssen. Wer _ Gott ver- traut, fest auf ihn baut, den will er nicht ver- las- _ _ sen.",
+    "zu hel- fen den'n er ist be- reit, die an ihn glau- ben fe- _ _ ste."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 42,
+   "bwv": "67.7",
+   "title": "Du Friedefürst, Herr Jesu Christ",
+   "key": "A:major",
+   "text": [
+    "Du Frie- de- fürst, Herr Je- su Christ, wahr'r Mensch und wah- rer Gott, drum wir al- lein im Na- men dein zu dei- nem Va- _ _ _ ter schrei- en.",
+    "ein star- ker Noth- hel- fer du bist im Le- ben und im Tod:"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 44,
+   "bwv": "377",
+   "title": "Mach’s mit mir, Gott, nach deiner Güt’",
+   "key": "D:major",
+   "text": [
+    "Mach's _ mit mir, Gott, nach dei- ner Güt, hilf mir in mei- nem Lei- den, so nimm sie, Herr, in dei- ne Händ', ist Al- les gut, _ wenn gut das End'.",
+    "was _ ich dich bitt', ver- sag' mir nicht, wenn mei- ne Seel' will schei- den:"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 45,
+   "bwv": "108.6",
+   "title": "Kommt her zu mir, spricht Gottes Sohn",
+   "key": "B:minor",
+   "text": [
+    "Kommt her zu mir, spricht Got- _ tes Sohn, all _ die ihr seid _ be- schwe- ret nun, mit _ Sün- den hart be- la- _ _ _ _ _ den, ihr Jung- en, Alt- _ en, Frau und Mann, ich _ will euch ge- _ ben, was ich han, will hei- len eu- _ ren Scha- _ _ den."
+   ]
+  },
+  {
+   "riemenschneider": 47,
+   "bwv": "416",
+   "title": "Vater unser im Himmelreich",
+   "key": "D:minor",
+   "text": [
+    "Va- ter un- ser im Him- mel- reich, der du uns al- le hei- ssest gleich Brü- _ der sein _ und dich ru- fen an, und willst das Be- ten von uns ha'n, gib, dass nicht bet' al- lein der Mund, hilf, dass es _ geh' aus Her- zens Grund."
+   ]
+  },
+  {
+   "riemenschneider": 48,
+   "bwv": "26.6",
+   "title": "Ach wie nichtig, ach wie flüchtig",
+   "key": "A:minor",
+   "text": [
+    "Ach wie flüch- tig, ach wie nich- tig ist der Men- schen Le- _ ben! Wie ein Ne- bel bald ent- ste- het und auch wie- der bald ver- ge- het, so ist un- ser _ Le- ben se- het."
+   ]
+  },
+  {
+   "riemenschneider": 49,
+   "bwv": "382",
+   "title": "Mit Fried’ und Freud’ ich fahr’ dahin",
+   "key": "D:dorian",
+   "key_music21": "D:minor",
+   "text": [
+    "Mit Fried' und Freud' ich fahr' da- hin in Got- tes Wil- le, ge- trost ist mir mein Herz _ und Sinn, sanft _ und stil- _ _ le. Wie Gott mir ver- hei- _ ssen hat, der Tod _ ist mein Schlaf wor- _ _ den."
+   ]
+  },
+  {
+   "riemenschneider": 50,
+   "bwv": "244.37",
+   "title": "In allen meinen Taten",
+   "key": "F:major",
+   "text": [
+    "In al- len mei- _ nen Ta- ten lass _ ich den Höch- sten _ ra- ten, der al- les kann _ _ und _ hat; er muss zu al- _ len Ding- en, soll's _ an- ders wohl ge- _ ling- en, mir sel- ber ge- ben _ _ Rat und Tat."
+   ]
+  },
+  {
+   "riemenschneider": 52,
+   "bwv": "429",
+   "title": "Wenn mein Stündlein vorhanden ist",
+   "key": "A:major",
+   "text": [
+    "Wenn mein Stünd- lein vor- han- den _ ist und _ ich soll _ fahr'n _ mein' Stra- sse, so g'leit du mich, Herr _ Je- su Christ, mit _ Hülf' mich nicht _ ver- las- se; mein' Seel' an mei- nem _ letz- ten End' be- fehl' ich, Herr, in dei- _ ne Händ', du wirst sie wohl be- _ wah- _ _ ren."
+   ]
+  },
+  {
+   "riemenschneider": 53,
+   "bwv": "122.6",
+   "title": "Das neugeborne Kindelein",
+   "key": "G:minor",
+   "text": [
+    "Das neu- ge- bor- _ ne Kin- _ de- lein, das herz- ge- lieb- te Je- su- lein, bringt a- ber- mal _ _ ein neu- es Jahr der aus- er- wähl- _ ten Chri- _ sten- schaar."
+   ]
+  },
+  {
+   "riemenschneider": 54,
+   "bwv": "151.5",
+   "title": "Lobt Gott, ihr Christen, allzugleich",
+   "key": "G:major",
+   "text": [
+    "Lobt Gott, ihr Chris- ten all- zu- _ gleich, in sei- _ nem höch- sten Thron, der heut' auf schleusst sein Him- mel- _ _ reich und schenkt uns sei- nen Sohn, _ _ _ _ und schenkt uns _ sei- nen Sohn."
+   ]
+  },
+  {
+   "riemenschneider": 55,
+   "bwv": "110.7",
+   "title": "Wir Christenleut’",
+   "key": "B:minor",
+   "text": [
+    "Wir _ Chri- sten- leut'; Wir _ Chri- sten- leut'; hab'n jetz- und Freud', weil uns zu Trost ist Chri- stus Mensch ge- bo- ren; hat uns er- löst, wer sich des tröst't und gläu- bet fest, soll nicht wer- den ver- lo ren."
+   ]
+  },
+  {
+   "riemenschneider": 56,
+   "bwv": "121.6",
+   "title": "Christum wir sollen loben schon",
+   "key": "F#:phrygian",
+   "key_music21": "B:minor",
+   "text": [
+    "Christ- _ _ tum wir sol- _ len lob- en schon, Der rei- _ nen Magd' Ma- _ ri _ en Sohn, So _ _ weit die lie- _ _ _ be _ Son- _ _ _ ne leucht't und _ an al- _ ler _ Welt _ _ En- _ _ _ _ de reicht."
+   ]
+  },
+  {
+   "riemenschneider": 57,
+   "bwv": "404",
+   "title": "O Traurigkeit, o Herzeleid",
+   "key": "A:minor",
+   "text": [
+    "O Trau- _ rig- keit, o Her- ze- leid! ist das nicht zu be- _ klag- en? Gott des Vat- ers ein- ig Kind, wird ins Grab ge- _ tra- gen."
+   ]
+  },
+  {
+   "riemenschneider": 58,
+   "bwv": "174.5",
+   "title": "Herzlich lieb hab’ ich dich, o Herr",
+   "key": "D:major",
+   "key_music21": "B:minor",
+   "text": [
+    "Herz- lich lieb hab' ich _ dich, o Herr, ich bitt': woll'st sein von _ mir nicht fern mit dei- ner Hilf' _ und Gna- _ _ den. Herr, wenn mir gleich mein _ Herz zer- bricht, so bist du doch mein' _ Zu- ver- sicht, mein Heil _ und mei- _ nes Herz- ens Trost, der mich durch sein Blut hat er- löst. Herr Je- su Christ. mein Gott _ und Herr, _ mein Gott und Herr, in Schan- den lass mich nim- mer- mehr.",
+    "Die gan- ze Welt er- _ freut mich nicht, nach Himm'l und Er- de _ frag' ich nicht, wenn ich dich nur _ kann ha- _ _ ben."
+   ],
+   "repeats": [
+    [
+     0,
+     27
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 59,
+   "bwv": "245.3",
+   "title": "Herzliebster Jesu, was hast du verbrochen",
+   "key": "G:minor",
+   "text": [
+    "Herz- lieb- ster Je- su, was hast du ver- bro- _ chen, dass man ein solch _ hart Ur- theil hat ge- _ sproch- en? Was ist die Schul- din _ was für Mi- sse- tha- ten bist du ge- _ ra- then?"
+   ]
+  },
+  {
+   "riemenschneider": 60,
+   "bwv": "133.6",
+   "title": "Ich freue mich in dir",
+   "key": "D:major",
+   "text": [
+    "Ich _ freu- e mich in _ dir und hei- sse dich will _ kom- men, mein _ Brü- der- _ lein zu sein. Ach, wie ein sü- sser Ton! Wie freund- lich sieht er _ aus, der hol- _ de Got- tes- sohn.",
+    "mein _ lieb- stes Je- su- _ lein; du hast dir vor- ge- _ nom- men"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 61,
+   "bwv": "159.5",
+   "title": "Jesu Leiden, Pein und Tod",
+   "key": "E-:major",
+   "text": [
+    "Je- su Lei- den, Pein und Tod, Je- su tie- fe _ Wun- den, ha- ben Men- schen, die nur Koth, heil- sam- lich ver- bun- den. Men- schen, schafft die Sün- de ab, wir sind Chri- _ sten wor- _ den, sol- len kom- men aus dem Grab in _ der En- gel _ Or- den."
+   ]
+  },
+  {
+   "riemenschneider": 62,
+   "bwv": "197.10",
+   "title": "Wer nur den lieben Gott läßt walten",
+   "key": "B:minor",
+   "text": [
+    "Wer nur den lie- ben Gott lässt _ wal- ten und hof- fet auf ihn al- le- zeit, Wer Gott, dem Al- ler- höch- sten, traut, der hat auf kei- nen _ Sand ge- baut.",
+    "den wird er wun- der- bar er- _ hal- ten in al- lem Kreuz und Trau- rig- keit."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 63,
+   "bwv": "245.11",
+   "title": "Nun ruhen alle Wälder",
+   "key": "A:major",
+   "text": [
+    "Nun ru- hen al- _ le Wäl- der, Vieh, _ Mensch- en, Städt' und _ Fel- der, es schläft die gan- _ _ ze _ Welt; ihr a- ber mei- _ ne Sin- nen, auf, _ auf! ihr sollt be- gin- nen, was eu- rem Schö- _ pfer _ wohl- ge- fällt."
+   ]
+  },
+  {
+   "riemenschneider": 64,
+   "bwv": "194.6",
+   "title": "Freu’ dich sehr, o meine Seele",
+   "key": "B-:major",
+   "text": [
+    "1._Freu' dich sehr, o mei- ne See- le und ver- giss all Noth und Qual, Sei- ne Freud' und Herr- lich- keit sollst du seh'n in E- wig- keit, mit _ den Eng- eln ju- bi- lie- ren, e- wig, e- wig tri- um- phie- ren.",
+    "weil dich nun Chri- stus, dein Her- re, ruft aus die- sem Jam- mer- thal.",
+    "2._Je- su, dei- ne tie- fen Wun- den, dei- ne Qual und bit- tern Tod, Wenn mir fällt was Ar- ges ein, lass mich den- ken dei- ner Pein, dass _ ich dei- ne Angst und Schmer- zen, wohl er- wäg' in mei- nem Her- zen.",
+    "lass mir ge- ben al- le Stun- den, Trost in Leib's und See- le- noth!"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 65,
+   "bwv": "144.3",
+   "title": "Was Gott tut, das ist wohlgetan",
+   "key": "G:major",
+   "text": [
+    "Was Gott thut, das ist wohl- ge- than, es bleibt ge- recht sein _ Wil- le; Er ist mein Gott, der in der Noth mich wohl weiss zu er- _ hal- ten: drum lass' ich ihn nur _ wal- ten.",
+    "wie er fängt mei- ne Sa- chen an, will ich ihm hal- ten _ stil- le."
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 66,
+   "bwv": "280",
+   "title": "Christ, unser Herr, zum Jordan kam",
+   "key": "A:minor",
+   "text": [
+    "Christ, _ un- ser Herr, zum Jor- dan _ kam nach sie- nes Va- ters Wil- _ len, da wollt' er stift- en uns ein Bad, zu wasch- en uns _ bon Sün- _ _ den, er säu- fen auch den bit- _ tern Tod durch _ sein selbs Blut _ und Wun- _ _ den. Es galt ein neu- es Le- _ ben.",
+    "von _ Sankt Jo- hann's die Teu- fe _ nahm, sein Werk und Amt zu 'rfül- _ len;"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 67,
+   "bwv": "39.7",
+   "title": "Freu’ dich sehr, o meine Seele",
+   "key": "B-:major",
+   "text": [
+    "Freu' dich sehr, o mei- ne See- le und ver- giss all Noth und Qual, Aus Trüb- sal und gro- ssem Leid sollst du fah- ren in die Freud, die _ kein Ohr je hat ge- hö- ret und in E- wig- keit auch wäh- ret.",
+    "weil dich nun Chri- stus, dein Her- re, ruft aus die- sem Jam- mer- thal."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 68,
+   "bwv": "431",
+   "title": "Wenn wir in höchsten Nöten sein",
+   "key": "F:major",
+   "text": [
+    "Wenn wir in höch- _ _ _ sten Nö- then sein und wis- sen nicht, wo aus und ein, und fin- den we- _ der Hülf' noch Rath, ob wir gleich sor- gen früh und spat."
+   ]
+  },
+  {
+   "riemenschneider": 69,
+   "bwv": "226.2",
+   "title": "Komm, heiliger Geist, Herre Gott",
+   "key": "B-:major",
+   "text": [
+    "Komm, hei- li- _ ger _ _ Geist, Her- re Gott, er- füll' mit dei- _ ner Gna- den Gut dei- ner _ Gläu- bi- _ gen _ Herz Muth _ und Sinn! Dein' brün- stig' Lie- _ be _ ent- zünd' in ihn'n! O _ Herr, durch dei- nes Lich- tes Glanz zu dem Glau- ben _ ver- sam- melt hast das Volk _ aus al- _ _ _ ler Welt _ Zun- gen; das sei dir, Herr, _ _ _ zu Lob' _ ge- sun- gen. Al- le- _ lu- ja, Al- _ _ le- lu- ja."
+   ]
+  },
+  {
+   "riemenschneider": 70,
+   "bwv": "322",
+   "title": "Gott sei gelobet und gebenedeiet",
+   "key": "G:major",
+   "text": [
+    "Gott sei ge- lo- bet und ge- be- ne- dei- et, der _ uns sel- _ ber hat ge- spei- set Ky- rie e- lei- _ _ _ _ son. Herr, durch dei- nen heil'- gen Leich- nam, der von dei- ner Mutt'r Ma- ri- a kam, und das hei- _ li- ge Blut hilf _ uns, Herr, aus al- ler Noth! Ky- rie e- lei- _ _ _ _ son!",
+    "mit sei- nem Flei- sche und mit sei- nem Blu- te; das _ gieb uns, _ Herr Gott, zu Gu- te!"
+   ],
+   "repeats": [
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 71,
+   "bwv": "177.5",
+   "title": "Ich ruf’ zu dir, Herr Jesu Christ",
+   "key": "G:minor",
+   "text": [
+    "Ich ruf' zu _ _ dir, _ Herr _ Je- _ su Christ, ich _ bitt' _ er- _ hör' mein _ Kla- gen, Den rech- ten _ Weg, _ o _ Herr, _ ich mein', den wol- lest du mir _ ge- ben, dir zu le- ben, mein'm Näch- sten nütz zu sein, dein Wort zu hal- _ ten _ e- _ ben.",
+    "ver- leih' mir _ _ Gnad' _ zu _ die- _ ser Frist, lass _ mich _ doch _ nicht ver- _ za- gen."
+   ],
+   "repeats": [
+    [
+     0,
+     23
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 72,
+   "bwv": "6.6",
+   "title": "Erhalt’ uns, Herr, bei deinem Wort",
+   "key": "G:minor",
+   "text": [
+    "Er- _ halt' uns, _ Herr, bei _ dei- nem Wort und steu- re dei- ner Fein- de Mord, die Je- sum _ Chri- _ stum, dei- _ nen Sohn, wol- len stür- zen von sei- nem Thron."
+   ]
+  },
+  {
+   "riemenschneider": 73,
+   "bwv": "334",
+   "title": "Herr Jesu Christ, du höchstes Gut",
+   "key": "G:minor",
+   "text": [
+    "Herr Je- su Christ, du höch- stes Gut, du Brunn- quell al- ler Gna- den, und in mir hab' _ der Pfei- le viel, die im Ge- wis- _ sen _ oh- ne Ziel mich ar- men Sün- _ _ der _ drü- cken.",
+    "sieh doch, wie ich in mei- nem Muth mit Schmer- zen bin be- la- den,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 74,
+   "bwv": "244.54",
+   "title": "O Haupt voll Blut und Wunden",
+   "key": "F:major",
+   "key_music21": "D:minor",
+   "text": [
+    "O Haupt voll Blut und Wun- den, voll Schmerz und vol- _ ler Hohn! O Haupt, _ sonst schön ge- zie- ret mit höch- ster Ehr _ und Zier. jetzt ab- _ er hoch schim- pfi- ret: ge- grü- sset seist du mir!",
+    "O Haupt, zu Spott ge- bun- den mit ei- ner Dor- _ nen- kron!"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 75,
+   "bwv": "291",
+   "title": "Das walt’ mein Gott",
+   "key": "D:minor",
+   "key_music21": "F:major",
+   "text": [
+    "Das walt' mein Gott Va- ter Sohn und heil'- ger Geist, der mich _ er- schaf- fen hat, mir _ Leib' und Seel' ge- ge- ben im Mut- ter- leib das Le- ben, ge- sund ohn' al- len Schad'."
+   ]
+  },
+  {
+   "riemenschneider": 76,
+   "bwv": "30.6",
+   "title": "Freu’ dich sehr, o meine Seele",
+   "key": "A:major",
+   "text": [
+    "Freu' dich sehr, o mei- ne Seel- le, und ver- giss all Noth und Qual, Sei- ne Freud' und Herr- lich- keit sollst du sehn' in E- wig- keit, mit _ den Eng- eln _ ju- bi- lie- ren, e- _ wig, e- wig tri- um- _ phie- ren.",
+    "weil dich nun Chris- tus, dein Her- re, ruft aus die- sem Jam- mer- thal."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 77,
+   "bwv": "248.46-5",
+   "title": "In dich hab’ ich gehoffet, Herr",
+   "key": "A:major",
+   "text": [
+    "In dich hab' ich ge- _ hof- _ _ _ fet, Herr, Hilf, dass ich nicht zu- schan- den werd', noch e- _ _ wig- lich _ zu _ Spot- te! Das bitt' ich _ dich, er- hal- te mich in dei- ner Treu', _ _ mein _ Got- te!"
+   ]
+  },
+  {
+   "riemenschneider": 78,
+   "bwv": "244.3",
+   "title": "Herzliebster Jesu, was hast du verbrochen",
+   "key": "B:minor",
+   "text": [
+    "Herz- lieb- ster Je- _ su, was hast du ver- bro- _ chen, dass man ein solch _ hart Ur- theil hat _ ge- sproch- en? Was ist die Schul- din _ was für Mi- sse- tha- ten bist du ge- _ ra- then?"
+   ]
+  },
+  {
+   "riemenschneider": 79,
+   "bwv": "342",
+   "title": "Heut’ triumphieret Gottes Sohn",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Heut' tri- um- phi- ret Got- tes Sohn, der von dem Tod _ er- stan- den schon, Hal- le- lu- ja, _ hal- le- _ lu- ja! mit gros- ser Pracht und Her- _ lich- keit, des dank'n wir ihm _ in E- wig- keit. Hal- le- lu- ja, hal- le- lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 80,
+   "bwv": "244.44",
+   "title": "O Haupt voll Blut und Wunden",
+   "key": "D:major",
+   "text": [
+    "O Haupt voll Blut und Wun- den, voll Schmerz und vol- _ ler Hohn! O Haupt, _ sonst schön ge- zie- ret mit höch- ster Ehr und Zier. jetzt ab- _ er hoch schim- pfi- ret: ge- grü- sset seist du mir!",
+    "O Haupt, zu Spott ge- bun- den mit ei- ner Dor- _ nen- kron!"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 81,
+   "bwv": "245.15",
+   "title": "Christus, der uns selig macht",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Chris- tus, der uns se- lig macht, kein Bös's hat be- gan- _ gen, der ward für uns in _ der Nacht als ein Dieb ge- fan- _ gen, ge- führt vor gott- lo- se Leut', und fälsch- lich ver- kla- _ get, ver- lacht, ver- höhnt und _ ver- speit, wie denn die Schrift sa- _ get."
+   ]
+  },
+  {
+   "riemenschneider": 82,
+   "bwv": "46.6",
+   "title": "O großer Gott von Macht",
+   "key": "D:phrygian",
+   "key_music21": "G:minor",
+   "text": [
+    "O Gro- sser Gott von _ Macht, und reich von Gü- tig- keit, willst du das gan- ze Land stra- fen _ mit Grim- mig- keit? Veil- leicht möch- ten noch From- me seyn, die rhä- ten nach dem Will- en dein; der woll- est _ du ver- scho- nen und nicht nach _ Werk- en lohn- en."
+   ]
+  },
+  {
+   "riemenschneider": 83,
+   "bwv": "245.14",
+   "title": "Jesu Leiden, Pein und Tod",
+   "key": "A:major",
+   "text": [
+    "Je- su Lei- den, Pein und Tod, Je- su tie- fe _ Wun- den, ha- ben Men- schen, die nur Koth, heil- sam- lich ver- _ _ bun- den. Men- _ schen, _ schafft die Sün- de ab, wir sind Chri- _ sten wor- _ den, sol- len kom- men aus dem _ Grab in der _ _ En- gel _ Or- den."
+   ]
+  },
+  {
+   "riemenschneider": 84,
+   "bwv": "197.5",
+   "title": "Nun bitten wir den heiligen Geist",
+   "key": "A:major",
+   "text": [
+    "Nun bit- ten wir den _ hei- _ _ li- gen Geist um _ _ den rech- ten Glau- _ ben _ al- ler- meist, dass er uns be- hü- te an un- _ serm En- _ de, wenn _ wir heim- _ _ _ fahr'n aus _ die- sem E- len- de. Ky- ri- e _ e- leis'."
+   ]
+  },
+  {
+   "riemenschneider": 85,
+   "bwv": "45.7",
+   "title": "O Gott, du frommer Gott",
+   "key": "E:major",
+   "text": [
+    "O Gott, du _ from- mer Gott, du Brunn- quell al- ler Ga- _ ben, ohn' den Nichts ist was ist, von dem wir Al- les ha- _ _ ben, ge- sun- den Leib gib mir, und dass in sol- chem Leib ein' un- ver- letz- te Seel' und rein Ge- _ wis- sen bleib'."
+   ]
+  },
+  {
+   "riemenschneider": 87,
+   "bwv": "56.5",
+   "title": "Du, o schönes Weltgebäude",
+   "key": "C:minor",
+   "text": [
+    "Du, o schö- nes Welt- ge- _ bäu- de, magst ge- fal- len _ wem du willst, De- nen, die den Him- mel has- _ sen, mich ver- langt nach dir al- lein, al- ler- schön- ster Je- su mein.",
+    "dei- ne schein bar- li- che _ Freu- de is mit lau- ter _ Angst um- hüllt. will ich ih- re Welt- lust las- _ sen;"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ],
+    [
+     17,
+     25
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 88,
+   "bwv": "28.6",
+   "title": "Helft mir Gott’s Güte preisen",
+   "same_as": 23,
+   "key": "A:minor",
+   "text": [
+    "Zeuch ein zu dein- en Tor- _ en, sei mein- es Herz- ens Gaste, o hoch- ge- lieb- ter Geist des Vat- ers und des Sohn- _ es. mit bie- den gleich- es Thron- _ es, mit bei- _ den gleich ge- preist.",
+    "der Du, da ich ge- bor- _ en, mich neu ge- bor- en hast,",
+    "Helft mir Gott's Gü- te prei- _ sen, ihr lie- ben Kin- der- lein, vor- nehm- lich zu der Zeit, da sich das Jahr thut en- _ den, die Sonn' sich zu uns wen- _ den, das neu' _ Jahr ist nicht weit.",
+    "mit G'sang und an- dern Wei- _ sen ihm all- zeit dank- bar sein;"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 89,
+   "bwv": "244.62",
+   "title": "O Haupt voll Blut und Wunden",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "O Haupt voll Blut und Wun- den, voll Schmerz und _ _ vol- ler _ Hohn! O Haupt, _ sonst schön ge- zie- ret mit höch- ster Ehr _ und Zier. jetzt ab- _ er hoch schim- pfi- ret: ge- grü- sset seist du mir!",
+    "O Haupt, zu Spott ge- bun- den mit ei- ner _ _ Dor- nen- _ kron!"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 90,
+   "bwv": "57.8",
+   "title": "Hast du denn, Jesu, dein Angesicht gänzlich verborgen",
+   "key": "B-:major",
+   "text": [
+    "Hast du denn, Je- su, dein An- ge- _ sicht _ gänz- lich ver- _ bor- gen, Wie hast _ du _ doch, Sü- sse- ster, mö- gen _ an- _ noch brin- gen die trau- ri- gen _ Sor- gen?",
+    "dass ich die Stun- de der Näch- te _ muss _ war- ten bis _ mor- gen?"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 91,
+   "bwv": "42.7",
+   "title": "Verleih’ uns Frieden gnädiglich",
+   "key": "F#:minor",
+   "text": [
+    "Ver- leih' uns Frie- den _ gnä- dig- lich, Herr Gott, zu uns- _ ern Zei- ten, es ist ja doch _ kein An- _ drer nicht der _ für uns könn- te _ strei- ten denn du, uns'r Gott _ al- lei- _ _ ne. Gieb un- sern Für- sten und _ der Ob- rig- keit Fried' und gut _ _ Re- gi- ment, dass wir _ un- ter _ ih- nen ein ge- ruh- ig und stil- les Le- ben _ füh- _ ren mö- gen in al- ler Gott- se- lig- keit und Ehr- _ _ bar- keit A- _ _ _ _ _ _ men."
+   ]
+  },
+  {
+   "riemenschneider": 92,
+   "bwv": "168.6",
+   "title": "O Jesu Christ, du höchstes Gut",
+   "key": "B:minor",
+   "text": [
+    "O Je- su Christ, du höch- stes But, du Brunn- quell al- ler Gna- den, und in mir hab' der Pfei- le viel, die im Ge- wis- _ sen _ oh- ne Ziel mich ar- men Sün- _ _ der _ drü- cken.",
+    "sie doch, wie ich in mei- nem Muth mit Schmer- zen bin be- la- den,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 93,
+   "bwv": "194.12",
+   "title": "Wach’ auf, mein Herz, und singe",
+   "key": "B-:major",
+   "text": [
+    "1._Wach' auf, mein Herz, _ und sin- ge dem Schöp- fer al- _ ler Din- ge, dem Ge- ber al- ler Gü- ter, dem from- men Men- _ _ schen Hü- _ _ _ ter.",
+    "2._Nun lasst uns Gott, _ dem Her- ren, Dank sa- gen und _ ihn eh- ren, von we- gen sei- ner Ga- ben, die wir em- pfan- _ _ gen ha- _ _ _ ben."
+   ]
+  },
+  {
+   "riemenschneider": 94,
+   "bwv": "47.5",
+   "title": "Warum betrübst du dich, mein Herz",
+   "key": "G:minor",
+   "text": [
+    "Wa- rum _ be- trübst du dich, mein Herz, be- _ küm- merst dich und trä- _ gest Schmerz nur um das zeit- lich Gut? Ver- _ trau du dei- nem Her- ren Gott, der al- le Ding' er- _ schaf- fen hat."
+   ]
+  },
+  {
+   "riemenschneider": 95,
+   "bwv": "55.5",
+   "title": "Werde munter, mein Gemüte",
+   "key": "B-:major",
+   "text": [
+    "Wer- de mun- ter mein Ge- mü- te, und ihr Sin- ne _ geht her- für, da er mich den gan- zen Tag vor so manch- er schwe- ren Plag, hat er- hal- ten und be- schü- tzet, dass mich Sa- tan _ nicht be- schmi- tzet.",
+    "Dass ihr prei- set Got- tes Gü- te, die er hat ge- _ tan an mir,"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 96,
+   "bwv": "87.7",
+   "title": "Jesu, meine Freude",
+   "key": "D:minor",
+   "text": [
+    "Je- su, mei- ne Freu- de, mei- nes Her- zens Wei- de, Je- _ su, mei- ne Zier! Got- tes Lamm, mein Bräu- _ _ ti- gam, au- sser dir soll mir auf _ Er- den nichts sonst Lie- bers _ wer- den.",
+    "ach wie lang', ach lan- ge ist dem Her- zen ban- ge und _ ver- langt nach dir!"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 97,
+   "bwv": "169.7",
+   "title": "Nun bitten wir den heiligen Geist",
+   "key": "A:major",
+   "text": [
+    "Nun bit- ten wir den hei- _ li- gen Geist um _ _ den rech- ten Glau- _ ben _ al- er- meist, dass er uns be- hü- te an un- _ serm En- _ _ de, wenn _ wir heim _ fahr'n _ aus die- _ _ sem E- _ len- _ de. Ky- ri- e e- leis'."
+   ]
+  },
+  {
+   "riemenschneider": 98,
+   "bwv": "244.15",
+   "title": "O Haupt voll Blut und Wunden",
+   "key": "D:major",
+   "key_music21": "B:minor",
+   "text": [
+    "O Haupt voll Blut und Wun- den, voll Schmerz und vol- _ ler Hohn! O Haupt, _ sonst schön ge- zie- ret mit höch- ster Ehr und Zier. jetzt ab- _ er hoch schim- pfi- ret: ge- grü- sset seist du mir!",
+    "O Haupt, zu Spott ge- bun- den mit ei- ner Dor- _ nen- kron!"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 99,
+   "bwv": "16.6",
+   "title": "Helft mir Gott’s Güte preisen",
+   "key": "A:minor",
+   "text": [
+    "Helft mir Gott's Gü- te prei- _ sen, ihr lie- ben Kin- der- lein, vor- nehm- lich zu der Zeit, da sich das Jahr thut en- den, die Sonn' sich zu uns wen- _ den; das neu' _ Jahr _ ist nicht weit.",
+    "mit G'sang und an- dern Wei- _ sen ihm all- zeit dank- bar sein;"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 100,
+   "bwv": "18.5-w",
+   "title": "Durch Adams Fall ist ganz verderbt",
+   "key": "G:minor",
+   "key_music21": "C:minor",
+   "text": [
+    "Durch A- dams Fall ist ganz ver- derbt mensch- _ lich' Na- tur und We- _ sen, ohn' Got- tes _ Trost, _ der _ uns er- löst hat von dem gro- ssen _ Scha- den, da- rin die Schlang' E- van _ be- swang, Gott's Zorn auf sich _ zu la- _ _ den.",
+    "das- selb' Gift ist auf uns ge- erbt, dass _ wir nicht konnt'n ge- ne- _ sen"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 101,
+   "bwv": "164.6",
+   "title": "Herr Christ, der ein’ge Gott’s-Sohn",
+   "key": "B-:major",
+   "text": [
+    "Herr Christ, _ der ein'- ge Gott's Sohn, Va- ters in E- wig- keit, Er _ ist der Mor- gen- ster- _ _ ne, sein'n Glanz streckt er so fer- ne, vor an- dern Ster- nen klar.",
+    "aus sei- _ nem Herz'n ent- spros- sen, gleich wie ge- schrie- ben steht."
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 102,
+   "bwv": "43.11",
+   "title": "Ermuntre dich, mein schwacher Geist",
+   "key": "G:major",
+   "text": [
+    "Er- mun- tre dich _ mein schwa- _ cher Geist, und tra- ge gross' Ver- lan- gen, Dies ist die Nacht, da- rin _ es kam, und mensch- lich We- _ sen an _ sich nahm, da- durch die Welt mit Treu- en als sei- _ ne Bräut zu frei'n.",
+    "ein klei- nes Kind, _ das Va- _ ter heisst, mit Freu- den zu em- pfan- gen:"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 103,
+   "bwv": "13.6",
+   "title": "Nun ruhen alle Wälder",
+   "key": "B-:major",
+   "text": [
+    "Nun ru- hen al- _ le Wäl- der, Vieh, _ Men- schen, Städt' und Fel- der, es schläft die gan- ze _ Welt; ihr a- ber mei- _ ne Sin- nen, auf, _ auf! ihr sollt be- gin- nen, was eu- rem Schö- pfer wohl- ge- fällt."
+   ]
+  },
+  {
+   "riemenschneider": 104,
+   "bwv": "88.7",
+   "title": "Wer nur den lieben Gott läßt walten",
+   "key": "B:minor",
+   "text": [
+    "Wer nur den lie- ben Gott lässt wal- ten und hof- fet auf ihn al- le- zeit, Wer Gott, dem Al- _ ler- _ höch- sten, traut, der hat auf kei- nen _ Sand _ ge- baut.",
+    "den wird er wun- der- bar er- hal- ten in al- lem Kreuz und Trau- rig- keit."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 105,
+   "bwv": "244.46",
+   "title": "Herzliebster Jesu, was hast du verbrochen",
+   "key": "B:minor",
+   "text": [
+    "Herz- lieb- ster Je- su, was hast du ver- broch- _ en, dass man ein solch _ hart Ur- theil hat _ ge- sproch- en? Was ist die Schuld- _ in, _ was für Mis- se- tha- ten bist du ge- ra- then?"
+   ]
+  },
+  {
+   "riemenschneider": 106,
+   "bwv": "245.28",
+   "title": "Jesu Leiden, Pein und Tod",
+   "key": "A:major",
+   "text": [
+    "Je- su Lei- den, Pein und Tod, Je- su tie- fe _ Wun- den, ha- ben Men- schen, die nur Koth, heil- sam- lich ver- _ _ bun- den. Men- schen, schafft die Sün- de ab, wir sind Chri- _ sten wor- _ den sol- len kom- men aus dem _ Grab in der En- gel _ Or- den."
+   ]
+  },
+  {
+   "riemenschneider": 107,
+   "bwv": "245.40",
+   "title": "Herzlich lieb hab’ ich dich, o Herr",
+   "key": "E-:major"
+  },
+  {
+   "riemenschneider": 108,
+   "bwv": "245.26",
+   "title": "Valet will ich dir geben",
+   "key": "E-:major",
+   "text": [
+    "Va- let will ich dir ge- ben, du ar- ge, fal- sche Welt, Im _ Him- mel ist gut woh- _ _ nen, hin- auf steht mein Be- gier da wird _ Gott e- wig loh- _ _ nen dem, der ihm dient all- hier.",
+    "dein sünd- lich bö- ses Le- ben durch- aus mir nicht ge- fällt."
+   ],
+   "repeats": [
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 109,
+   "bwv": "187.7",
+   "title": "Singen wir aus Herzensgrund",
+   "key": "G:minor",
+   "text": [
+    "Sin- _ _ gen wir aus Her- _ zens- _ _ grund lo- _ ben _ _ Gott mit us- serm Mund wie er sein Güt an uns be- weist so _ hat er uns auch ge- speist: Wie er Thier _ _ _ und Vö- gel er- nährt, so hat er _ uns auch _ be- scheert, welch's _ wir _ _ jeztund ha- ben ver- zehrt."
+   ]
+  },
+  {
+   "riemenschneider": 110,
+   "bwv": "102.7",
+   "title": "Vater unser im Himmelreich",
+   "key": "C:minor",
+   "text": [
+    "Va- ter un- ser im _ Him- mel- reich, der du uns al- le _ hei- ssest gleich Brü- _ der sein _ und dich ru- fen an, und willst das Be- ten von uns ha'n, gib, dass nicht bet' _ al- lein der Mund, hilf, dass es _ geh' aus Her- zens Grund."
+   ]
+  },
+  {
+   "riemenschneider": 111,
+   "bwv": "245.17",
+   "title": "Herzliebster Jesu, was hast du verbrochen",
+   "key": "A:minor",
+   "text": [
+    "Herz- lieb- ster Je- su, was hast du ver- bro- _ _ _ chen, dass man ein _ _ solch hart Ur- theil hat _ ge- _ sproch- en? Was ist die Schul- _ din _ was für Mi- sse- tha- ten bist du ge- _ ra- then?"
+   ]
+  },
+  {
+   "riemenschneider": 112,
+   "bwv": "84.5",
+   "title": "Wer nur den lieben Gott läßt walten",
+   "key": "B:minor",
+   "text": [
+    "Wer nur den lie- ben Gott lässt wal- ten und hof- fet auf ihn al- le- zeit, Wer Gott, dem Al- ler- höch- sten, traut, der hat auf kei- nen _ Sand ge- baut.",
+    "den wird er wun- der- bar er- hal- ten in al- lem Kreuz und Trau- rig- keit."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 113,
+   "bwv": "245.37",
+   "title": "Christus, der uns selig macht",
+   "key": "F:phrygian",
+   "key_music21": "B-:minor",
+   "text": [
+    "Chri- stus, der uns se- lig macht, kein Bös's hat be- gan- _ gen, der ward für uns in _ der Nacht als ein Dieb ge- fan- _ gen, ge- führt vor got- lo- se _ Leut' und fälsch- lich ver- kla- _ _ get, ver- lacht, ver- _ höhnt und _ ver- speit, wie denn die Schrift sa- _ get."
+   ]
+  },
+  {
+   "riemenschneider": 114,
+   "bwv": "419",
+   "title": "Von Gott will ich nicht lassen",
+   "key": "A:minor",
+   "text": [
+    "Von Gott will ich nicht las- _ sen, denn er lässt nicht von mir, Er reicht mir sei- ne Hand, den A- bend und den Mor- gen thut er mich wohl ver- sor- _ gen, sei wo ich _ woll' im Land.",
+    "führt mich auf rech- ter Stra- _ ssen, da ich sonst ir- ret sehr."
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 115,
+   "bwv": "244.25",
+   "title": "Was mein Gott will, das g’scheh’ allezeit",
+   "key": "B:minor",
+   "text": [
+    "Was _ mein Gott will, das g'scheh' all- zeit, sein Will' der ist der _ be- ste; Er hilft aus Noth, _ der from- me Gott, und züch- ti- get mit Ma- ssen. Wer _ Gott ver- traut, fest auf ihn baut, den will er nicht ver- _ las- sen.",
+    "zu _ hel- fen den'n er ist be- reit, die an ihn glau- ben _ fe- ste."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 117,
+   "bwv": "244.10",
+   "title": "Nun ruhen alle Wälder",
+   "key": "A-:major"
+  },
+  {
+   "riemenschneider": 118,
+   "bwv": "244.32",
+   "title": "In dich hab’ ich gehoffet, Herr",
+   "key": "B-:major",
+   "text": [
+    "In dich hab' ich ge- _ hof- _ _ _ fet, Herr, Hilf, dass ich nicht zu- schan- den werd', noch e- _ _ wig- lich _ zu _ Spot- _ te! Das bitt' ich _ dich, er- hal- te mich in dei- ner Treu', _ _ mein _ Got- te!"
+   ]
+  },
+  {
+   "riemenschneider": 119,
+   "bwv": "176.6",
+   "title": "Christ, unser Herr, zum Jordan kam",
+   "key": "C:minor",
+   "key_music21": "F:minor",
+   "text": [
+    "Christ, _ un- ser Herr, zum Jor- dan _ kam nach sei- nes Va- ters Wil- _ len, von _ Sankt Jo- hann's die Teu- fe _ nahm, sein Werk und Amt zu 'rfül- _ len; da wollt' er stif- ten uns ein Bad, zu wasch- en uns _ von Sün- _ _ den, er- säu- fen auch den bit- _ tern Tod durch _ sein selbs Blut _ und Wun- _ _ den. Es galt ein neu- es Le- _ ben."
+   ]
+  },
+  {
+   "riemenschneider": 120,
+   "bwv": "103.6",
+   "title": "Was mein Gott will, das g’scheh’ allzeit",
+   "key": "B:minor",
+   "text": [
+    "1._Was _ mein Gott will, das g'scheh' all- zeit, sein Will' der ist der _ be- ste; Er hilft aus _ _ Noth, _ der from- me Gott, und züch- ti- get mit Ma- ssen. Wer _ Gott ver- traut, fest auf ihn baut, den will er nicht ver- _ las- sen.",
+    "zu _ hel- fen den'n er ist be- reit, die an ihn glau- ben _ fe- ste.",
+    "2._Ich _ hab' in Got- tes Herz und Sinn mein Herz und Sinn er- _ ge- ben; Ich bin ein _ _ Sohn _ dess, der den Thron des Him- mels auf- ge- zo- gen: ob _ er gleich schlägt und Kreuz auf- legt, bleibt doch sein Herz ge- _ wo- gen.",
+    "was _ bö- se scheint, ist mir Ge- winn, der Tod selbst ist mein _ Le- ben:"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 121,
+   "bwv": "244.40",
+   "title": "Werde munter, mein Gemüte",
+   "key": "A:major"
+  },
+  {
+   "riemenschneider": 122,
+   "bwv": "85.6",
+   "title": "Ist Gott mein Schild und Helfersmann",
+   "key": "C:minor",
+   "text": [
+    "Ist Gott mein Schild und _ Hel- fers- mann, was wird wein, dass mir scha- den kann? Weicht al- _ le _ mei- ne _ Fein- de, die ihr mir _ li- stig- lich nach- _ steht, nur eu- rer Schmach ent- _ ge- gen geht; ich ha- _ be _ Gott zum _ Freun- _ de, ich ha- _ be _ Gott zum _ Freun- _ de."
+   ]
+  },
+  {
+   "riemenschneider": 123,
+   "bwv": "183.5",
+   "title": "Helft mir Gott’s Güte preisen",
+   "key": "A:minor",
+   "text": [
+    "Helft mir Gott's Gü- te prei- _ _ _ _ sen, ihr lie- _ _ _ Kin- der- _ lein, vor- nehm- lich zu der Zeit, da sich das Jahr thut en- _ _ _ den, die Sonn' sich zu uns wen- _ _ _ den; das neu' _ Jahr _ ist nicht _ weit.",
+    "mit G'sang und an- dern Wei- _ _ _ _ sen ihm all- _ _ _ dank- bar _ sein;"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 124,
+   "bwv": "268",
+   "title": "Auf, auf, mein Herz, und du, mein ganzer Sinn",
+   "key": "G:major",
+   "key_music21": "E:minor",
+   "text": [
+    "Auf, auf, mein Herz, und du, mein gan- zer Sinn, wirf Al- les das, was Welt _ ist, von dir hin; im Fall du willst, was _ gött- lich ist, er- lan- gen. so lass den Leib, in dem du bist _ ge- fan- gen."
+   ]
+  },
+  {
+   "riemenschneider": 125,
+   "bwv": "104.6",
+   "title": "Allein Gott in der Höh’ sei Ehr’",
+   "key": "A:major",
+   "text": [
+    "Al- _ lein Gott in der Höh' sei Ehr' und Dank für _ sei- _ ne Gna- _ de, Ein Wohl- ge- fall'n Gott an uns hat, nun ist gross Fried ohn' Un- ter- lass, all' Fehd' hat _ nun _ ein En- _ _ de.",
+    "da- _ rum, dass nun und nim- mer- mehr uns rüh- ren _ kann _ kein Scha- _ de!"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 126,
+   "bwv": "18.5-l",
+   "title": "Durch Adams Fall ist ganz verderbt",
+   "key": "A:minor",
+   "key_music21": "D:minor",
+   "text": [
+    "Durch A- dams Fall ist ganz ver- derbt mensch- _ lich' Na- tur und We- _ sen, ohn' Got- tes _ Trost, _ der _ uns er- löst hat von dem gro- ssen _ Scha- den, da- rin die Schlang' E- van _ be- swang, Gott's Zorn auf sich _ zu la- _ _ den.",
+    "das- selb' Gift ist auf uns ge- erbt, dass _ wir nicht konnt'n ge- ne- _ sen"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 127,
+   "bwv": "298",
+   "title": "Dies sind die heil’gen zehn Gebot’",
+   "key": "G:mixolydian",
+   "key_music21": "C:major",
+   "text": [
+    "Dies sind die heil'- gen zehn _ Ge- bot', die uns gab un- ser Her- _ re Gott durch Mo- se, sei- nen Die- ner treu, hoch auf dem Berg Si- _ na- _ i. Ky- rie e- leis'."
+   ]
+  },
+  {
+   "riemenschneider": 128,
+   "bwv": "263",
+   "title": "Alles ist an Gottes Segen",
+   "key": "G:major",
+   "text": [
+    "Al- les ist an Got- tes Se- gen und an sei- ner Gnad' ge- le- gen ü- ber al- _ les _ Geld und Gut. Wer auf Gott sein' Hoff- nung se- tzet, der be- hält ganz un- ver- le- tzet ei- nen frei- _ en _ Hel- den- _ muth."
+   ]
+  },
+  {
+   "riemenschneider": 129,
+   "bwv": "369",
+   "title": "Keinen hat Gott verlassen",
+   "key": "E:minor",
+   "key_music21": "G:major",
+   "text": [
+    "Kei- nen hat Gott ver- las- _ sen der _ ihn ver- traut all- zeit; Gott will die Sei- nen schü- tzen, zu- letzt _ er- he- ben hoch, und ge- ben, was ihn'n nü- tzet, hier zeit- lich _ und auch dort.",
+    "ob ihn schon drum viel has- _ sen, so _ bringt's ihm doch kein Leid."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 130,
+   "bwv": "324",
+   "title": "Meine Seel erhebet den Herrn",
+   "key": "E:minor",
+   "key_music21": "G:major",
+   "text": [
+    "Mei- _ ne See- le er- he- _ get den Herrn, und _ mein Geist freu- et sich Got- tes mei- nes Hei- _ lands."
+   ]
+  },
+  {
+   "riemenschneider": 131,
+   "bwv": "373",
+   "title": "Liebster Jesu, wir sind hier",
+   "key": "G:major",
+   "text": [
+    "Lieb- ster _ Je- su, wir sind hier, dich und dein Wort an- zu- hö- ren; dass die Her- zen von der Er- den ganz zu dir ge- zo- gen wer- den.",
+    "len- ke _ Sin- nen und Be- gier auf die sü- ssen Him- mels- leh- ren,"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 133,
+   "bwv": "437",
+   "title": "Wir glauben all’ an einen Gott",
+   "key": "D:minor",
+   "text": [
+    "Wir _ _ _ _ glau- ben all' _ an ei- nen Gott, Schöp- fer Him- mels und der _ Er- _ den, der sich zum Va- ter ge- ben hat, dass wir sei- ne Kin- der wer- _ den. Er will uns all- zeit er- näh- ren, Seel' und Leih auch wohl be- wah- ren, al- lem Un- fall will er weh- _ ren, kein _ Leid soll uns wi- der- fah- ren, er sor- _ _ _ _ _ get für uns, hütt _ _ _ _ _ _ und wacht, _ _ es steht Al- les in sei- ner Macht."
+   ]
+  },
+  {
+   "riemenschneider": 134,
+   "bwv": "301",
+   "title": "Du, o schönes Weltgebäude",
+   "key": "D:minor",
+   "text": [
+    "Du, o schö- nes Welt ge- bäu- de, magst ge- fal- len wem du willst, De- nen, die den Him- mel has- sen, will ich ih- re Welt- lust las- sen; mich ver- langt nach dir al- lein, al- _ ler- schön- ster Je- su mein.",
+    "dei- ne Schein- bar- li- che Freu- de ist mit lau- ter Angst um- hüllt."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 135,
+   "bwv": "317",
+   "title": "Gott der Vater wohn’ uns bei",
+   "key": "D:major",
+   "text": [
+    "Gott der Va- ter wohn' uns bei und lass' uns nicht ver- der- _ ben, Vor dem Teu- fel uns be- wahr', halt' uns bei fe- stem Glau- _ ben, und auf dich lass uns bau- _ _ en, aus Herz- zens- grund ver- trau- _ en, A- men, A- men, das sei wahr, so sin- gen wir Al- le- lu- ja.",
+    "mach' uns al- ler Sün- den frei und helf' uns se- lig ster- _ ben. dir uns las- sen ganz und gar, mit al- len rech- ten Chri- _ sten ent- flie- hen Teu- fels Li- _ _ sten, mit Waf- fen Gott's uns fri- _ sten."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ],
+    [
+     15,
+     46
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 136,
+   "bwv": "332",
+   "title": "Herr Jesu Christ, dich zu uns wend’",
+   "key": "G:major",
+   "text": [
+    "Herr Je- su Christ, dich zu uns wend', dein'n heil'- _ gen Geist du _ zu uns send', mit Hülf' und Gnad', Herr, uns re- gier' und uns den Weg zur Wahr- heit führ'."
+   ]
+  },
+  {
+   "riemenschneider": 137,
+   "bwv": "433",
+   "title": "Wer Gott vertraut, hat wohl gebaut",
+   "key": "G:major",
+   "text": [
+    "Wer Gott ver- traut hat wohl- ge- baut im Him- mel und auf Er- den, im Him- mel und auf Er- den; Da- rum auf dich all' Hoff- nung ich ganz fest und steif thu' se tzen. Herr Je- su Christ, mein Trost du bist in To- des- noth und Schmer- zen, in To- des- noth und Schmer- zen.",
+    "Wer sich ver- lässt auf Je- sum Christ, dem muss der Him- mel wer- den, dem muss der Him- mel wer- den."
+   ],
+   "repeats": [
+    [
+     0,
+     21
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 138,
+   "bwv": "64.8",
+   "title": "Jesu, meine Freude",
+   "key": "E:minor",
+   "text": [
+    "Je- su, mei- ne Freu- de, mei- nes Her- zens Wei- de, Je- su, mei- ne Zier! Got- tes Lamm, mein Bräu- ti- gam, au- sser dir soll mir auf Er- den nichts sonst Lie- bers wer- den.",
+    "ach wie lang', ach lan- ge ist dem Her- zen ban- ge und ver- langt nach dir!"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 139,
+   "bwv": "248.33-3",
+   "title": "Warum sollt’ ich mich denn grämen",
+   "key": "G:major",
+   "text": [
+    "Wa- rum sollt' ich mich _ denn grä- _ men? Hab' ich doch Chri- _ stum noch, wer will mir den _ neh- men? Wer will mir den Him- _ mel rau- _ ben, den mir schon Got- _ tes Sohn bei- ge- legt im _ Glau- ben."
+   ]
+  },
+  {
+   "riemenschneider": 140,
+   "bwv": "367",
+   "title": "In allen meinen Taten",
+   "key": "C:major",
+   "text": [
+    "In al- len mei- nen Ta- ten lass ich den Höch- sten ra- ten, der al- les kann und hat; er muss zu al- len Ding- en, soll's an- ders wohl ge- lin- gen, selbst ge- ben Rat und Tat."
+   ]
+  },
+  {
+   "riemenschneider": 141,
+   "bwv": "409",
+   "title": "Seelenbräutigam",
+   "key": "A:major",
+   "text": [
+    "See- len- bräu- ti- gam, Je- su, Got- tes Lamm, ha- be Dank für dei ne Lie- be, die mich zieht aus rei- nem Trie- _ be von der Sün- den Schlamm, Je- su Got- tes _ Lamm."
+   ]
+  },
+  {
+   "riemenschneider": 142,
+   "bwv": "40.6",
+   "title": "Schwing’ dich auf zu deinem Gott",
+   "key": "D:minor",
+   "text": [
+    "Schwing' dich auf zu dei- nem Gott du be- trüb- te _ See- le! Wa- rum liegst du Gott zum Spott in der Schwer- muths- _ höh- le? Merkst du nicht des Sa- tans List? er will durch sein Käm- _ pfen dei- nen Trost, den Je- su Christ dir er- wor- ben, däm- _ pfen."
+   ]
+  },
+  {
+   "riemenschneider": 143,
+   "bwv": "368",
+   "title": "In dulci jubilo",
+   "key": "F:major",
+   "text": [
+    "In dul- ci ju- bi- lo _ _ sin- get und seid froh, _ _ un- sers Her- zens Won- _ _ _ ne liegt in prae- se- pi- o _ _ leuch- tet als die Son- _ _ _ ne ma- tris in pre- mi- o _ _ Al- pha es et O, _ _ _ _ _ _ Al- pha es et O."
+   ]
+  },
+  {
+   "riemenschneider": 144,
+   "bwv": "339",
+   "title": "Wer in dem Schutz des Höchsten ist",
+   "key": "A:major",
+   "text": [
+    "1._Wer in dem Schutz des Höch- sten ist, und sich Gott thut er- _ ge- ben, der du _ ja wirst _ er- ret- _ ten mich von Teu- fels Stri- cken gnä- _ dig- lich und von der Pe- _ sti- _ len- ze.",
+    "der spricht: du Herr, mein' Zu- flucht bist, mein Gott, Hoff- nung und _ Le- ben,",
+    "2._Herr, wie du willst, so schick's mit mir im Le- ben wie im _ Ster- ben, Er- halt _ mich nur _ in dei- _ ner Huld, sonst wie du willst, gieb mir _ Ge- duld, dein Will', der ist _ der _ be- ste.",
+    "al- lein zu dir steht mein Be- gehr, lass mich, Herr, nicht ver- _ der- ben."
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 145,
+   "bwv": "420",
+   "title": "Warum betrübst du dich, mein Herz",
+   "key": "A:minor",
+   "text": [
+    "Wa- rum _ be- trübst du dich, mein Herz, be- _ küm- merst dich und trä- _ gest Schmerz nur um das zeit- _ lich Gut? Ver- _ trau' du dei- nem Her- ren _ Gott, der al- le Ding' er- _ schaf- fen hat."
+   ]
+  },
+  {
+   "riemenschneider": 146,
+   "bwv": "434",
+   "title": "Wer nur den lieben Gott läßt walten",
+   "key": "A:minor",
+   "text": [
+    "Wer nur den lie- ben Gott lässt wal- _ ten und hof- fet auf ihn al- _ le- zeit, Wer Gott, dem Al- ler- höch- _ _ sten, traut, der hat auf kei- nen _ Sand _ ge- baut.",
+    "den wird er wun- der- bar er- hal- _ ten in al- lem Kreuz und Trau- _ rig- keit."
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 147,
+   "bwv": "427",
+   "title": "Wenn ich in Angst und Not",
+   "key": "E-:major",
+   "text": [
+    "Wenn ich in Angst und Noth mein' Au- gen heb' em- por zu dei- nen Ber- gen, Herr! mit Seuf- zen und _ mit Fle- hen, so reichst du mir dein Ohr, dass ich nicht darf be- trübt von dei- _ nem Ant- litz ge- hen."
+   ]
+  },
+  {
+   "riemenschneider": 148,
+   "bwv": "414",
+   "title": "Uns ist ein Kindlein heut’ gebor’n",
+   "key": "G:major",
+   "text": [
+    "Uns ist _ ein Kind- lein heut' ge- bor'n von ei- ner Jung- _ _ frau aus- _ er- kor'n. Lob, Preis und Dank sei Gott, be- reit't für sol- che Gnad' _ _ in E- _ wig- keit.",
+    "Des freu- _ en sich die En- gel- ein. Soll- ten wir Men- _ schen nicht fröh- _ lich sein?"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 149,
+   "bwv": "384",
+   "title": "Nicht so traurig, nicht so sehr",
+   "key": "C:minor",
+   "text": [
+    "Nicht so _ Trau- rig, _ nicht so _ sehr, mei- _ ne See- le, sei be- trübt, nimm für- lieb mit dei- nem _ Gott; hast do _ Gott, so hat's nicht _ Noth.",
+    "dass dir _ Gott Glück, _ Gut und _ Ehr' nicht _ so viel, wie An- dern gibt;"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 151,
+   "bwv": "379",
+   "title": "Meinen Jesum laß’ ich nicht, Jesus",
+   "key": "G:major",
+   "text": [
+    "Mei- nen Je- sum lass' ich nicht, Je- sus wird mich auch nicht las- sen. Weiss ge- wiss und glau- be fest, dass mich Je- sus auch nicht lässt.",
+    "Je- su hab' ich mich ver- pflicht't, ich will ihn in's Her- ze fas- sen."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 152,
+   "bwv": "154.8",
+   "title": "Meinen Jesum laß’ ich nicht, weil er sich für mich gegeben",
+   "key": "D:major",
+   "text": [
+    "Mei- nen Je- sum lass' ich nicht, weil er sich für mich ge- _ _ ge- ben: so er- for- dert mei- ne Pflicht, klet- ten- weis an ihm zu _ _ kle- ben Er ist mei- nes Le- bens Licht, mei- nen Je- sum lass' ich nicht."
+   ]
+  },
+  {
+   "riemenschneider": 153,
+   "bwv": "262",
+   "title": "Alle Menschen müssen sterben",
+   "key": "D:major",
+   "text": [
+    "Al- le Men- schen müs- sen ster- ben al- les Fleisch ver- geht wie Heu, Die- ser Leib _ der muss ver- we- sen, wenn er e- wig soll ge- ne- sen der so gro- ssen Herr- lich- keit, die den From- men ist be- reit'.",
+    "was da le- bet muss ver- der- ben, soll' es an- ders wer- den neu."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 154,
+   "bwv": "293",
+   "title": "Der du bist drei in Einigkeit",
+   "key": "G:mixolydian",
+   "key_music21": "C:major",
+   "text": [
+    "Der du bist drei in Ei- nig- keit, ein wah- rer Gott von E- wig- keit; die Sonn' mit dem Tag von uns weicht, lass uns leuch- ten dein gött- lich Licht."
+   ]
+  },
+  {
+   "riemenschneider": 155,
+   "bwv": "344",
+   "title": "Hilf, Herr Jesu, laß gelingen",
+   "key": "G:minor",
+   "text": [
+    "Hilf, Herr Je- su, lass ge- lin- gen, hilf, das neu- e Jahr, geht an, lass es neu- e Kräf- te brin- gen, dass auf's neu' ich wan- deln kann. Neu- es Glück und neu- es Le- ben wollst du mir aus Gna- de ge- ben."
+   ]
+  },
+  {
+   "riemenschneider": 156,
+   "bwv": "3.6",
+   "title": "Ach Gott, wie manches Herzeleid",
+   "key": "A:major",
+   "key_music21": "E:major",
+   "text": [
+    "Ach Gott, wie man- _ ches Her- _ ze- leid be- geg- net mir zu _ die- _ ser Zeit. Der schma- le Weg _ ist trüb- sal- voll, den ich zum Him- mel wan- dern soll."
+   ]
+  },
+  {
+   "riemenschneider": 157,
+   "bwv": "438",
+   "title": "Wo Gott zum Haus nicht gibt sein’ Gunst",
+   "key": "F:major",
+   "text": [
+    "Wo Gott zum _ Haus nicht gibt sein' Gunst, so ar- beit' je- der Mann um- sonst: wo Gott die Stade nicht selbst be- wacht, da ist um- sonst der Wä- _ chter Macht."
+   ]
+  },
+  {
+   "riemenschneider": 158,
+   "bwv": "294",
+   "title": "Der Tag der ist so freudenreich",
+   "key": "G:major",
+   "text": [
+    "Der Tag, der ist so freu- _ den- reich al- ler Cre- a- tu- _ re, von ei- ner Jung- frau _ ist ge- bor'n, Ma- ri- a du bist _ aus- er- kor'n, dass du Mut- ter wä- _ rest. Was ge- schah so wun- _ der- lich? Got- tes Sohn vom Him- _ _ mel- reich der ist Mensch ge- bo- _ ren.",
+    "denn Got- tes Sohn vom Him- _ mel- reich ü- ber die Na- tu- _ re"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 159,
+   "bwv": "264",
+   "title": "Als der gütige Gott",
+   "key": "G:major",
+   "text": [
+    "Als der gü- ti- ge Gott, voll- en- den wollt' sein Werk, sand er sein' En- gel schnell, des Na- me Ga- bri- el, _ ins ga- li- lä- isch Land,",
+    "in die Stadt Na- za- reth, da er ein Jung- frau hatt', die Ma- ri- a ge- nannt, Jo- seph nie Hatt' er- kannt, _ dem sie ver- trau- et war."
+   ]
+  },
+  {
+   "riemenschneider": 160,
+   "bwv": "64.2",
+   "title": "Gelobet seist du, Jesu Christ",
+   "key": "G:major",
+   "text": [
+    "Ge- lo- bet seist du, Je- su Christ, dass du Mensch ge- bo- ren bist von ei- ner Jung- frau, das ist wahr, dess freu- et sich der En- _ _ _ gel Schaar. Al- le- lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 161,
+   "bwv": "366",
+   "title": "Ihr Gestirn’, ihr hohlen Lüfte",
+   "key": "D:minor",
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 162,
+   "bwv": "288",
+   "title": "Das alte Jahr vergangen ist",
+   "key": "E:phrygian",
+   "key_music21": "D:minor",
+   "text": [
+    "Das al- te _ Jahr ver- gan- gen ist, wir dan- ken _ dir, Herr Je- su Christ, dass du uns in so _ gro- sser G'fahr be- hü- tet hast lang' Zeit _ und Jahr, dass du uns in _ so gro- sser G'fahr be- hü- tet hast lang' Zeit und Jahr."
+   ]
+  },
+  {
+   "riemenschneider": 163,
+   "bwv": "313",
+   "title": "Für Freuden laßt uns springen",
+   "key": "G:minor",
+   "text": [
+    "Für Freu- den lasst uns sprin- gen, ihr Chris- _ ten all- zu- glei- che! von ei- ner Jung- frau ist ge- bor'n, wer hat zu- vor ge- hört von sol- chen Din- _ gen?",
+    "Mit Mund und Her- zen sin- gen, denn Christ _ vom Him- mel- rei- che"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 164,
+   "bwv": "326",
+   "title": "Herr Gott, dich loben alle wir",
+   "key": "B-:major",
+   "text": [
+    "Herr Gott, dich lo- ben al- le wir und sol- len bil- lig dan- ken dir für dein Ge- schöpf der En- gel schon, die um dich schweb'n in dei- nem Thron."
+   ]
+  },
+  {
+   "riemenschneider": 165,
+   "bwv": "401",
+   "title": "O Lamm Gottes, unschuldig",
+   "key": "F:major",
+   "text": [
+    "O Lamm Got- tes, un- schul- dig, am Stamm des Kreuz ge- schlach- _ _ tet, all' Sünd' hast du ge- tra- _ _ gen, sonst müss- ten wir ver- _ za- _ gen. Er- barm' _ dich un- ser, o _ Je- su!",
+    "all- zeit er- fund'n ge- dul- dig, wie- wohl du warst ver- ach- _ _ tet:"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 166,
+   "bwv": "309",
+   "title": "Es steh’n vor Gottes Throne",
+   "key": "G:minor",
+   "text": [
+    "Es steh'n vor Got- tes Thro- ne, es steh'n vor Got- tes Thro- ne die un- sre Wäch- ter sind, dass er auch nicht der Ei- nes ver- acht' will hab'n so Klei- nes, als je- _ mals ist ge- bor'n, als je- mals ist ge- bor'n.",
+    "der in sei'm lie- ben Soh- ne, der in sei'm lie- ben Soh- ne liebt al- ler Men- schen Kind,"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 167,
+   "bwv": "300",
+   "title": "Du großer Schmerzensmann",
+   "key": "E:minor",
+   "key_music21": "G:major",
+   "text": [
+    "Du gro- sser Schmer- zens- mann, vom Va- ter so _ ge- schla- gen, Herr Je- su dir sei Dank für al- le dei- ne Pla- gen: für dei- ne See- len- angst, für dei- ne Band' und Noth, für dei- ne Gei- sse- lung, für dei- nen bit- tern Tod."
+   ]
+  },
+  {
+   "riemenschneider": 168,
+   "bwv": "341",
+   "title": "Heut’ ist, o Mensch, ein großer Trauertag",
+   "key": "G:minor",
+   "text": [
+    "Heut' ist, o Mensch, ein gro- sser Trau- er- tag, an wel- chem un- ser Hei- land gro- sse Plag' er- lit- ten hat, und todt dar- _ nie- der lag."
+   ]
+  },
+  {
+   "riemenschneider": 169,
+   "bwv": "355",
+   "title": "Jesu, der du selbst so wohl",
+   "key": "A:major",
+   "text": [
+    "Je- su, der du selbst so wohl hast den Tod ge- schme- cket, hilf mir, wenn ich ster- ben soll, wenn der Tod mich schre- cket: Wenn mich mein Ge- wis- sen nagt und die Sün- den pla- gen, wenn der Sa- tan mich ver- klagt, lass mich nicht ver- sa- gen."
+   ]
+  },
+  {
+   "riemenschneider": 170,
+   "bwv": "62.6",
+   "title": "Nun komm, der Heiden Heiland",
+   "key": "G:minor",
+   "text": [
+    "Chri- ste, der du bist _ Tag und Licht, vor dir ist, Herr, ver- bor- gen nichts; du vä- ter- li- _ _ ches _ Lich- tes Glanz, lehr' uns den Weg der _ Wahr- heit ganz."
+   ]
+  },
+  {
+   "riemenschneider": 171,
+   "bwv": "408",
+   "title": "Schaut, ihr Sünder",
+   "key": "G:minor",
+   "text": [
+    "Schaut, ihr Sün- der! Ihr macht mir gro- sse Pein! Ihr sollt Kin- der des To- des e- wig sein: durch mein Ster- ben seid ihr hier- von be- freit und nun Er- ben der wah- ren _ Se- lig- keit."
+   ]
+  },
+  {
+   "riemenschneider": 172,
+   "bwv": "410",
+   "title": "Sei gegrüßet, Jesu gütig",
+   "key": "G:minor",
+   "text": [
+    "Sei ge- grü- sset, Je- su gü- tig, ü- ber al- les Mass sanft- _ mü- thig! Ach wie bist du so zer- schmis- sen, und dein gan- zer Lieb zer- _ ris- sen! Lass mich dei- ne Lieb' er- er- ben und da- rin- nen se- lig _ ster- ben!"
+   ]
+  },
+  {
+   "riemenschneider": 173,
+   "bwv": "400",
+   "title": "O Herzensangst, o Bangigkeit",
+   "key": "E-:major",
+   "text": [
+    "O Her- zens- angst, o Ban- gig- keit und Za- gen! Was seh' ich hier für ei- ne Lei- che tra- gen! Wess ist das Grab, wie ist der Fels zu nen- nen? Ich soll _ ihn ken- _ nen."
+   ]
+  },
+  {
+   "riemenschneider": 174,
+   "bwv": "364",
+   "title": "Jesus Christus, unser Heiland, der den Tod überwand",
+   "key": "G:minor",
+   "text": [
+    "Je- sus Chri- stus un- ser Hei- _ land, der den Tod ü- ber- wand, ist auf- _ er- stan- _ den, die Sünd hat er ge- fan- _ gen, Ky- rie e- le- i- son."
+   ]
+  },
+  {
+   "riemenschneider": 175,
+   "bwv": "365",
+   "title": "Jesus, meine Zuversicht",
+   "key": "C:major",
+   "key_music21": "A:minor",
+   "text": [
+    "Je- sus, mei- ne Zu- ver- sicht und _ mein Hei- land, ist im Le- ben: Was die lan- ge To- des- nacht mir auch für Ge- dan- ken macht.",
+    "Die- ses weiss ich, soll ich nicht da- _ rum mich zu- frie- den ge- ben?"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 176,
+   "bwv": "306",
+   "title": "Erstanden ist der heil’ge Christ",
+   "key": "F:major",
+   "text": [
+    "Er- stan- den _ _ ist der heil'- ge Christ, al- le- lu- _ _ ja, al- le- lu- ja! Der al- ler Welt ein Trö- ster ist, al- le- _ _ _ lu- ja, al- le- lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 177,
+   "bwv": "253",
+   "title": "Ach bleib bei uns, Herr Jesu Christ",
+   "key": "A:major",
+   "text": [
+    "Ach bleib _ bei uns, Herr Je- su Christ, weil es nun A- _ _ bend wor- _ den ist; dein gött- lich Wort, das hel- le Licht, lass ja bei uns _ _ aus- lö- _ schen nicht!"
+   ]
+  },
+  {
+   "riemenschneider": 178,
+   "bwv": "122.6",
+   "title": "Das neugeborne Kindelein",
+   "same_as": 53,
+   "key": "G:minor",
+   "text": [
+    "Das neu- ge- bor- _ ne Kin- _ de- lein, das herz- ge- lieb- te Je- su- lein, bringt a- ber- mal _ _ ein neu- es Jahr der aus- er- wähl- _ ten Chri- _ sten- schaar."
+   ]
+  },
+  {
+   "riemenschneider": 179,
+   "bwv": "140.7",
+   "title": "Wachet auf, ruft uns die Stimme",
+   "key": "E-:major",
+   "text": [
+    "Wa- chet auf, ruft uns die Stim- me der Wäch- ter sehr _ hoch auf der Zin- _ ne: wach' auf, du Stadt Je- ru- _ sa- lem! Wohl- auf, der Bräut- gam kommt, steht auf, die Lam- pen nehmt. Al- le- lu- ja! macht euch be- reit zu _ der Hoch- zeit, ihr müs- set ihm ent- ge- _ gen gehn.",
+    "Mit- ter- nacht heisst die- se Stun- de; sie ru- fen uns _ mit hel- lem Mun- _ de: wo seid ihr klu- gen Jung- _ frau- en?"
+   ],
+   "repeats": [
+    [
+     0,
+     27
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 180,
+   "bwv": "265",
+   "title": "Als Jesus Christus in der Nacht",
+   "key": "D:minor",
+   "text": [
+    "Als Je- sus Chri- stus in der Nacht, da- rin er ward ver- ra- then, auf un- ser Heil war ganz be- dacht, das- selb' uns zu er- stat- ten."
+   ]
+  },
+  {
+   "riemenschneider": 181,
+   "bwv": "319",
+   "title": "Gott hat das Evangelium",
+   "key": "B:phrygian",
+   "key_music21": "E:minor",
+   "text": [
+    "Gott hat das _ E- _ van- ge- li- _ um ge- ge- ben, _ dass _ wir wer- den fromm; die Welt acht' sol- chen _ Schatz nicht hoch, der meh- rer' Theil fragt _ nichts dar- nach, das ist ein Zei- _ chen _ vor dem jüng- sten Tag."
+   ]
+  },
+  {
+   "riemenschneider": 182,
+   "bwv": "14.5",
+   "title": "Wär’ Gott nicht mit uns diese Zeit",
+   "key": "G:minor",
+   "text": [
+    "Wär' _ Gott nicht mit uns die- se Zeit, so soll _ Is- _ ra- _ el sa- _ _ gen: die so ein _ ar- mes Häuf- _ lein sind, ver- acht' vor so viel _ Men- _ schen- kind, die an uns se- tzen _ Al- _ _ le.",
+    "wär' _ Gott nicht mit uns die- se Zeit, wir häl- _ ten _ musst _ ver- za- _ _ gen,"
+   ],
+   "repeats": [
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 183,
+   "bwv": "388",
+   "title": "Nun freut euch, lieben Christen, g’mein",
+   "key": "G:major",
+   "text": [
+    "Nun freut euch, lie- ben Chri- sten g'mein, und lasst _ uns frö- lich sprin- _ gen, was Gott an uns ge- wen- det hat, und sei- ne sü- sse Wun- der- that; gar theur' hat ers er- wor- _ ben.",
+    "dass wir ge- trost und all in Ein mit Lust _ und Lie- be sin- _ gen:"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 184,
+   "bwv": "4.8",
+   "title": "Christ lag in Todesbanden",
+   "key": "D:minor",
+   "text": [
+    "Christ lag in _ To- des- ban- _ den für un- ser Sünd' ge- _ ge- _ _ ben, Dess _ wir sol- len _ fröh- lich sein, Gott lo- ben und ihm _ dank- bar sein, und sin- gen _ Hal- le- lu- _ ja, Hal- le- lu- _ ja!",
+    "der ist wie- _ der er- stan- _ den und hat uns bracht das _ Le- _ _ ben"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 185,
+   "bwv": "387",
+   "title": "Nun freut euch, Gottes Kinder all’",
+   "key": "D:dorian",
+   "key_music21": "D:minor",
+   "text": [
+    "Nun freut euch, Got- tes Kin- der all', der Herr fährt auf mit gro- _ ssem Schall, lob- sin- get ihm, lob- sin- get ihm, lob- sin- _ get ihm mit hel- ler Stimm'!"
+   ]
+  },
+  {
+   "riemenschneider": 186,
+   "bwv": "254",
+   "title": "Ach Gott, erhör’ mein Seufzen",
+   "key": "D:minor",
+   "text": [
+    "Ach Gott, er- hör' mein Seuf- zen und Weh- kla- gen, lass mich in mei- ner Noth nicht gar ver- za- gen, du weisst mein'n Schmerz, er- kennst mein Herz, hast du mir's auf- er- legt, so hilf mir's tra- gen!"
+   ]
+  },
+  {
+   "riemenschneider": 187,
+   "bwv": "370",
+   "title": "Komm, Gott Schöpfer, heiliger Geist",
+   "key": "G:mixolydian",
+   "key_music21": "C:major",
+   "text": [
+    "Komm, Gott Schö- pfer, hei- li- ger Geist, be- such das Herz der Men- schen dein, mit Gna- _ den sie füll, wie du weisst, dass dein Ge- schöpf vor- hin sein."
+   ]
+  },
+  {
+   "riemenschneider": 188,
+   "bwv": "349",
+   "title": "Ich dank’ dir schon durch deinen Sohn",
+   "key": "F:major",
+   "text": [
+    "Ich dank' dir schon durch dei- nen Sohn, o Gott, für dei- ne Gü- te, dass du _ mich heut in die- _ ser Nacht so gnä- dig hast be- hü- _ tet."
+   ]
+  },
+  {
+   "riemenschneider": 189,
+   "bwv": "336",
+   "title": "Herr Jesu Christ, wahr’r Mensch und Gott",
+   "key": "A:major",
+   "text": [
+    "Herr Je- su Christ, wahr'r Mensch und Gott, der du litt'st Mar- ter, Angst und Spott, für mich am Kreuz auch end- lich starbst und mir dein's Va- ters Huld er- warbst."
+   ]
+  },
+  {
+   "riemenschneider": 190,
+   "bwv": "337",
+   "title": "Herr, nun laß in Friede",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Herr, nun lass in Frie- de le- bens- satt und mü- de, dei- nen Die- ner fah- ren zu den Him- mels- scha- ren, se- lig und im Stil- len, doch nach dei- nem Wil- len."
+   ]
+  },
+  {
+   "riemenschneider": 191,
+   "bwv": "73.5",
+   "title": "Von Gott will ich nicht lassen",
+   "key": "C:minor",
+   "text": [
+    "Von Gott will ich nicht lass- sen, denn er lässt nicht von mir, Er reicht mir sei- ne Hand, den A- bend wie den Mor- gen thut er mich wohl ver- sor- _ gen, sei wo ich woll' im Land.",
+    "führt mich auf rech- ter Stra- ssen, da ich sonst ir- ret sehr."
+   ],
+   "repeats": [
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 192,
+   "bwv": "321",
+   "title": "Gottlob, es geht nunmehr zu Ende",
+   "key": "B-:major",
+   "text": [
+    "Gott- lob, es geht nun- mehr zum En- de, der mei- ste Kampf ist nun voll- bracht; Drum lasst mich gehn, ich rei- se fort, mein Je- sus ist mein letz- tes Wort.",
+    "mein Je- sus reicht mir schon die Hän- de, mein Je- sus, der mich se- lig macht."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 193,
+   "bwv": "424",
+   "title": "Was bist du doch, o Seele, so betrübet",
+   "key": "A:minor",
+   "text": [
+    "Was bist du doch, o See- le _ so be- trü- bet, Was grämst du dich so äng- stig- lich, als wür- dest du drum nicht von Gott _ ge- _ lie- bet?",
+    "dass dir der Herr ein Kreuz zu _ tra- gen gie- bet?"
+   ],
+   "repeats": [
+    [
+     0,
+     11
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 194,
+   "bwv": "123.6",
+   "title": "Liebster Immanuel, Herzog der Frommen",
+   "key": "B:minor",
+   "text": [
+    "Lieb- ster Im- ma- nu- el, Her- zog der _ From- men, du mei- ner See- len Trost, komm, _ komm nur bald! Nichts kann auf Er- den mir lie- ber wer- den wenn ich, o Je- su, dich nur _ stets be- halt.",
+    "Du hast mir, höch- ster Schatz! mein Herz ge- _ nom- men, so ganz vor Lie- be brennt und _ nach dir wallt."
+   ],
+   "repeats": [
+    [
+     0,
+     22
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 196,
+   "bwv": "285",
+   "title": "Da der Herr Christ zu Tische saß",
+   "key": "C:minor",
+   "text": [
+    "Da der Herr Christ zu Ti- sche sass, zu- letzt _ das _ O- ster- lämm- lein ass, und wollt' _ von hin- nen Schei- den, sein'n Jüng- ern er treu- lich be- fahl, dass man all- zeit ver- künd'- gen soll sein'n Tod und bit- ter Lei- _ den."
+   ]
+  },
+  {
+   "riemenschneider": 197,
+   "bwv": "276",
+   "title": "Christ ist erstanden",
+   "key": "D:minor",
+   "text": [
+    "Christ ist er- _ stan- _ den von der _ Mar- _ ter al- _ _ le: des soll'n wir al- le froh _ sein; Chri- _ stus will un- _ ser Trost _ sein. Ky- ri- e- leis. Wär' er nicht er- _ stan- _ den, so wär' _ die _ Welt _ ver- gan- _ _ gen: seit dass er nun er- stan- den ist, so lob- _ ben _ wir den Her- ren Christ, Ky- rie e- leis! Al- le- lu- ja, al- _ le- lu- ja, al- _ le- lu- ja! Dess soll'n wir al- le froh _ sein; Chris- _ tus will un- ser Trost _ sein. Ky- rie- e- leis!"
+   ]
+  },
+  {
+   "riemenschneider": 198,
+   "bwv": "283",
+   "title": "Christus, der uns selig macht",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Chris- tus, der uns se- lig macht, kein Bös's hat be- _ gan- _ gen, der ward für _ uns in _ der Nacht als ein Dieb ge- _ fan- _ gen, ge- führt vor gott- lo- se Leut', und fälsch- lich ver- kla- _ _ _ get, ver- lacht, ver- _ höhnt und _ ver- speit, wie denn dei Schrift _ sa- _ _ _ get."
+   ]
+  },
+  {
+   "riemenschneider": 199,
+   "bwv": "343",
+   "title": "Hilf, Gott, daß mir’s gelinge",
+   "key": "G:minor",
+   "text": [
+    "Hilf, Gott, dass mir's ge- lin- ge, du ed- ler Schö- pfer mein, _ dass ich mag fröh- lich he- _ ben an, von dei- nem Wort zu sin- _ _ _ _ gen, Herr, du wollst mir bei- stahn.",
+    "die Wort' in Reim zu brin- gen, zu Lob dem Na- men dein,"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 200,
+   "bwv": "284",
+   "title": "Christus ist erstanden, hat überwunden",
+   "key": "C:mixolydian",
+   "key_music21": "G:minor",
+   "text": [
+    "Chri- stus ist er- stan- den, hat ü- ber- wun- den, Gnad' ist nun vor- han- _ den, Wahr- heit wird fun- den. Da- rum, lie- ben Leu- _ te, freut euch heu- _ te, lo- bet eu- ren _ Her- ren, Je- sum, den Kö- nig der Eh- _ ren."
+   ]
+  },
+  {
+   "riemenschneider": 201,
+   "bwv": "402",
+   "title": "O Mensch, bewein’ dein’ Sünde groß",
+   "key": "E-:major",
+   "text": [
+    "O Mensch, be- wein' _ dein' Sün- de gross, da- rum Chri- tus sein's _ Va- ters Schooss äu- ssert und kam auf Er- den. Den Tod- ten er das Le- ben gab, und legt' da- bei all' Krank- heit ab, bis _ sich die Zeit her- dran- ge, dass er für uns ge- op- fert würd, trüg uns- rer Sün- den schwe- re Bürd' wohl an dem Kreu- ze lan- ge.",
+    "Von ei- ner Jung- _ frau zart und rein für uns er hier ge- _ bo- ren ward, er wollt' der Mitt- ler wer- den."
+   ],
+   "repeats": [
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 202,
+   "bwv": "407",
+   "title": "O wir armen Sünder",
+   "key": "D:major",
+   "text": [
+    "O wir ar- men Sün- der! uns- re Mis- se- that, da- rin wir em- pfan- gen und ge- bo- ren sind, hat ge- bracht uns al- le in sol che gro- sse Noth, dass wir un- ter- wor- fen sind dem ew'- gen Tod. Ky- rie e- lei- _ son! Chri- _ _ ste e- lei- _ son! Ky- ri- e e- lei son!"
+   ]
+  },
+  {
+   "riemenschneider": 203,
+   "bwv": "403",
+   "title": "O Mensch, schau’ Jesum Christum an",
+   "key": "G:minor",
+   "text": [
+    "O Mensch, schau' Je- sum Chri- stum an, den wah- ren Mensch und Gott, der für uns hat ge- nug ge- than durch sei- nen bit- tern Tod. O wie gro- sse Angst _ und Pein durch drang das Her- ze mein."
+   ]
+  },
+  {
+   "riemenschneider": 204,
+   "bwv": "166.6",
+   "title": "Wer weiß, wie nahe mir mein Ende",
+   "key": "G:minor",
+   "text": [
+    "Wer weiss wie na- he mir mein En- de! hin geht die Zeit, her kommt der Tod. Mein Gott, ich bitt' durch Chri- sti Blut: mach's nur mit mei- nem _ En- de gut!",
+    "Ach wie ge- schwin- de und be- hen- de kann kom- men mei- ne To- des- noth."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 206,
+   "bwv": "412",
+   "title": "So gibst du nun, mein Jesu, gute Nacht",
+   "key": "G:minor",
+   "text": [
+    "So gibst du nun, mein Je- su, gu- te Nacht! So stirbst du denn, mein _ al- _ ler- lieb- stes Le- ben? Ja, du bist hin, dein Lei- den ist voll- bracht. Mein Gott is tot, sein _ _ Geist ist auf- ge- ge- _ ben, mein Gott ist tot, sein _ _ Geist ist auf- ge- ge- _ ben."
+   ]
+  },
+  {
+   "riemenschneider": 207,
+   "bwv": "295",
+   "title": "Des Heil’gen Geistes reiche Gnad’",
+   "key": "D:minor",
+   "text": [
+    "Des heil'- gen Gei- stes rei- che Gnad' die Her- zen der A- po- stel hat er- füllt mit sei- ner Gü- tig- keit, ge- schenkt der Spra- chen Un- ter- scheid."
+   ]
+  },
+  {
+   "riemenschneider": 208,
+   "bwv": "266",
+   "title": "Als vierzig Tag’ nach Ostern war",
+   "key": "B:phrygian",
+   "key_music21": "E:minor",
+   "text": [
+    "Als vier- zig Tag' nach O- _ _ _ _ _ stern war'n und Chri- _ stus wolt' _ gen Him- mel fahr'n, b'schied er sein' Jün- ger auf ein Berg, auf _ ein Berg, voll- en- det da sein Amt und Werk. Hal- _ _ _ _ le- lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 210,
+   "bwv": "275",
+   "title": "Christe, du Beistand deiner Kreuzgemeine",
+   "key": "D:dorian",
+   "key_music21": "A:minor",
+   "text": [
+    "Chri- ste, du Bei- stand dei- ner Kreuz- ge- _ mei- ne, ei- le, mit Hülf’ und Ret- tung uns er- schei- ne; steu- re den Fein- den: ih- re Blut- ge- _ rich- te ma- che zu nich- _ te, ma- che zu nich- te."
+   ]
+  },
+  {
+   "riemenschneider": 211,
+   "bwv": "426",
+   "title": "Weltlich’ Ehr’ und zeitlich Gut",
+   "key": "C:major",
+   "key_music21": "G:major",
+   "text": [
+    "Welt- lich Ehr' und zeit- _ lich _ _ Gut, Wol- lust und al- ler Ü- _ ber- muth ist e- ben wie ein Gras; al- le Pracht und stol- zer Ruhm ver- fällt wie ein' Wie- sen- blum; o Mensch, be- denk' e- ben _ das und ver- sor- _ _ _ _ ge- dich doch bass."
+   ]
+  },
+  {
+   "riemenschneider": 212,
+   "bwv": "329",
+   "title": "Herr, ich denk’ an jene Zeit",
+   "key": "E-:major",
+   "text": [
+    "Herr, ich denk' an je- ne Zeit, wenn ich die- sem kur- zen Le- ben we- gen mei- ner Sterb- lich- keit gu- te Nacht muss ge- ben, wenn ich werd' _ auf dein Ge- bot durch den Tod Al- les ü- ber- stre- ben."
+   ]
+  },
+  {
+   "riemenschneider": 213,
+   "bwv": "405",
+   "title": "O wie selig seid ihr doch, ihr Frommen",
+   "key": "D:minor",
+   "text": [
+    "O wie se- lig _ seid ihr doch, ihr _ From- men, die _ ihr durch den Tod zu _ Gott ge- _ kom- men! Ihr seid ent- gan- gen al- ler Noth, die uns noch hält ge- fan- _ gen."
+   ]
+  },
+  {
+   "riemenschneider": 214,
+   "bwv": "383",
+   "title": "Mitten wir im Leben sind",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Mit- ten wir im Le- ben sind _ mit dem Tod um- fan- _ gen; Das bist du, Herr, al- lei- _ ne. Uns reu- et uns'- re Mis- se- that, _ die dich, Herr, er- zür- net hat. Hei- li- ger Her- re _ Gott, hei- li- ger, star- ker Gott, hei- li- ger, barm- herz'- ger _ Hei- _ land, du e- wi- ger Gott, lass uns nicht ver- sin- _ _ ken in der bit- tern To- des- noth. Ky- rie e- lei- son!",
+    "wen such'n wir, der Hül- fe thu', _ dass wir Gnad' er- lan- _ gen?"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 215,
+   "bwv": "126.6",
+   "title": "Verleih’ uns Frieden gnädiglich",
+   "key": "A:minor",
+   "text": [
+    "Ver- leih' uns Frie- den _ gnä- dig- lich, Herr Gott, zu un- sern Zei- ten, es ist ja doch _ kein An- _ drer nicht, der _ für uns könn- te _ strei- ten, denn du, uns'r Gott _ al- lei- _ _ ne. Gieb un- sern Für- sten und _ der Ob- rig- keit Fried' und gut Re- gi- ment, dass wir un- ter _ ih- nen ein ge- ruh- ig und stil- les Le- ben füh- _ ren mö- gen in al- ler Gott- se- lig- keit und Ehr- _ _ bar- keit, A- _ _ _ _ _ _ men."
+   ]
+  },
+  {
+   "riemenschneider": 216,
+   "bwv": "60.5",
+   "title": "Es ist genug, so nimm, Herr, meinen Geist",
+   "key": "A:major",
+   "key_music21": "E:major",
+   "text": [
+    "Es ist ge- nug; so nimm, Herr mei- nen Geist zu Zi- _ ons Gei- stern hin, lös auf das Band, das all- ge- mäch- lich reisst be- frei- _ e die- sen Sinn, der sich nach sei- nem Got- te seh- net, der täg- lich klagt und nächt- lich thrä- net. Es ist ge- nub, es ist ge- nug."
+   ]
+  },
+  {
+   "riemenschneider": 217,
+   "bwv": "153.9",
+   "title": "Ach Gott, wie manches Herzeleid",
+   "key": "C:major",
+   "text": [
+    "Ach Gott, wie man- _ ches Her- _ ze- leid be- geg- net mir zu die- ser Zeit. Der schma- le Weg _ ist trüb- sal- voll, den ich zum Him- mel wan- dern soll."
+   ]
+  },
+  {
+   "riemenschneider": 218,
+   "bwv": "372",
+   "title": "Laß, o Herr, dein Ohr sich neigen",
+   "key": "G:minor",
+   "text": [
+    "Lass, o Herr, dein Ohr sich nei- gen, und stoss mich nicht von dir hin, weil ich arm und e- lend bin. Hü- te mei- ne Seel und Le- ben, die ich hei- lig dir er- ge- ben: reiss mich, dei- nen Knecht, aus Noth, der auf dich nur hofft, o Gott!",
+    "dir mein Wort zu Her- zen stei- gen,"
+   ],
+   "repeats": [
+    [
+     0,
+     7
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 219,
+   "bwv": "406",
+   "title": "O wie selig seid ihr doch, ihr Frommen",
+   "key": "D:minor",
+   "text": [
+    "O wie se- lig _ seid ihr doch, ihr From- men, die ihr durch den _ Tod zu Gott ge- kom- men! Ihr seid ent- gan- gen al- ler Noth, die uns noch hält ge- fan- gen."
+   ]
+  },
+  {
+   "riemenschneider": 220,
+   "bwv": "413",
+   "title": "Sollt’ ich meinem Gott nicht singen",
+   "key": "D:minor",
+   "key_music21": "F:major",
+   "text": [
+    "Sollt' _ ich _ mei- nem Gott _ nicht sin- gen? sollt' ich ihm nicht dank- _ bar sein? Ist doch _ nichts, als lau- ter Lie- ben, das sein treu- es Her- _ ze regt, das ohn' _ En- de hebt und trägt, die in sei- _ nem Dienst _ sich ü- ben. Al- les Ding währt sei- ne Zeit, Got- tes Lieb' _ in E- _ wig- keit.",
+    "Denn _ ich _ seh' in al- _ len Din- gen, wie so gut er's mit _ mir meint"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 221,
+   "bwv": "338",
+   "title": "Herr, straf’ mich nicht in deinem Zorn",
+   "key": "A:minor",
+   "text": [
+    "Herr, straf' mich nicht in dei- nem Zorn, das bitt ich dich von Her- zen, und zücht- ge mich nicht in dein'm Grimm, weil ich so voll Be- trüb- niss bin, und lei- de gro- sse Schmer- zen.",
+    "sonst bin ich ganz und gar ver- lor'n, mit dir ist nicht zu scher- zen,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 222,
+   "bwv": "391",
+   "title": "Nun preiset alle Gottes Barmherzigkeit",
+   "key": "G:major",
+   "text": [
+    "Nun prei- set al- le Got- tes Barm- her- zig- keit, lob' ihn mit Schal- le, du wer- the Chri- sten- heit! Er lässt dich freund- _ lich zu sich la- den. Freu- e dich, I- _ sra- el, sei- ner Gna- den."
+   ],
+   "repeats": [
+    [
+     32,
+     42
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 223,
+   "bwv": "346",
+   "title": "Ich dank’ dir, Gott, für all’ Wohltat",
+   "key": "C:major",
+   "text": [
+    "Ich dank' dir, Gott für all' Wohl- that, dass du uns hast so gnä- _ _ dig- lich die Nacht be- Hüt't durch dei- _ _ ne Güt', und bitt' nun fort, ach Gott, mein Hort, vor Sünd' und G'fahr mich heut' be- wahr', dass mir _ kein Bö- ses wi- _ _ der fahr."
+   ]
+  },
+  {
+   "riemenschneider": 224,
+   "bwv": "290",
+   "title": "Das walt’ Gott Vater und Gott Sohn",
+   "key": "F:major",
+   "text": [
+    "Das walt' Gott Va- ter und Gott Sohn, Gott heil'- ger Geist in's Him- _ mels Thron. Man dankt dir, eh' die Sonn' auf- geht; wann's Licht _ an- bricht, man _ vor dir steht."
+   ]
+  },
+  {
+   "riemenschneider": 225,
+   "bwv": "316",
+   "title": "Gott, der du selber bist das Licht",
+   "key": "G:minor",
+   "text": [
+    "Gott, der du _ sel- ber bist das Licht, dess Güt' und Treu- e stir- bet nicht, dir sei itzt Lob ge- sun- gen: und dei- ne Gnad' und Wun- der- that mich, da ich schlief, er- _ hal- ten hat.",
+    "nach- dem durch _ dei- ne gro- sse Macht der hel- le Tag die fin- stre Nacht so kräf- tig hat ver- drun- gen,"
+   ],
+   "repeats": [
+    [
+     0,
+     23
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 226,
+   "bwv": "333",
+   "title": "Herr Jesu Christ, du hast bereit’t",
+   "key": "G:minor",
+   "text": [
+    "Herr Je- _ su Christ, _ du hast be- reit't für uns- re mat- te See- len Wir tra- gen uns- re Sün- den- last; drum kom- men wir bei dir zu Gast und su- chen Rath und Hül- fe.",
+    "dein'n Leib _ und Blut _ zu ein'r Mahl- zeit thust uns zu Gä- sten wäh- len."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 227,
+   "bwv": "374",
+   "title": "Lobet den Herren, denn er ist sehr freundlich",
+   "key": "D:phrygian",
+   "key_music21": "G:minor",
+   "text": [
+    "Lo- bet den Her- ren, lo- bet _ den Her- ren, denn er ist sehr freund- lich, es ist sehr köst- lich, un- sern Gott zu lo- ben, un- sern Gott zu lo- ben sein Lob ist schön und lieb- lich an- zu- hö- ren. Lo- bet den Herr- ren, lo- bet _ den Her- ren!"
+   ]
+  },
+  {
+   "riemenschneider": 228,
+   "bwv": "286",
+   "title": "Danket dem Herren, denn er ist sehr freundlich",
+   "key": "A:minor",
+   "text": [
+    "Dan- ket dem Her- ren, denn er ist sehr freund- lich, und sei- ne Güt' und Wahr- heit blei- bet e- wig- lich."
+   ]
+  },
+  {
+   "riemenschneider": 229,
+   "bwv": "350",
+   "title": "Ich danke dir, o Gott, in deinem Throne",
+   "key": "G:minor",
+   "text": [
+    "Ich dan- ke dir, _ o Gott, in dei- nem Thro- _ ne, durch Je- sum Chri- tum, dei- nen lie- ben Soh- _ ne, dass du mich hast in die- ser Nacht be- vah- ret vor Scha- den und vor man- cher- lei Be- fah- ren, und bit- te dich, wollst _ mich an die- sem Ta- ge be- hü- ten auch vor Sün- den, _ Schand' und Pla- ge."
+   ]
+  },
+  {
+   "riemenschneider": 230,
+   "bwv": "273",
+   "title": "Christ, der du bist der helle Tag",
+   "key": "G:minor",
+   "key_music21": "B-:major",
+   "text": [
+    "Christ, der du bist der hel- le Tag, vor dir die _ Nacht _ nicht blei- ben mag; du leuch- test uns vom Va- ter her und bist des Lich- tes Pre- di- _ ger, und bist _ des Lich- tes Pre- di- ger."
+   ]
+  },
+  {
+   "riemenschneider": 231,
+   "bwv": "296",
+   "title": "Die Nacht ist kommen",
+   "key": "G:major",
+   "text": [
+    "Die Nacht ist kom- men, drin wir ru- hen sol- len; Gott walt zu _ From- men nach sein'm Wohl- ge- fal- len, dass wir uns le- gen, in sein'm G'leit und _ Se- gen sein'n Will'n zu pfle- gen."
+   ]
+  },
+  {
+   "riemenschneider": 232,
+   "bwv": "297",
+   "title": "Die Sonn’ hat sich mit ihrem Glanz gewendet",
+   "key": "D:minor",
+   "text": [
+    "Die Sonn' hat sich mit ih- rem Glanz _ ge- wen- det und, was sie soll, auf die- sen Tag woll _ en- det; die dun- kle Nacht dringt al- lent- hal- _ ben zu, bringt Men- schen, Vieh und al- le _ Welt zur Ruh'."
+   ]
+  },
+  {
+   "riemenschneider": 233,
+   "bwv": "154.3",
+   "title": "Werde munter, mein Gemüte",
+   "key": "A:major",
+   "text": [
+    "Wer- de mun- ter mein Ge- mü- te, und ihr Sin- ne geht her- für, da er mich den gan- zen Tag vor so manch- er schwe- ren Plag, hat er- hal- ten und be- schü- tzet, dass mich Sa- tan _ nicht be- schmi- tzet.",
+    "Dass ihr prei- set Got- tes Gü- te, die er hat ge- tan an mir,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 234,
+   "bwv": "320",
+   "title": "Gott lebet noch",
+   "key": "F:major",
+   "text": [
+    "Gott leb- et noch; See- _ le, was _ ver- zagst _ du doch? Gott ist gut, _ der aus Er- bar- _ men al- le Hülf' auf Er- den thut, der mit Kraft und Star- ken Ar- men ma- chet Al- _ les wohl und _ gut. Gott kann bes- _ ser als _ wir den- _ _ ken al- le Noth _ zum be- _ sten len- ken. See- _ le, so be- den- _ ke doch: lebt _ doch un- _ ser Herr Gott _ noch."
+   ]
+  },
+  {
+   "riemenschneider": 235,
+   "bwv": "325",
+   "title": "Heilig, heilig",
+   "key": "F:major",
+   "text": [
+    "Hei- lig, hei- lig, hei- _ lig bist du Herr Gott Ze- ba- oth! Al- le Lan- _ de sind sei- _ ner Eh- re voll. Ho- si- an- na in der Hö- _ he. Ge- lobt sei der _ da kommt im Na- men des Herrn. Ho- si- _ an- na in der _ Hö- he!"
+   ]
+  },
+  {
+   "riemenschneider": 236,
+   "bwv": "335",
+   "title": "O Jesu, du mein Bräutigam",
+   "key": "B:minor",
+   "text": [
+    "O Je- su, du mein Bräu- _ _ ti- gam, der _ du aus Lieb' am Kreu- zes- stamm für mich den Tod ge- lit- ten hast, ge- _ nom- men weg der Sün- _ _ den Last.",
+    "Herr Je- su Christ mein's Le- _ _ bens Licht, mein _ Hort, mein Trost mein Zu- ver- sicht, auf Er- den bin ich nur ein Gast, und _ drückt mich sehr der Sün- _ _ den Last."
+   ]
+  },
+  {
+   "riemenschneider": 237,
+   "bwv": "423",
+   "title": "Was betrübst du dich, mein Herze",
+   "key": "G:minor",
+   "text": [
+    "Was be- trübst du dich, mein _ Her- ze, wa- rum grämst du dich in _ mir? Sa- ge, was für Noth dich _ Schmer- ze, wa- rum ist kein Muth in dir? Was für Un- glück hat dich trof- _ fen und wo bleibt dein freu- dig Hof- fen? Wo ist dei- ne Zu- ver- sicht, die zu Gott sonst war ge- richt't?"
+   ]
+  },
+  {
+   "riemenschneider": 238,
+   "bwv": "310",
+   "title": "Es wird schier der letzte Tag herkommen",
+   "key": "E:minor",
+   "text": [
+    "Es wird Schier der _ letz- te Tag her- _ kom- men, denn die Bos- heit hat sehr zu- ge- nom- men; was Chri- stus _ hat vor _ ge- sagt, das wird _ jeztz be- klagt."
+   ]
+  },
+  {
+   "riemenschneider": 239,
+   "bwv": "292",
+   "title": "Den Vater dort oben",
+   "key": "C:major",
+   "text": [
+    "Den Va- ter dort o- ben wol- len wir nun lo- ben, der uns als ein mil- der Gott gnä- dig- lich ge- spei- set hat, und Chris- tum sei- nen Sohn, durch wel- chen der Se- gen kommt vom al- ler- höch- sten Thron."
+   ]
+  },
+  {
+   "riemenschneider": 240,
+   "bwv": "396",
+   "title": "Nun sich der Tag geendet hat",
+   "key": "A:minor",
+   "text": [
+    "Nun sich der Tag ge- en- det hat, und kei- ne Sonn' mehr scheint, schläft Al- les, was sich ab- ge- matt', und was zu- vor ge- weint."
+   ]
+  },
+  {
+   "riemenschneider": 241,
+   "bwv": "425",
+   "title": "Was willst du dich, o meine Seele, kränken",
+   "key": "D:minor",
+   "text": [
+    "Was willst du dich, o mei- _ ne See- le, krän- _ ken? Meinst du, dass Gott nicht kann an dich ge- den- _ ken? Er weiss gar wohl, wann er _ dir hel- fen soll; denn er ist selbst der Gnad' _ und _ Gü- te voll. Halt ihm _ nur _ stil- _ le; es ge- het so sein Wil- le, Wie kann er dich doch las- sen in den Ban- _ den. Du bist ja sei- _ ne Braut. Wer hofft in Gott und dem ver- traut, _ wird nim- mer- mehr _ zu _ Schan- _ den."
+   ]
+  },
+  {
+   "riemenschneider": 242,
+   "bwv": "435",
+   "title": "Wie bist du, Seele, in mir so gar betrübt",
+   "key": "E:minor",
+   "text": [
+    "Wie bist du See- le in mir so gar be- trübt? Dein Hei- land le- bet, der dich ja treu- lich liebt, er- bieb dich gänz- lich sei- nem Wil- len, er kann al- lein dein Trau- ern _ stil- len."
+   ]
+  },
+  {
+   "riemenschneider": 243,
+   "bwv": "356",
+   "title": "Jesu, du mein liebstes Leben",
+   "key": "G:minor",
+   "text": [
+    "Je- su, du _ mein lieb- stes Le- ben, mei- _ ner See- _ len Bräu- ti- gam, Je- su, mein- _ e Freud und Won- ne, du mein Hoff- _ nung, Schatz und Teil, mein Er- lö- _ sung, Schmuck und Heil",
+    "der du bist _ für mich ge- ge- ben an _ des bit- _ tern Kreu- zes Stamm,"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 244,
+   "bwv": "357",
+   "title": "Jesu, Jesu, du bist mein",
+   "key": "C:minor",
+   "text": [
+    "Je- su, Je- su, do bist _ mein, weil ich muss auf Er- den _ Wal- len; lass mich ganz dein ei- gen _ sein, lass mein Le- _ ben dir ge- _ fal- len Dir will ich mich ganz er- ge- ben, und im To- de an dir kle- ben, dir ver- trau- e ich al- lein, Je- su, Je- _ su, _ _ du bist _ mein."
+   ]
+  },
+  {
+   "riemenschneider": 245,
+   "bwv": "274",
+   "title": "Christe, der du bist Tag und Licht",
+   "key": "G:minor"
+  },
+  {
+   "riemenschneider": 246,
+   "bwv": "411",
+   "title": "Singt dem Herrn ein neues Lied",
+   "key": "G:major",
+   "text": [
+    "Singt dem Herrn ein neu- es Lied: die Ge- mei- ne soll ihn lo- ben, Is- ra- el er- freu' sich des- sen, wel- cher ihn ge- ma- chet hat, und in Aeng- sten schaf- fet Rath: Sein- er soll er nicht _ ver- ges- sen.",
+    "weil er ih- ren Gren- zen Fried' hat ver- lie- hen hoch von o- ben."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 248,
+   "bwv": "177.4",
+   "title": "Sei Lob und Ehr’ dem höchsten Gut",
+   "key": "G:major",
+   "text": [
+    "Sei Lob und Ehr' _ cem höch- sten Gut, dem Va- _ ter _ al- ler Gü- _ te, mit sei- nem rei- chen Trost _ er- füllt, dem Gott, der al- len _ Jam- mer stillt: gebt un- _ serm Gott die Eh- _ re!",
+    "dem Gott, der al- _ le Wun- der thut, dem Gott, _ der _ mein Ge- mü- _ the"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 249,
+   "bwv": "260",
+   "title": "Allein Gott in der Höh’ sei Ehr’",
+   "key": "G:major",
+   "text": [
+    "Al- _ lein Gott in der Höh' sei Ehr' und Dank für _ sei- _ ne Gna- _ _ de, Ein Wohl- ge- fall'n Gott an _ uns hat, nun ist gross Fried ohn' Un- ter- lass, all' Fehd' hat nun _ ein En- _ _ de.",
+    "da- _ rum, dass nun und nim- mer- mehr uns rüh- ren _ kann _ kein Scha- _ _ de!"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 250,
+   "bwv": "303",
+   "title": "Ein’ feste Burg ist unser Gott",
+   "key": "D:major",
+   "text": [
+    "Ein' fe- ste Burg _ ist un- _ ser Gott, ein' gu- te Wehr und _ Waf- _ _ fen. Der alt' _ bö- se Feind, mit Ernst er's jetzt meint, gross Macht und viel _ List sein grau- sam Rüst- _ zeug ist, auf Erd'n ist nicht sein's _ Glei- _ _ chen.",
+    "Er hilft uns frei _ aus al- _ ler Noth, die uns jetzt hat be- _ trof- _ _ fen."
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 251,
+   "bwv": "345",
+   "title": "Ich bin ja, Herr, in deiner Macht",
+   "key": "G:minor",
+   "text": [
+    "Ich bin ja, _ _ Herr, _ in dei- _ _ ner _ Macht, du hast mich _ _ an _ das Licht _ _ ge- _ bracht, und du er- hältst mir _ auch das Le- ben, Wo, wie _ und _ wann ich ster- _ _ ben _ soll, das weisst du, Va- _ _ ter, _ mehr als _ wohl.",
+    "du ken- nest _ _ mei- _ ner Mon- _ _ den _ Zahl, weisst, wann ich _ _ die- _ sem Jam- _ _ mer- _ thal auch wie- der gu- te _ Nacht soll ge- ben."
+   ],
+   "repeats": [
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 252,
+   "bwv": "362",
+   "title": "Jesu, nun sei gepreiset",
+   "key": "B-:major",
+   "text": [
+    "Je- su, nun sei ge- prei- _ _ set zu die- sem neu- _ en Jahr, für dein' Güt' uns _ _ be- _ wei- set in al- _ ler _ Noth _ und G'fahr: Das wir in gu- ter Stil- le das alt' Jahr hab'n er- fül- let. Wir woll'n _ uns dir er- ge- ben jetzt- und _ und _ im- _ mer- dar: be- hüt' uns Leib und Le- ben hin- fort das gan- _ _ ze _ Jahr! be- hüt' uns Leib und Le- ben hin- fort das gan- _ _ ze _ Jahr!",
+    "Dass wir ha- ben er- le- _ _ bet die neu' fröh- li- _ che Zeit, die vol- ler Gna- _ _ den _ schwe- bet und ew'- _ ger _ Se- _ lig- keit."
+   ],
+   "repeats": [
+    [
+     0,
+     34
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 253,
+   "bwv": "77.6",
+   "title": "Ach Gott, vom Himmel sieh’ darein",
+   "key": "D:phrygian",
+   "key_music21": "G:minor",
+   "text": [
+    "Ach Gott, vom Him- mel sieh' _ da- rein und lass dich dess er- _ _ bar- _ men, dein Wort man lässt nicht _ ha- ben wahr, der Glaub ist auch ver- lo- schen gar bei al- len Men- schen- kin- _ dern.",
+    "wie we- nig sind der Heil'- _ gen dein, ver- las- sen sind wir _ _ Ar- _ men:"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 254,
+   "bwv": "25.6",
+   "title": "Weg, mein Herz, mit den Gedanken",
+   "key": "C:major",
+   "text": [
+    "1._Weg, mein Herz, mit den Ge- dan- ken, als ob du ver- _ _ sto- ssen _ wärst, Bist du bös und un- ge- recht? Ei so ist Gott fromm und schlecht. Hast du Zorn und _ Tod ver- die- net? Sin- ke nicht, Gott ist ver- süh- net.",
+    "bleib in Got- tes Wort und Schran- ken, da du an- ders _ _ re- den _ hörst.",
+    "2._Freu' dich sehr, o mei- ne Seel- le, und ver- giss all _ _ Noth und _ Qual, Sei- ne Freud' und Herr- lich- keit sollst du seh'n in E- wig- keit, mit den Eng- eln _ ju- bi- lie- ren, e- wig, e- wig tri- um- phie- ren.",
+    "weil dich nun Chris- tus, dein Her- re, ruft aus die- sem _ _ Jam- mer- _ thal."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 255,
+   "bwv": "64.4",
+   "title": "Was frag’ ich nach der Welt",
+   "key": "D:major",
+   "text": [
+    "Was frag' ich nach der Welt, und al- len ih- ren Schä- tzen, wenn ich mich nur an dir, mein Je- su, kann er- gö- tzen? Dich hab' ich ein- zig mir zur Wol- lust vor- ge- stellt: Du, du bist mei- ne Lust: was frag' ich _ nach der Welt!"
+   ]
+  },
+  {
+   "riemenschneider": 256,
+   "bwv": "194.6",
+   "title": "Jesu, deine tiefen Wunden",
+   "same_as": 64,
+   "key": "B-:major",
+   "text": [
+    "1._Freu' dich sehr, o mei- ne See- le und ver- giss all Noth und Qual, Sei- ne Freud' und Herr- lich- keit sollst du seh'n in E- wig- keit, mit _ den Eng- eln ju- bi- lie- ren, e- wig, e- wig tri- um- phie- ren.",
+    "weil dich nun Chri- stus, dein Her- re, ruft aus die- sem Jam- mer- thal.",
+    "2._Je- su, dei- ne tie- fen Wun- den, dei- ne Qual und bit- tern Tod, Wenn mir fällt was Ar- ges ein, lass mich den- ken dei- ner Pein, dass _ ich dei- ne Angst und Schmer- zen, wohl er- wäg' in mei- nem Her- zen.",
+    "lass mir ge- ben al- le Stun- den, Trost in Leib's und See- le- noth!"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 257,
+   "bwv": "194.12",
+   "title": "Nun laßt uns Gott, dem Herren",
+   "same_as": 93,
+   "key": "B-:major",
+   "text": [
+    "1._Wach' auf, mein Herz, _ und sin- ge dem Schöp- fer al- _ ler Din- ge, dem Ge- ber al- ler Gü- ter, dem from- men Men- _ _ schen Hü- _ _ _ ter.",
+    "2._Nun lasst uns Gott, _ dem Her- ren, Dank sa- gen und _ ihn eh- ren, von we- gen sei- ner Ga- ben, die wir em- pfan- _ _ gen ha- _ _ _ ben."
+   ]
+  },
+  {
+   "riemenschneider": 258,
+   "bwv": "378",
+   "title": "Mein’ Augen schließ’ ich jetzt in Gottes Namen zu",
+   "key": "G:major",
+   "text": [
+    "Mein' Au- gen schliess' ich jetzt in Got- tes Na- men zu, die- weil der mü- de Leib be- geh- ret sei- ne Ruh', weiss _ a- ber nicht, ob ich den Mor- gen möcht' et- le- ben; es könn- te mich der Tod viel- leicht noch heut' um- ge- ben."
+   ]
+  },
+  {
+   "riemenschneider": 259,
+   "bwv": "42.7",
+   "title": "Verleih’ uns Frieden gnädiglich",
+   "same_as": 91,
+   "key": "F#:minor",
+   "text": [
+    "Ver- leih' uns Frie- den _ gnä- dig- lich, Herr Gott, zu uns- _ ern Zei- ten, es ist ja doch _ kein An- _ drer nicht der _ für uns könn- te _ strei- ten denn du, uns'r Gott _ al- lei- _ _ ne. Gieb un- sern Für- sten und _ der Ob- rig- keit Fried' und gut _ _ Re- gi- ment, dass wir _ un- ter _ ih- nen ein ge- ruh- ig und stil- les Le- ben _ füh- _ ren mö- gen in al- ler Gott- se- lig- keit und Ehr- _ _ bar- keit A- _ _ _ _ _ _ men."
+   ]
+  },
+  {
+   "riemenschneider": 260,
+   "bwv": "307",
+   "title": "Es ist gewißlich an der Zeit",
+   "key": "B-:major",
+   "text": [
+    "Es ist _ ge- wiss- lich an der Zeit, dass _ Got- tes Sohn _ wird kom- men Dann wird das La- chen wer- _ den theu'r, wann Al- les soll ver- gehn im Feu'r, wie _ Pe- trus da- _ von zeu- get.",
+    "in sei- _ ner gro- ssen Herr- lich- keit, zu _ rich- ten Bös' _ und From- men."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 261,
+   "bwv": "279",
+   "title": "Christ lag in Todesbanden",
+   "key": "E:minor"
+  },
+  {
+   "riemenschneider": 262,
+   "bwv": "2.6",
+   "title": "AAch Gott, vom Himmel sieh’ darein",
+   "key": "D:phrygian",
+   "key_music21": "G:minor",
+   "text": [
+    "Ach Gott, vom Him- mel sieh' _ da- rein und lass dich dess er- bar- _ men, dein Wort man lässt nicht _ ha- ben wahr, der Glaub' _ ist auch ver- lo- schen gar bei al- len Men- schen- kin- _ _ dern.",
+    "wie we- nig sind der Heil'- _ gen dein, ver- las- sen sind wir Ar- _ men:"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 263,
+   "bwv": "227.11",
+   "title": "Jesu, meine Freude",
+   "key": "E:minor",
+   "text": [
+    "Je- su, mei- ne Freu- de, mei- nes Her- zens Wei- de, Je- _ su, mei- ne Zier! Got- tes Lamm, mein Bräu- ti- gam, au- sser dir soll mir auf _ Er- den nichts sonst Lie- bers _ wer- den.",
+    "ach wie lang', ach lan- ge ist dem Her- zen ban- ge und _ ver- langt nach dir!"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 264,
+   "bwv": "361",
+   "title": "Jesu, meines Herzens Freud’",
+   "key": "B-:major",
+   "text": [
+    "Je- su, _ mei- _ nes Her- zens Freud', sü- sser _ Je- _ su! Mei- _ ner _ See- _ len Se- lig- keit, sü- sser _ Je- _ su! Des Ge- _ mü- thes _ Si- cher- heit, sü- sser _ Je- _ su! Je- _ su, _ sü- _ sser _ Je- _ su!"
+   ]
+  },
+  {
+   "riemenschneider": 265,
+   "bwv": "144.6",
+   "title": "Was mein Gott will, das g’scheh’ allzeit",
+   "key": "B:minor",
+   "text": [
+    "Was mein Gott will, das g'scheh' all- zeit, sein Will' der ist der be- _ _ ste; Er hilft aus Noth, der From- _ _ me Gott, und züch- ti- get mit Ma- ssen. Wer _ Gott ver- traut, fest auf ihn baut, den will er nicht ver- las- _ _ sen.",
+    "zu hel- fen den'n er ist be- reit, die an ihn glau- ben fe- _ _ ste."
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 266,
+   "bwv": "48.7",
+   "title": "Herr Jesu Christ, du höchstes Gut",
+   "key": "G:minor",
+   "text": [
+    "Herr Je- su Christ, du höch- stes Gut, du Brunn- quell al- ler Gna- den, und in mir hab' der Pfei- le viel, die im Ge- wis- _ sen _ oh- ne Ziel mich _ ar- men Sün- _ _ der _ drü- cken.",
+    "sieh doch, wie ich in mei- nem Muth mit Schmer- zen bin be- la- den,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 267,
+   "bwv": "90.5",
+   "title": "Vater unser im Himmelreich",
+   "key": "D:minor",
+   "text": [
+    "Va- ter un- ser im Him- mel- reich, der du uns al- le hei- ssest gleich Brü- der sein und dich ru- fen an, und willst das Be- ten von uns ha'n, gib, dass nicht bet' _ al- lein der Mund, hilf, dass es geh' aus Her- zens Grund."
+   ]
+  },
+  {
+   "riemenschneider": 268,
+   "bwv": "389",
+   "title": "Nun lob’, mein’ Seel’, den Herren",
+   "key": "C:major",
+   "text": [
+    "Nun lob', mein' Seel', den Her- _ ren, was in _ mir ist, den Na- _ men sein, hat dir _ dein' Sünd' ver- ge- _ ben und heilt _ dein' Schwach- _ heit gross, er- rett' dein ar- mes Le- _ _ ben, nimmt dich in sei- _ nen Schoss, mit rei- chem Trost be- schüt- _ _ _ _ tet, ver- jüngt _ dem Ad- _ ler gleich, der Kön'g schafft recht, be- hü- _ tet, die leid'n in sei- _ _ _ nem Reich.",
+    "sein' Wohl- that thut er meh- _ ren, ver- giss _ es nicht, o Her- _ ze mein,"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 269,
+   "bwv": "353",
+   "title": "Jesu, der du meine Seele",
+   "key": "G:minor",
+   "text": [
+    "Je- su, der du mei- ne _ See- le hast durch dei- nen bit- tern Tod kräf- tig- lich her- aus- ge- _ ris- sen und mich Sol- _ ches las- sen wis- sen durch dein an- ge- neh- mes Wort: sei doch itzt, o _ Gott, mein Hort.",
+    "aus des Teu- fels fin- strer _ Höh- le und der schwe- ren Sün- den- noth"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 272,
+   "bwv": "348",
+   "title": "Ich dank’ dir, lieber Herre",
+   "key": "B-:major",
+   "text": [
+    "Ich dank' dir, lie- ber Her- _ re, dass du mich hast _ _ _ be- wahrt in die- ser Nacht Ge- fäh- _ re, da- rin ich lag _ _ _ so hart mit Fin- ster- niss um- fan- _ _ gen, da- zu in gro- sser Noth, da- raus ich bin ent- gan- _ _ gen, halfst du mir Her- _ _ _ re Gott!"
+   ]
+  },
+  {
+   "riemenschneider": 273,
+   "bwv": "80.8",
+   "title": "Ein’ feste Burg ist unser Gott",
+   "key": "D:major",
+   "text": [
+    "Ein' fe- ste Burg _ ist un- _ ser Gott, ein' gu- te Wehr und _ Waf- _ _ fen. Der alt' _ bö- se Feind, mit Ernst er's jetzt meint, gross Macht und viel List sein grau- sam Rüst- _ zeug ist, auf Erd'n ist nicht sein's _ Glei- _ _ chen.",
+    "Er hilft uns frei _ aus al- _ ler Noth, die uns jetzt hat be- _ trof- _ _ fen."
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 274,
+   "bwv": "397",
+   "title": "O Ewigkeit, du Donnerwort",
+   "key": "F:major",
+   "text": [
+    "O _ E- wig- keit, du Don- ner- wort! O _ Schwert, das durch die See- le bohrt! O An- fang son- der En- de! Denn wird sich en- de die- se Pein, wenn Gott nicht mehr wird e- wig sein.",
+    "O _ E- wig- keit, Zeit oh- ne Zeit! Ich _ weiss vor gro- sser Trau- rig- keit nicht, wo ich mich hin- wen- de."
+   ],
+   "repeats": [
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 275,
+   "bwv": "393",
+   "title": "O Welt, sieh’ hier dein Leben",
+   "key": "A:major",
+   "text": [
+    "O Welt, sieh' hier _ dein Le- ben am _ Stamm des Kreu- zes schwe- ben, dein Heil sinkt in _ _ den _ Tod, der gro- sse Fürst _ der Eh- ren lässt _ wil- lig sich be- schwe- ren mit Schlä- gen, Hohn und gro- ssem Spott."
+   ]
+  },
+  {
+   "riemenschneider": 276,
+   "bwv": "375",
+   "title": "Lobt Gott, ihr Christen allzugleich",
+   "key": "G:major",
+   "text": [
+    "Lobt Gott, ihr Chris- ten all- zu- _ gleich, in sei- _ nem höch- sten Thron, der heut' auf schleusst _ sein Him- mel- _ _ reich und schenkt uns sei- nen Sohn, _ _ _ _ und schenkt uns sei- nen Sohn."
+   ]
+  },
+  {
+   "riemenschneider": 277,
+   "bwv": "340",
+   "title": "Herzlich lieb hab’ ich dich, o Herr",
+   "key": "C:major",
+   "key_music21": "A:minor",
+   "text": [
+    "Herz- lich lieb hab' ich _ dich, o Herr, ich bitt': woll'st sein von _ mir nicht fern mit dei- ner Hilf' _ und Gna- den. Herr, wenn mir gleich mein _ Herz zer- bricht, so bist du doch _ mein' _ Zu- ver- sicht, mein Heil _ und mein- _ es Herz- ens Trost, der mich durch sein _ Blut hat _ er- löst. Herr Je- su Christ, mein Gott _ und Herr, _ mein _ Gott _ und Herr, in Schan- den lass mich nim- mer- mehr.",
+    "Die gan- ze Welt er- _ freut fich nicht, nach Himm'l und Er- de _ frag' ich nicht, wenn ich dich nur _ kann ha- be."
+   ],
+   "repeats": [
+    [
+     0,
+     25
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 278,
+   "bwv": "436",
+   "title": "Wie schön leuchtet der Morgenstern",
+   "key": "E:major",
+   "text": [
+    "Wie schön leuch- _ tet der Mor- gen- stern woll Gnad' und Wahr- heit von dem Herrn, die sü- sse Wur- zel Jes- se; Lieb- lich, freund- lich, schön und herr- lich, gross und ehr- lich, reich von Ga- ben, hoch und sehr präch- tig er- ha- ben.",
+    "du Sohn Da- _ vids aus Ja- kobs Stamm, mein Kö- nig und mein Bräu- ti- gam, hast mir mein Herz be- ses- sen."
+   ],
+   "repeats": [
+    [
+     0,
+     23
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 279,
+   "bwv": "48.3",
+   "title": "Ach Gott und Herr, wie groß und schwer",
+   "key": "B-:major",
+   "text": [
+    "Ach Gott und Herr, wie gross und schwer sind mein' be- gang- ne _ Sün- den! Da ist Nie- mand, der hel- _ fen kann, in die- ser Welt _ zu fin- _ _ den."
+   ]
+  },
+  {
+   "riemenschneider": 280,
+   "bwv": "304",
+   "title": "Eins ist not, ach Herr, dies Eine",
+   "key": "D:major",
+   "text": [
+    "Eins ist _ noth, ach Herr, dies Ei- ne leh- re mich er- ken- _ nen _ doch: al- les _ An- dre, wie's auch schei- ne, ist ja nur ein schwe- _ res _ Joch, da- _ run- ter das Her- ze sich _ na- get und _ pla- get, und den- noch kein wah- res Ver- gnü- gen er- ja- get; er- _ lang ich dies Ei- ne, das _ Al- les er- setzt, so werd ich mit Ei- nem in Al- lem er- götzt."
+   ]
+  },
+  {
+   "riemenschneider": 281,
+   "bwv": "89.6",
+   "title": "Wo soll ich fliehen hin",
+   "key": "G:minor",
+   "text": [
+    "Wo soll ich flie- hen hin, weil ich be- schwe- ret bin, mit vie- len, gro- ssen Sün- den? Wo kann ich Ret- tung fin- den? Wann al- le Welt her- kä- me, mein Angst sie nicht weg- _ neh- me."
+   ]
+  },
+  {
+   "riemenschneider": 282,
+   "bwv": "25.6",
+   "title": "Freu’ dich sehr, o meine Seele",
+   "same_as": 254,
+   "key": "C:major",
+   "text": [
+    "1._Weg, mein Herz, mit den Ge- dan- ken, als ob du ver- _ _ sto- ssen _ wärst, Bist du bös und un- ge- recht? Ei so ist Gott fromm und schlecht. Hast du Zorn und _ Tod ver- die- net? Sin- ke nicht, Gott ist ver- süh- net.",
+    "bleib in Got- tes Wort und Schran- ken, da du an- ders _ _ re- den _ hörst.",
+    "2._Freu' dich sehr, o mei- ne Seel- le, und ver- giss all _ _ Noth und _ Qual, Sei- ne Freud' und Herr- lich- keit sollst du seh'n in E- wig- keit, mit den Eng- eln _ ju- bi- lie- ren, e- wig, e- wig tri- um- phie- ren.",
+    "weil dich nun Chris- tus, dein Her- re, ruft aus die- sem _ _ Jam- mer- _ thal."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 283,
+   "bwv": "227.7",
+   "title": "Jesu, meine Freude",
+   "key": "E:minor",
+   "text": [
+    "Je- su, mei- ne Freu- de, mei- nes Her- zens Wei- de, Je- _ su, mei- ne Zier! Got- tes Lamm, mein Bräu- ti- gam, au- sser dir soll mir auf Er- den nichts sonst lie- ber's wer- den.",
+    "ach wie lang', ach lan- ge ist dem Her- zen ban- ge und _ ver- langt nach dir!"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 284,
+   "bwv": "127.5",
+   "title": "Herr Jesu Christ, wahr’r Mensch und Gott",
+   "key": "C:mixolydian",
+   "key_music21": "F:major",
+   "text": [
+    "Herr Je- su Christ, wahr'r Mensch und Gott, der du litt'st Mar- ter, Angst und Spott, für mich am _ Kreuz auch end- lich starbst und mir dein's Va- ters Huld er- warbst. Ich bitt' durch bit- ter Lei- den dein, du wollst mir Sün- der gnä- dig sein!"
+   ]
+  },
+  {
+   "riemenschneider": 285,
+   "bwv": "257",
+   "title": "Wär’ Gott nicht mit uns diese Zeit",
+   "key": "A:minor",
+   "text": [
+    "Wär' Gott _ nicht _ mit _ uns die- se Zeit, so soll I- _ sra- el sa- gen: die so ein ar- _ mes Häuf- lein sind, ver- acht' vor _ so viel Men- schen- kind, die an uns _ se- tzen _ Al- le.",
+    "wär' Gott _ nicht _ mit _ uns die- se Zeit, wir hät- ten _ musst ver- za- gen,"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 286,
+   "bwv": "270",
+   "title": "Befiehl du deine Wege",
+   "key": "F#:phrygian",
+   "key_music21": "B:minor",
+   "text": [
+    "Be- fiehl du dei- ne We- ge, und was dein Her- _ ze kränkt, Der Wol- _ ken, Luft und Win- den gibt We- ge, Lauf _ und Bahn, der wird _ auch We- ge fin- den, da dein Fuss ge- hen kann.",
+    "der al- ler- treu- sten Pfle- ge des, der den Him- _ mel lenkt."
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 287,
+   "bwv": "331",
+   "title": "Herr, ich habe mißgehandelt",
+   "key": "A:minor",
+   "text": [
+    "Herr, ich ha- be miss- ge- han- delt, ja mich drückt der Sün- den Last; und jetzt wollt' ich gern aus Schre- cken mich vor dei- nem Zorn ver- ste- cken.",
+    "ich bin nicht den Weg ge- wan- delt, den du mir ge- zei- get hast,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 288,
+   "bwv": "314",
+   "title": "Gelobet seist du, Jesu Christ",
+   "key": "A:major",
+   "text": [
+    "Ge- lo- bet seist du, Je- su Christ, dass _ du Mensch ge- _ bo- ren bist von ei- ner _ Jung- frau, das _ ist wahr, dess freu- et sich der En- _ _ _ _ gel Schaar. Al- le- lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 289,
+   "bwv": "392",
+   "title": "Nun ruhen alle Wälder",
+   "key": "B-:major",
+   "text": [
+    "Nun ru- hen al- _ le Wäl- der, Vieh, _ Mensch- en, Städt' und _ Fel- der, es schläft die gan- _ _ ze _ Welt; ihr a- ber mei- _ ne Sin- nen, auf, _ auf! ihr sollt be- gin- nen, was eu- rem Schö- pfer _ _ wohl- ge- fällt."
+   ]
+  },
+  {
+   "riemenschneider": 290,
+   "bwv": "9.7",
+   "title": "Es ist das Heil uns kommen her",
+   "key": "E:major",
+   "text": [
+    "Es ist das Heil _ uns kom- men her von _ Gnad _ und _ lau- ter Gü- _ te, Der Glaub' sieht Je- sum Chri- _ stum an, der hat g'nug für uns _ all' ge- than, er ist _ der Mitt- ler wor- _ den.",
+    "die Werk', die hel- _ fen nim- mer- mehr, sie _ mö- _ gen _ nicht be- hü- _ ten."
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 291,
+   "bwv": "94.8",
+   "title": "Was frag’ ich nach der Welt",
+   "key": "D:major",
+   "text": [
+    "Was frag' ich _ nach der Welt, und al- len ih- ren Schä- _ tzen, wenn ich mich nur an dir, mein Je- su, kann er- _ _ gö- _ _ tzen? Dich hab' ich ein- zig mir zur Wol- lust vor- ge- stellt: Du, du bist mei- ne Lust: was frag' ich _ nach _ _ der Welt!"
+   ]
+  },
+  {
+   "riemenschneider": 292,
+   "bwv": "101.7",
+   "title": "Nimm von uns, Herr, du treuer Gott",
+   "key": "D:minor",
+   "text": [
+    "Nimm von uns, Herr, du treu- er Gott die schwe- re Straf' und gro- sse Noth, die wir mit _ Sün- den oh- ne Zahl ver- die- net ha- ben all- zu- mal. Be- hüt' vor Krieg und theu- rer Zeit, vor Seu- chen, _ Feu'r und gro- ssem Leid."
+   ]
+  },
+  {
+   "riemenschneider": 293,
+   "bwv": "69.6-a",
+   "title": "Was Gott tut, das ist wohlgetan",
+   "key": "G:major",
+   "text": [
+    "Was Gott thut, das ist wohl- ge- than, es bleibt ge- recht sein Wil- le; Er ist mein Gott, der in der Noth mich wohl weiss zu er- hal- ten: drum lass' ich ihn nur wal- ten.",
+    "wie er fängt mei- ne Sa- chen an, will ich ihm hal- ten stil- le."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 294,
+   "bwv": "113.8",
+   "title": "Herr Jesu Christ, du höchstes Gut",
+   "key": "B:minor",
+   "text": [
+    "Herr Je- su Christ, du höch- stes Gut, du Brunn- quell al- ler Gna- den, und in mir hab' _ der Pfei- le viel, die im Ge- wis- _ sen _ oh- _ ne Ziel mich ar- men Sün- _ _ der drü- cken.",
+    "sieh doch, wie ich in mei- nem Muth mit Schmer- zen bin be- la- den,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 295,
+   "bwv": "335",
+   "title": "Herr Jesu Christ, mein’s Lebens Licht",
+   "same_as": 236,
+   "key": "B:minor",
+   "text": [
+    "O Je- su, du mein Bräu- _ _ ti- gam, der _ du aus Lieb' am Kreu- zes- stamm für mich den Tod ge- lit- ten hast, ge- _ nom- men weg der Sün- _ _ den Last.",
+    "Herr Je- su Christ mein's Le- _ _ bens Licht, mein _ Hort, mein Trost mein Zu- ver- sicht, auf Er- den bin ich nur ein Gast, und _ drückt mich sehr der Sün- _ _ den Last."
+   ]
+  },
+  {
+   "riemenschneider": 296,
+   "bwv": "390",
+   "title": "Nun lob’, mein’ Seel’, den Herren",
+   "key": "C:major",
+   "text": [
+    "Nun lob', mein' Seel', den Her- _ ren, was in mir ist, den Na- _ men _ sein, hat dir _ dein' Sünd' ver- ge- _ _ _ ben und heilt _ dein' Schwach- heit gross, er- rett' dein ar- _ mes Le- _ _ ben, nimmt dich in sei- _ nen Schooss, mit rie- chem Trost be- Schüt- _ _ _ tet, ver- jüngt _ dem Ad- ler gleich, der Kön'g schafft recht, be- hü- _ _ tet, die leid'n _ in sei- _ _ nem Reich.",
+    "sein' Wohl- that thut er meh- _ ren, ver- giss es nicht, o Her- _ ze _ mein,"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 297,
+   "bwv": "78.7",
+   "title": "Jesu, der du meine Seele",
+   "key": "G:minor",
+   "text": [
+    "Je- su, der du mei- ne _ See- le hast durch dei- nen bit- tern Tod aus des Teu- fels fin- strer _ Höh- le und der schwe- ren Sün- den- noth kräf- tig- lich her- aus- ge- _ ris- sen und mich Sol- ches las- sen _ wis- sen durch dein an- ge- neh- mes Wort: sei doch itzt, o Gott, mein Hort."
+   ]
+  },
+  {
+   "riemenschneider": 299,
+   "bwv": "380",
+   "title": "Meinen Jesum laß ich nicht",
+   "key": "E-:major",
+   "text": [
+    "Mei- nen Je- sum lass' ich _ _ nicht, weil er sich für mich ge- _ _ ge- ben: so er- for- dert mei- ne _ Pflicht, klet- ten- weis an ihm zu _ _ kle- ben. Er ist mei- nes Le- bens _ _ Licht, mei- nen _ _ Je- _ sum _ lass' _ _ ich nicht."
+   ]
+  },
+  {
+   "riemenschneider": 300,
+   "bwv": "421",
+   "title": "Warum betrübst du dich, mein Herz",
+   "key": "A:minor",
+   "text": [
+    "Wa- rum _ be- trübst du dich, mein Herz, be- _ küm- merst dich und trä- _ gest Schmerz nur um das zeit- lich Gut? Ver- _ trau du dei- nem Her- ren Gott, der al- le Ding' er- _ schaf- fen hat."
+   ]
+  },
+  {
+   "riemenschneider": 301,
+   "bwv": "114.7",
+   "title": "Ach, lieben Christen, seid getrost",
+   "key": "G:minor",
+   "text": [
+    "Ach lie- ben _ Chri- _ sten, seid ge- trost; wie thut ihr _ so ver- _ za- gen? die Straf' wir wohl _ ver- die- net han solch' muss be- _ ken- nen Je- der- mann; Nie- mand darf _ sich aus- _ schlie- ssen.",
+    "Weil uns der _ Herr _ heim- su- chen thut? lasst uns von _ Her- zen _ sa- gen:"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 302,
+   "bwv": "343",
+   "title": "Hilf, Gott, daß mir’s gelinge",
+   "same_as": 199,
+   "key": "G:minor",
+   "text": [
+    "Hilf, Gott, dass mir's ge- lin- ge, du ed- ler Schö- pfer mein, _ dass ich mag fröh- lich he- _ ben an, von dei- nem Wort zu sin- _ _ _ _ gen, Herr, du wollst mir bei- stahn.",
+    "die Wort' in Reim zu brin- gen, zu Lob dem Na- men dein,"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 303,
+   "bwv": "96.6",
+   "title": "Herr Christ, der ein’ge Gott’ssohn",
+   "key": "F:major",
+   "text": [
+    "Herr Christ, _ der ein'- ge Gott's Sohn, Va- ters in E- wig- keit, Er _ ist der Mor- gen- ster- ne, sein'n Glanz streckt er so fer- ne, vor an- dern Ster- nen klar.",
+    "aus sei- _ nem Herz'n ent- spros- sen, gleich wie ge- schrie- ben steht."
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 304,
+   "bwv": "5.7",
+   "title": "Auf meinen lieben Gott",
+   "key": "G:minor",
+   "text": [
+    "Auf mei- nen lie- ben Gott trau ich in Angst und Noth. Der kann mich all- zeit ret- ten aus Trüb- sal, Angst und Nö- then; mein Un- glück kann er wen- den: steht All's in sei- nen Hän- den."
+   ]
+  },
+  {
+   "riemenschneider": 306,
+   "bwv": "402",
+   "title": "O Mensch, bewein’ dein’ Sünde groß",
+   "same_as": 201,
+   "key": "E-:major",
+   "text": [
+    "O Mensch, be- wein' _ dein' Sün- de gross, da- rum Chri- tus sein's _ Va- ters Schooss äu- ssert und kam auf Er- den. Den Tod- ten er das Le- ben gab, und legt' da- bei all' Krank- heit ab, bis _ sich die Zeit her- dran- ge, dass er für uns ge- op- fert würd, trüg uns- rer Sün- den schwe- re Bürd' wohl an dem Kreu- ze lan- ge.",
+    "Von ei- ner Jung- _ frau zart und rein für uns er hier ge- _ bo- ren ward, er wollt' der Mitt- ler wer- den."
+   ],
+   "repeats": [
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 307,
+   "bwv": "283",
+   "title": "Christus, der uns selig macht",
+   "same_as": 198,
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Chris- tus, der uns se- lig macht, kein Bös's hat be- _ gan- _ gen, der ward für _ uns in _ der Nacht als ein Dieb ge- _ fan- _ gen, ge- führt vor gott- lo- se Leut', und fälsch- lich ver- kla- _ _ _ get, ver- lacht, ver- _ höhnt und _ ver- speit, wie denn dei Schrift _ sa- _ _ _ get."
+   ]
+  },
+  {
+   "riemenschneider": 308,
+   "bwv": "3.6",
+   "title": "Ach Gott, wie manches Herzeleid",
+   "same_as": 156,
+   "key": "A:major",
+   "key_music21": "E:major",
+   "text": [
+    "Ach Gott, wie man- _ ches Her- _ ze- leid be- geg- net mir zu _ die- _ ser Zeit. Der schma- le Weg _ ist trüb- sal- voll, den ich zum Him- mel wan- dern soll."
+   ]
+  },
+  {
+   "riemenschneider": 309,
+   "bwv": "267",
+   "title": "Ein Lämmlein geht und trägt die Schuld",
+   "same_as": 5,
+   "key": "G:major",
+   "text": [
+    "1._An Was- ser- _ flüs- _ sen Ba- _ by- lon, da sa- ssen wir mit _ Schmer- _ _ zen, Wir hing- en auf _ mit schwe- rem Muth die _ Har- fen und die Or- geln gut an _ ih- re Bäum' _ der Wei- den, die drin- nen sind in ih- rem Land; da muss- ten wir viel _ Schmach und Schand' täg- lich von ih- _ _ nen _ lei- _ _ _ den.",
+    "als wir ge- _ dach- _ ten an _ Zi- on, da wein- ten wir von _ Her- _ _ zen.",
+    "2._Ein Lämm- lein _ geht _ und trägt _ die Schuld der Welt und ih- rer _ Kin- _ _ der; Es geht da- hin, _ wird matt und krank, er- _ giebt sich auf die Wür- ge- bank, ver- _ zeiht sich al- _ ler Freu- den; es nim- met an Schmach, Hohn und Spott, Angst, Wun- den, Strie- men, _ Kreuz und Tod, und spricht: Ich will _ _ gern _ lei- _ _ _ den.",
+    "es geht und _ bü- _ sset in _ Ge- duld die Sün- den al- ler _ Sün- _ _ der."
+   ],
+   "repeats": [
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 310,
+   "bwv": "245.22",
+   "title": "Mach’s mit mir, Gott, nach deiner Güt’",
+   "key": "E:major",
+   "text": [
+    "Mach's _ mit mir, Gott, nach dei- ner Güt', hilf mir in mei- nem _ Lei- den, so nimm sie, Herr, in dei- ne _ Händ', ist Al- les gut, _ wenn gut das End'.",
+    "was _ ich dich bitt', ver- sag' mir nicht, wenn mei- ne Seel' will _ schei- den:"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 311,
+   "bwv": "287",
+   "title": "Dank sei Gott in der Höhe",
+   "key": "F:major",
+   "text": [
+    "Dank sei Gott in der Hö- he in die- ser Mor- gen- stund', Mich hat- te zwar ge- _ bun- den mit Fin- _ ster- niss _ die Nacht, ich hab' sie ü- ber- wun- den mit Gott, der mich be- wacht.",
+    "durch den ich auf- er- ste- he vom Schlaf frisch und ge- sund."
+   ],
+   "repeats": [
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 312,
+   "bwv": "398",
+   "title": "O Gott, du frommer Gott",
+   "key": "D:major"
+  },
+  {
+   "riemenschneider": 314,
+   "bwv": "289",
+   "title": "Das alte Jahr vergangen ist",
+   "key": "F#:phrygian",
+   "key_music21": "B:minor",
+   "text": [
+    "Das al- te _ Jahr ver- gan- _ gen ist, wir dan- ken _ dir, Herr Je- _ su Christ, dass du uns in so _ gro- sser G'fahr be- hü- tet hast lang' Zeit _ und Jahr, dass du uns in _ so gro- sser G'fahr be- hü- tet hast lang' Zeit und Jahr."
+   ]
+  },
+  {
+   "riemenschneider": 315,
+   "bwv": "399",
+   "title": "O Gott, du frommer Gott",
+   "key": "G:major",
+   "text": [
+    "O Gott, du from- mer _ _ Gott, du _ Brunn- quell al- ler Ga- ben, ge- sun- den Leib _ gib _ mir, und das in _ _ sol- chem _ Leib ein' un- ver- letz- te Seel' und rein _ _ Ge- _ wis- sen _ bleib'.",
+    "ohn' den Nichts ist was _ _ ist, von _ dem wir Al- les ha- ben,"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 316,
+   "bwv": "282",
+   "title": "Christus, der ist mein Leben",
+   "key": "G:major",
+   "text": [
+    "Chri- stus, der ist mein Le- ben Ster- _ _ _ _ _ _ ben ist mein _ Ge- winn; dem thu' ich mich er- ge- ben, mit Freud' fahr' ich da- hin."
+   ]
+  },
+  {
+   "riemenschneider": 317,
+   "bwv": "156.6",
+   "title": "Herr, wie du willst, so schick’s mit mir",
+   "key": "C:major",
+   "text": [
+    "Herr, wie du willst, so schick's mit mir im Le- ben wie _ _ _ im Ster- ben, Er- halt _ mich nur _ in dei- _ ner Huld, sonst wie du willst, gieb mir _ Ge- duld, dein Will', der _ ist der be- _ _ ste.",
+    "al- lein zu dir steht mein Be- gehr, lass mich, Herr, nicht _ _ _ ver- der- ben."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 318,
+   "bwv": "339",
+   "title": "Herr, wie du willst, so schick’s mit mir",
+   "same_as": 144,
+   "key": "A:major",
+   "text": [
+    "1._Wer in dem Schutz des Höch- sten ist, und sich Gott thut er- _ ge- ben, der du _ ja wirst _ er- ret- _ ten mich von Teu- fels Stri- cken gnä- _ dig- lich und von der Pe- _ sti- _ len- ze.",
+    "der spricht: du Herr, mein' Zu- flucht bist, mein Gott, Hoff- nung und _ Le- ben,",
+    "2._Herr, wie du willst, so schick's mit mir im Le- ben wie im _ Ster- ben, Er- halt _ mich nur _ in dei- _ ner Huld, sonst wie du willst, gieb mir _ Ge- duld, dein Will', der ist _ der _ be- ste.",
+    "al- lein zu dir steht mein Be- gehr, lass mich, Herr, nicht ver- _ der- ben."
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 319,
+   "bwv": "325",
+   "title": "Sanctus, Sanctus Dominus Deus Sabaoth",
+   "same_as": 235,
+   "key": "F:major",
+   "text": [
+    "Hei- lig, hei- lig, hei- _ lig bist du Herr Gott Ze- ba- oth! Al- le Lan- _ de sind sei- _ ner Eh- re voll. Ho- si- an- na in der Hö- _ he. Ge- lobt sei der _ da kommt im Na- men des Herrn. Ho- si- _ an- na in der _ Hö- he!"
+   ]
+  },
+  {
+   "riemenschneider": 320,
+   "bwv": "323",
+   "title": "Gott sei uns gnädig und barmherzig",
+   "key": "F#:minor",
+   "text": [
+    "Gott _ sei uns gnä- dig und barm- her- zig und _ geb' uns sei- nen gött- li- chen Se- _ gen."
+   ]
+  },
+  {
+   "riemenschneider": 321,
+   "bwv": "40.3",
+   "title": "Wir Christenleut’",
+   "key": "G:minor",
+   "text": [
+    "Wir _ Chri- sten- leut'; Wir Chri- sten- leut'; hab'n jetz- und Freud', weil uns zu Trost ist Chri- stus Mensch ge- bo- ren; hat uns er- löst, wer sich des tröst't und gläu- bet fest, soll nicht wer- den ver- lo ren."
+   ]
+  },
+  {
+   "riemenschneider": 322,
+   "bwv": "428",
+   "title": "Wenn mein Stündlein vorhanden ist",
+   "key": "G:major",
+   "text": [
+    "Wenn mein Stünd- lein vor- han- den ist und _ ich soll fahr'n _ mein' Stra- sse, so g'leit du mich, Herr _ Je- su _ Christ, mit _ Hülf' mich nicht ver- las- se; mein' Seel' an mei- nem _ letz- ten End' be- fehl' ich, Herr, in dei- _ ne Händ', du wirst sie wohl be- _ wah- _ _ ren."
+   ]
+  },
+  {
+   "riemenschneider": 324,
+   "bwv": "81.7",
+   "title": "Jesu, meine Freude",
+   "key": "E:minor",
+   "text": [
+    "Je- su, mei- ne Freu- de, mei- nes Her- zens Wei- de, Je- su, mei- ne Zier! Got- tes Lamm, mein Bräu- ti- gam, au- sser dir soll mir auf _ Er- den nichts sonst Lie- bers wer- den.",
+    "ach wie lang', ach lan- ge ist dem Her- zen ban- ge und ver- langt nach dir!"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 325,
+   "bwv": "83.5",
+   "title": "Mit Fried’ und Freud’ ich fahr’ dahin",
+   "key": "D:dorian",
+   "key_music21": "D:minor",
+   "text": [
+    "Mit Fried' und Freud' ich fahr' da- hin in Got- tes Wil- _ _ le, ge- trost ist mir mein Herz _ _ und Sinn, sanft und stil- _ _ le. Wie Gott mir ver- hei- _ ssen hat, der Tod ist _ mein Schlaf wor- _ _ den."
+   ]
+  },
+  {
+   "riemenschneider": 326,
+   "bwv": "104.6",
+   "title": "Allein Gott in der Höh’ sei Ehr’",
+   "same_as": 125,
+   "key": "A:major",
+   "text": [
+    "Al- _ lein Gott in der Höh' sei Ehr' und Dank für _ sei- _ ne Gna- _ de, Ein Wohl- ge- fall'n Gott an uns hat, nun ist gross Fried ohn' Un- ter- lass, all' Fehd' hat _ nun _ ein En- _ _ de.",
+    "da- _ rum, dass nun und nim- mer- mehr uns rüh- ren _ kann _ kein Scha- _ de!"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 328,
+   "bwv": "373",
+   "title": "Liebster Jesu, wir sind hier",
+   "same_as": 131,
+   "key": "G:major",
+   "text": [
+    "Lieb- ster _ Je- su, wir sind hier, dich und dein Wort an- zu- hö- ren; dass die Her- zen von der Er- den ganz zu dir ge- zo- gen wer- den.",
+    "len- ke _ Sin- nen und Be- gier auf die sü- ssen Him- mels- leh- ren,"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 332,
+   "bwv": "418",
+   "title": "Von Gott will ich nicht lassen",
+   "key": "A:minor",
+   "text": [
+    "Von Gott will ich nicht lass- _ sen, denn er lässt nicht von mir, führt mich auf rech- ter _ Stra- _ ssen, da ich sonst ir- ret sehr. Er reicht mir sei- ne Hand, den A- bend wie den Mor- _ gen, thut er mich wohl ver- sor- _ gen, sei _ wo ich woll' _ im Land."
+   ]
+  },
+  {
+   "riemenschneider": 333,
+   "bwv": "69.6",
+   "title": "Es woll’ uns Gott genädig sein",
+   "same_as": 293,
+   "key": "G:major",
+   "text": [
+    "Was Gott thut, das ist wohl- ge- than, es bleibt ge- recht sein Wil- le; Er ist mein Gott, der in der Noth mich wohl weiss zu er- hal- ten: drum lass' ich ihn nur wal- ten.",
+    "wie er fängt mei- ne Sa- chen an, will ich ihm hal- ten stil- le."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 334,
+   "bwv": "327",
+   "title": "Vor deinen Thron tret’ ich hiermit",
+   "key": "D:major",
+   "text": [
+    "Vor dei- nen Thron tret' ich hier- mit, o Gott, und dich de- mü- tig bitt': wend' dein ge- nä- dig An- ge- sicht von mir dem ar- men Sün- der, nicht."
+   ]
+  },
+  {
+   "riemenschneider": 335,
+   "bwv": "155.5",
+   "title": "Es ist das Heil uns kommen her",
+   "key": "F:major",
+   "text": [
+    "Es ist das Heil _ uns kom- men her von _ Gnad _ und _ lau- ter Gü- _ _ te, Der Glaub' sieht Je- sum Chri- _ stum an, der hat g'nug für uns _ all' ge- than, er ist _ der Mitt- ler wor- _ den.",
+    "die Werk', die hel- _ fen nim- mer- mehr, sie _ mö- _ gen _ nicht be- hü- _ _ ten."
+   ],
+   "repeats": [
+    [
+     0,
+     20
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 336,
+   "bwv": "258",
+   "title": "Wo Gott der Herr nicht bei uns hält",
+   "key": "B:minor",
+   "text": [
+    "Wo Gott der _ Herr _ nicht bei uns hält, wenn uns- re _ Fein- de _ to- ben, wo Er I- sra- _ els Schutz nicht ist und sel- ber _ bricht der Fein- de List, so ist's mit _ uns ver- _ lo- ren.",
+    "und Er uns- _ rer _ Sach' nicht zu- fällt im Him- mel _ hoch dort _ o- ben,"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 337,
+   "bwv": "24.6",
+   "title": "O Gott, du frommer Gott",
+   "key": "F:major",
+   "text": [
+    "O Gott, du _ _ from- mer _ _ Gott, du _ Brunn- quell al- ler Ga- ben, ohn' den nichts _ _ ist, was ist, von _ dem wir al- les _ ha- ben, ge- sun- den Leib gib _ mir, und dass in _ _ sol- chem _ Leib ein' un- _ ver- letz- te _ _ Seel' und rein Be- wis- sen bleib."
+   ]
+  },
+  {
+   "riemenschneider": 338,
+   "bwv": "145-a",
+   "title": "Jesus, meine Zuversicht",
+   "key": "D:major"
+  },
+  {
+   "riemenschneider": 339,
+   "bwv": "179.6",
+   "title": "Wer nur den lieben Gott läßt walten",
+   "key": "A:minor",
+   "text": [
+    "Wer nur den lie- ben Gott lässt wal- _ ten und hof- fet auf ihn al- le- zeit, Wer Gott, dem Al- ler- höch- sten, traut, der hat auf kei- nen Sand ge- baut.",
+    "den wird er wun- der- bar er- hal- _ ten in al- lem Kreuz und Trau- rig- keit."
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 340,
+   "bwv": "272",
+   "title": "Befiehl du deine Wege",
+   "key": "D:minor",
+   "text": [
+    "Be- _ fiehl du dei- ne We- ge, und was dein Her- ze kränkt, Der Wol- ken, Luft _ und Win- _ den gibt We- ge, Lauf und Bahn, der _ wird We- ge fin- den, da dein Fuss ge- hen kann.",
+    "der _ al- ler- treu- sten Pfle- ge des, der den Him- mel lenkt."
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 341,
+   "bwv": "37.6",
+   "title": "Ich dank’ dir, lieber Herre",
+   "key": "A:major",
+   "text": [
+    "Ich dank' dir, lie- ber Her- _ re, dass du mich hast _ _ _ be- wahrt in die- ser Nacht Ge- fäh- _ re, da- rin ich lag _ _ _ so hart mit Fin- ster- niss um- fan- _ _ gen, da- zu in gro- sser Noth, da- raus ich bin ent- gan- _ _ gen, halfst du mir, Her- _ _ _ _ _ _ re Gott!"
+   ]
+  },
+  {
+   "riemenschneider": 342,
+   "bwv": "376",
+   "title": "Lobt Gott, ihr Christen, allzugleich",
+   "key": "A:major",
+   "text": [
+    "Lobt Gott, ihr Chris- ten all- zu- _ gleich, in sei- _ nem höch- _ sten Thron, der heut' auf schleusst _ sein Him- mel- _ _ reich und schenkt uns sei- nen _ Sohn, _ _ _ _ und schenkt uns sei- nen Sohn."
+   ]
+  },
+  {
+   "riemenschneider": 343,
+   "bwv": "11.6",
+   "title": "Nun lieget alles unter dir",
+   "key": "D:major",
+   "text": [
+    "Nun lie- get al- _ les un- ter dir, dich selbst nur aus- ge- nom- men; Die Für- sten stehn auch auf _ der Bahn, und sind dir wil- _ lig un- ter- than; Luft, Was- ser, Feu'r und Er- den muss dir zu Dien- ste _ wer- _ den.",
+    "Die En- gel müs- _ sen für und für dir auf- zu- war- ten kom- men."
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 345,
+   "bwv": "248.5",
+   "title": "O Haupt voll Blut und Wunden",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "O Haupt voll Blut und Wun- den, voll Schmerz und vol- _ _ ler Hohn! O Haupt, _ sonst schön ge- zie- ret mit höch- ster Ehr _ und Zier. jetzt ab- _ er hoch schim- pfi- ret: ge- grü- sset seist du _ mir!",
+    "O Haupt, zu Spott ge- bun- den mit ei- ner Dor- _ _ nen- kron!"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 346,
+   "bwv": "381",
+   "title": "Meines Lebens letzte Zeit",
+   "key": "E:minor",
+   "text": [
+    "Mei- nes Le- bens letz- te Zeit ist nun- meh- ro an- ge- _ kom- men, da der schnö- den _ Ei- tel- keit mei- ne See- le wird ent- _ nom- men; wer kann wi- den- stre- ben, dass uns Men- schen Gott das Le- ben auf ein zeit- lich Wie- der- neh- men hat ge- _ ge- ben."
+   ]
+  },
+  {
+   "riemenschneider": 349,
+   "bwv": "103.6",
+   "title": "Ich hab’ in Gottes Herz und Sinn",
+   "same_as": 120,
+   "key": "B:minor",
+   "text": [
+    "1._Was _ mein Gott will, das g'scheh' all- zeit, sein Will' der ist der _ be- ste; Er hilft aus _ _ Noth, _ der from- me Gott, und züch- ti- get mit Ma- ssen. Wer _ Gott ver- traut, fest auf ihn baut, den will er nicht ver- _ las- sen.",
+    "zu _ hel- fen den'n er ist be- reit, die an ihn glau- ben _ fe- ste.",
+    "2._Ich _ hab' in Got- tes Herz und Sinn mein Herz und Sinn er- _ ge- ben; Ich bin ein _ _ Sohn _ dess, der den Thron des Him- mels auf- ge- zo- gen: ob _ er gleich schlägt und Kreuz auf- legt, bleibt doch sein Herz ge- _ wo- gen.",
+    "was _ bö- se scheint, ist mir Ge- winn, der Tod selbst ist mein _ Le- ben:"
+   ],
+   "repeats": [
+    [
+     0,
+     16
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 350,
+   "bwv": "360",
+   "title": "Jesu, meiner Seelen Wonne",
+   "key": "B-:major",
+   "text": [
+    "Je- su, mei- ner See- len Won- ne, Je- su, sei- ne be- ste Lust, wie ich dich so herz- lich lieb' und mich oh- ne dich be- _ trüb'; d'rum, o Je- su, komm zu mir, _ und bleib' bei mir für und für!",
+    "Je- su, mei- ne Freu- den- son- ne, Je- su, dir ist ja be- wusst,"
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 351,
+   "bwv": "430",
+   "title": "Wenn mein Stündlein vorhanden ist",
+   "key": "A:major",
+   "text": [
+    "Wenn mein Stünd- lein vor- han- den ist und _ ich soll fahr'n _ mein' Stra- sse, so g'leit du mich, Herr _ Je- su Christ, mit _ Hülf' mich nicht _ ver- las- se; mein' Seel' an mei- nem _ letz- ten End' be- fehl' ich, Herr, in dei- _ ne Händ', du wirst sie wohl be- _ wah- _ _ ren."
+   ]
+  },
+  {
+   "riemenschneider": 352,
+   "bwv": "312",
+   "title": "Es woll’ uns Gott genädig sein",
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Es woll' uns Gott ge- _ nä- _ _ dig sein und sei- nen Se- _ gen ge- _ ben; das wir er- ken- nen _ sei- _ ne Werk' und, was ihn _ liebt, auf _ Er _ den, und Je- _ sus _ Chri- stus Heil und Stärk' be- kannt den Hei- _ den wer- _ den und sie zu Gott _ be- _ keh- _ ren.",
+    "sein Ant- litz uns mit _ hel- _ _ lem Schein er- leucht' zum ew'- _ gen Le- _ ben,"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 354,
+   "bwv": "117.4",
+   "title": "Sei Lob und Ehr’ dem höchsten Gut",
+   "key": "G:major",
+   "text": [
+    "Sei Lob und Ehr' _ cem höch- sten Gut, dem Va- _ ter _ al- ler Gü- _ te, mit sei- nem rei- chen Trost _ er- füllt, dem Gott, der al- len _ Jam- mer stillt: gebt un- _ serm Gott die Eh- _ re!",
+    "dem Gott, der al- _ le Wun- der thut, dem Gott, _ der _ mein Ge- mü- _ the"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 355,
+   "bwv": "44.7",
+   "title": "Nun ruhen alle Wälder",
+   "key": "B-:major",
+   "text": [
+    "Nun ru- hen al- _ le Wäl- der, Vieh, _ Men- schen, Städt' und Fel- der, es schläft die gan- ze _ Welt; ihr a- ber mei- _ ne Sin- nen, auf, auf! ihr sollt be- gin- nen, was eu- rem Schö- pfer wohl- _ ge- fällt."
+   ]
+  },
+  {
+   "riemenschneider": 356,
+   "bwv": "358",
+   "title": "Jesu, meine Freude",
+   "key": "D:minor",
+   "text": [
+    "Je- su, mei- ne Freu- de, mei- nes Her- zens Wei- de, Je- _ su, mei- ne Zier! Got- tes Lamm, mein Bräu- ti- gam, au- sser dir _ soll mir auf _ Er- den nichts sonst Lie- bers wer- den.",
+    "ach wie lang', ach lan- ge ist dem Her- zen ban- ge und _ ver- langt nach dir!"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 357,
+   "bwv": "422",
+   "title": "Warum sollt’ ich mich denn grämen",
+   "key": "G:major",
+   "key_music21": "C:major",
+   "text": [
+    "Wa- rum sollt' ich mich _ denn grä- _ men? Hab' ich doch Chri- _ stum noch, wer will mir den neh- _ _ men? Wer will mir den Him- mel rau- _ ben, den mir schon Got- _ tes Sohn bei- ge- legt im _ Glau- _ _ ben."
+   ]
+  },
+  {
+   "riemenschneider": 358,
+   "bwv": "10.7",
+   "title": "Meine Seel’ erhebt den Herren",
+   "key": "G:minor",
+   "text": [
+    "Mei- ne Seel’ er- hebt den Her- ren; und mein Geist freut sich Got- tes, mei- nes Hei- _ lands. denn er hat sein’ e- lend’ Magd an- ge- se- hen, Sieh’, von nun an wer- den mich se- lig prei- sen all’ Kin- des- kind."
+   ]
+  },
+  {
+   "riemenschneider": 359,
+   "bwv": "261",
+   "title": "Allein zu dir, Herr Jesu Christ",
+   "key": "B:minor",
+   "text": [
+    "Al- lein zu _ dir, _ Herr Je- _ su Christ, mein Hoff- nung steht _ auf Er- _ _ _ _ _ _ den. Von An- be- ginn ist Nichts er- kor'n, auf Er- den ist kein Mensch ge- bor'n, der mir aus Nö- then hel- fen kann, ich ruf' _ _ dich an, zu dem ich mein _ _ Ver- trau- _ _ en han.",
+    "Ich weiss, dass _ du _ mein Trö- _ ster bist, kein Trost mag mir _ sonst wer- _ _ _ _ _ _ den."
+   ],
+   "repeats": [
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 360,
+   "bwv": "248.35-3",
+   "title": "Wir Christenleut’",
+   "key": "F#:minor",
+   "text": [
+    "Wir _ Chri- sten- leut'; Wir Chri- sten- leut'; hab'n jetz- und Freud', weil uns zu Trost ist Chri- stus Mensch ge- bo- ren; hat uns er- _ löst, wer sich des tröst't und gläu- bet fest, soll nicht wer- den ver- _ lo ren."
+   ]
+  },
+  {
+   "riemenschneider": 361,
+   "bwv": "248.12-2",
+   "title": "Du Lebensfürst, Herr Jesu Christ",
+   "same_as": 9,
+   "key": "G:major",
+   "text": [
+    "1._Er- mun- tre dich _ mein schwa- cher Geist, und tra- ge gross' Ver- lan- gen, Dies ist die Nacht, da- rin _ es kam, und mensch- lich We- _ sen an sich nahm, da- durch die Welt mit Treu- en als sei- ne Bräut zu _ frei- en.",
+    "ein klei- nes Kind, _ das Va- ter heisst, mit Freu- den zu em- pfan- gen:",
+    "2._Du Le- bens- fürst, _ Herr Je- su Christ, der du bist auf- ge- nom- men wie soll ich dei- nen gro- _ ssen Sieg, den du durch ei- _ nen schwe- ren krieg er- wor- ben hast, recht prei- sen, und dir g'nug Ehr' er- _ wei- sen?",
+    "gen Him- mel, da _ dein Va- ter ist und die Ge- mein' der From- men:"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 363,
+   "bwv": "395",
+   "title": "O Welt, sieh’ hier dein Leben",
+   "key": "A:major",
+   "text": [
+    "O Welt, sieh' hier _ dein Le- ben am _ Stamm des Kreu- zes _ schwe- ben, dein Heil sinkt in _ _ den _ Tod, der gro- sse Fürst _ der Eh- ren lässt _ wil- lig sich be- schwe- ren mit Schlä- gen, Hohn _ und _ gro- ssem Spott."
+   ]
+  },
+  {
+   "riemenschneider": 364,
+   "bwv": "417",
+   "title": "Von Gott will ich nicht lassen",
+   "key": "B:minor",
+   "text": [
+    "Von Gott will ich nicht lass- _ sen, denn er lässt nicht _ von mir, Er reicht mir sei- ne Hand, den A- bend wie den Mor- _ gen thut _ _ er mich _ wohl ver- _ _ sor- _ gen, sei wo ich woll' _ im Land.",
+    "führt mich auf rech- ter Stra- _ ssen, da ich sonst ir- _ ret sehr."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 365,
+   "bwv": "359",
+   "title": "Jesu, meiner Seelen Wonne",
+   "key": "A:major",
+   "text": [
+    "Je- su, mei- ner See- len Won- ne, Je- su, sei- _ ne be- ste Lust, wie ich dich so herz- lich lieb' und mich oh- ne dich be- trüb'; d'rum, o Je- su, komm zu mir, _ und bleib' bei _ mir für und für!",
+    "Je- su, mei- ne Freu- den- son- ne, Je- su, dir _ ist ja be- wusst,"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 366,
+   "bwv": "394",
+   "title": "O Welt, sieh’ hier dein Leben",
+   "key": "A:major",
+   "text": [
+    "O _ Welt, sieh' hier _ dein Le- ben am _ Stamm des Kreu- zes _ schwe- ben, dein Heil sinkt in _ den _ Tod, der _ gro- sse Fürst _ der Eh- ren lässt _ wil- lig sich be- _ schwe- ren mit Schlä- gen, Hohn _ und _ gro- ssem Spott."
+   ]
+  },
+  {
+   "riemenschneider": 367,
+   "bwv": "271",
+   "title": "Befiehl du deine Wege",
+   "key": "F#:phrygian",
+   "key_music21": "B:minor",
+   "text": [
+    "Be- fiehl du dei- ne We- ge, und was dein Her- _ ze kränkt, Der Wol- _ ken, Luft und Win- den gibt We- ge, Lauf und Bahn, der wird _ auch We- ge fin- den, da dein Fuss ge- hen _ kann.",
+    "der al- ler- treu- sten Pfle- ge des, der den Him- _ mel lenkt."
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 369,
+   "bwv": "354",
+   "title": "Jesu, der du meine Seele",
+   "key": "B-:minor",
+   "text": [
+    "Je- su, der du mei- ne _ See- le hast durch dei- nen bit- tern Tod kräf- tig- lich _ her- aus- ge- _ ris- sen und mich Sol- _ ches las- sen wis- sen durch dein an- ge- neh- mes Wort: sei doch itzt, o _ Gott, mein Hort.",
+    "aus des Teu- fels fin- strer _ Höh- le und der schwe- ren Sün- den- noth"
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 370,
+   "bwv": "74.8",
+   "title": "Kommt her zu mir, spricht Gottes Sohn",
+   "key": "A:minor",
+   "text": [
+    "Kommt her zu mir, spricht Got- tes Sohn, all _ die ihr seid _ be- schwe- ret nun, mit _ Sün- den hart _ be- _ la- den, ihr Jung- en, Alt- _ en, Frau und Mann, ich _ will euch ge- _ ben, was ich han, will hei- len eu- _ ren _ Scha- _ _ _ _ den."
+   ]
+  },
+  {
+   "riemenschneider": 371,
+   "bwv": "278",
+   "title": "Christ lag in Todesbanden",
+   "key": "E:dorian",
+   "key_music21": "E:minor",
+   "text": [
+    "Christ lag in _ To- des- ban- _ den für _ un- ser Sünd' _ ge- ge- _ _ ben, Dess _ wir sol- len _ fröh- lich sein, Gott lo- ben und ihm _ dank- bar sein, und sin- _ gen _ Hal- le- lu- _ ja, Hal- le- lu- _ ja!",
+    "der ist wie- _ der er- stan- _ den und _ hat uns bracht _ das Le- _ _ ben"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 11,
+   "bwv": "41.6",
+   "title": "Jesu, nun sei gepreiset",
+   "rescued_from": "9 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen",
+    "Zwischenspiele herausgenommen (44 Sechzehntel)"
+   ],
+   "key": "C:major",
+   "text": [
+    "Je- su, nun sei ge- prei- set zu die- sem neu- en Jahr für dein' Güt', uns be- wei- set in al- ler Noth und G'fahr: Das wir in gu- ter Stil- le das alt' Jahr hab'n er- fül- let. Wir woll'n _ uns dir er- ge- ben jetz- und und im- mer- dar: _ be- hü- te uns Leib und Le- ben hin- fort das gan- ze Jahr! _ Be- hüt' uns Leib und Le- ben hin- fort durchs gan- ze Jahr!",
+    "Dass wir ha- ben er- le- bet die neu' fröh- li- che Zeit, die vol- ler Gna- den schwe- bet und ew'- ger Se- lig- keit."
+   ],
+   "repeats": [
+    [
+     0,
+     25
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 43,
+   "bwv": "8.6",
+   "title": "Liebster Gott, wann werd’ ich sterben",
+   "rescued_from": "5 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "E:major",
+   "key_music21": "B:major",
+   "text": [
+    "Lieb- ster Gott, wann werd' ich ster- _ _ _ ben? Mei- ne Zeit läuft _ im- _ _ _ mer hin,",
+    "und des al- ten A- dams Er- _ _ _ ben, un- ter de- nen _ ich _ _ _ _ _ _ auch bin, ha- ben das zum Va- ter- teil, dass sie ein- e klein- e Weil arm und e- _ lend sein auf Er- _ den, und dann sel- ber _ Er- _ de wer- _ _ _ _ _ den."
+   ]
+  },
+  {
+   "riemenschneider": 46,
+   "bwv": "248.9-1",
+   "title": "Vom Himmel hoch, da komm’ ich her",
+   "rescued_from": "8 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen",
+    "Zwischenspiele herausgenommen (80 Sechzehntel)"
+   ],
+   "key": "D:major",
+   "text": [
+    "Vom Him- mel hoch, da komm ich her. Ich Bring' euch gut- te _ neu- e Mär, Der gu- ten Mär _ bring ich _ so viel, Da- von ich singn' und _ sag- _ en will."
+   ]
+  },
+  {
+   "riemenschneider": 51,
+   "bwv": "91.6",
+   "title": "Gelobet seist du, Jesu Christ",
+   "rescued_from": "7 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "G:major",
+   "text": [
+    "Ge- lo- bet seist du, Je- su Christ, dass _ du Mensch ge- _ bo- ren bist von ei- ner _ Jung- frau, das _ ist wahr, dess freu- et sich der En- _ _ _ _ gel Schaar. Al- le- lu- ja!"
+   ]
+  },
+  {
+   "riemenschneider": 86,
+   "bwv": "36.4-2",
+   "title": "Wie schön leuchtet der Morgenstern",
+   "rescued_from": "Notenwert unter einem Sechzehntel",
+   "changes": [
+    "1 Ton unter dem Sechzehntelraster weggelassen (Vorschlag oder Zweiunddreißigstel)"
+   ],
+   "key": "D:major",
+   "text": [
+    "Wie schön leuch- _ tet der Mor- _ gen- stern voll Gnad' und Wahr- heit von _ dem _ Herrn, die sü- sse Wur- zel Jes- se; Lieb- lich, freund- lich, schön und herr- lich, gross und ehr- lich, reich von Ga- ben, hoch und sehr präch- tig er- ha- ben.",
+    "du Sohn Da- _ vids aus Ja- _ kobs Stamm, mein Kö- nig und mein Bräu- _ ti- _ gam, hast mir mein Herz be- ses- sen."
+   ],
+   "repeats": [
+    [
+     0,
+     26
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 116,
+   "bwv": "29.8",
+   "title": "Nun lob’, mein’ Seel’, den Herren",
+   "rescued_from": "8 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "D:major",
+   "text": [
+    "Nun lob', mein' Seel', den Her- _ ren, was in _ mir ist, den Na- _ men sein, hat dir _ dein' Sünd' ver- _ ge- _ _ ben und heilt _ dein' Schwach- _ heit gross, er- rett' dein ar- mes Le- _ _ ben, nimmt dich in sei- _ nen Schooss, mit rie- chem Trost be- Schüt- _ _ _ tet, ver- jüngt _ dem Ad- _ ler gleich, der Kön'g schafft recht, be- hü- _ tet, die leid'n _ in sei- _ nem Reich.",
+    "sein' Wohl- that thut er meh- _ ren, ver- giss _ es nicht, o Her- _ ze mein,"
+   ],
+   "repeats": [
+    [
+     0,
+     17
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 132,
+   "bwv": "371",
+   "title": "Kyrie, Gott Vater in Ewigkeit",
+   "rescued_from": "640 Sechzehntel lang (Grenze 512)",
+   "changes": [],
+   "key": "E:phrygian",
+   "key_music21": "G:major",
+   "text": [
+    "Ky- ri- e! Gott Va- ter in E- wig- keit! Gross ist dein Barm- her- zig- keit, al- ler Ding ein Schöp- fer und Re- gie- rer! E- _ _ _ _ le- i- son! Chri- _ ste, al- ler Welt _ Trost! uns Sün- der al- lein du hast er- löst; Je- _ _ su _ Got- tes Sohn! Un- ser Mitt- _ ler bist in dem höch- sten Thron, zu dir schrei- en wir aus Her- zens- be- gier! E- _ _ _ _ le- _ i_–_son. Ky- ri- e! Gott hei- _ li- ger Geist! Tröst', stärk' uns im _ Glau- ben al- ler meist, dass wir am letz- ten End' fröh- lich ab- schei- den aus die- sem E- lend! E- _ _ _ _ le- i- son!"
+   ]
+  },
+  {
+   "riemenschneider": 205,
+   "bwv": "328",
+   "title": "Herr Gott, dich loben wir",
+   "rescued_from": "772 Sechzehntel lang (Grenze 512)",
+   "changes": [],
+   "key": "E:phrygian",
+   "key_music21": "C:major",
+   "text": [
+    "Herr Gott, dich lo- ben wir, Herr Gott, wir dan- ken dir. Dich, Gott Va- ter in E- vig- keit, eh- ret die Welt _ weit und breit. Hei- lig ist un- ser Gott! Hei- lig ist _ un- ser Gott, der Herr _ Ze- ba- oth! Dein' gött- lich Macht und Herr- lich- keit geht ü- ber Himm'l und Er- den weit. Du Kön'g der Eh- ren, Je- su Christ, Gott Va- ters ew'- _ ger Sohn du bist, Lass uns im Him- mel ha- ben Theil mit den Heil'- gen im ew'- gen Heil! Hilf dei- nem Volk, Herr Je- su Christ und seg- ne was dein Erb- theil ist, wart' und pfleg' ihr' zu al- ler Zeit und heb' sie hoch in E- wig- keit. Täg- _ lich, Herr Gott, wir lo- ben dich und ehr'n dein'n Na- _ men ste- tig- lich. Be- hüt' uns heut', o treu- er Gott, vor al- ler Sünd und Mis- se- that, Auf _ dich hof- fen wir, lie- ber Herr, in Schan- den lass uns _ nim- mer- mehr. A- _ _ _ _ men!",
+    "_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Der hei- li- gen zwölf Bo- ten Zahl, und die lie- ben Pro- phe- ten all, der Jung- frau Leib nicht hast ver- schmäht, zuer- lö- sen das _ mensch- lich' Ge- schlecht,",
+    "_ _ _ _ _ _ _ _ _ _ _ _ All' En- gel und all' Him- mels hjeer, und was da die- net die- ner Ehr', _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ die Theu- ren Märt- rer all- zu- mal lo- ben dich, Herr, mit gro- ssem Schall. du hast dem Tod zer- stört sein Macht und all' Chri- sten _ zum Him- mel bracht. _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ sei gnä- dig uns, o Her- re Gott, sei gnä- dig uns in al ler Noth!",
+    "_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Die gan- ze wer- the Chri- sten- heit rühmt dich auf Er- den al- le- zeit. Du sitz'st zur Rech- ten Got- tes gleich mit al- ler Ehr' _ in's Va- ters Reich.",
+    "_ _ _ _ _ _ _ _ _ _ _ _ auch Che- ru- bim und Se- ra- phim sin- gen im- mer mit ho- her Stimm': _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Dich, Gott Va- ter, im höch- sten Thron, dei- nen rech- ten und ein'- gen Sohn, Ein Rich- ter du zu- künf- tig bist Al- les, was todt _ und le- bend ist. _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Zeig' uns dei- ne Barm- her- zig- keit, wie un- ser Hoff- nung zu dir steht.",
+    "_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ den heil'- gen Geist und Trö- ster werth mit rech- tem Dienst sie lobt und ehrt. Nun hilf uns, Herr, den Die- nern dein, die mit dein'm Blut _ er- lö- set sein."
+   ],
+   "repeats": [
+    [
+     12,
+     27
+    ],
+    [
+     28,
+     33
+    ],
+    [
+     47,
+     62
+    ],
+    [
+     63,
+     79
+    ],
+    [
+     146,
+     161
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 209,
+   "bwv": "299",
+   "title": "Dir, dir, Jehova, will ich singen",
+   "rescued_from": "Notenwert unter einem Sechzehntel",
+   "changes": [
+    "2 Töne unter dem Sechzehntelraster weggelassen (Vorschlag oder Zweiunddreißigstel)"
+   ],
+   "key": "B-:major",
+   "text": [
+    "Dir, dir, _ _ Je- _ ho- va, will _ ich sin- gen, denn wo ist doch ein _ sol- _ cher _ Gott wie du? daß ich _ es thu’ im _ Na- _ men _ Je- su Christ, so wie es _ _ _ dir durch ihn ge- _ fäl- lig _ ist.",
+    "Dir will _ _ ich _ mei- ne Lie- _ der brin- gen, ach, gib mir dei- nes _ Gei- _ stes _ Kraft dar- zu,"
+   ],
+   "repeats": [
+    [
+     0,
+     25
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 247,
+   "bwv": "432",
+   "title": "Wenn wir in höchsten Nöten sein",
+   "rescued_from": "Notenwert unter einem Sechzehntel",
+   "changes": [
+    "2 Töne unter dem Sechzehntelraster weggelassen (Vorschlag oder Zweiunddreißigstel)"
+   ],
+   "key": "G:major",
+   "text": [
+    "Wenn wir in höch- sten _ Nö- _ then sein und wis- sen nicht wo aus _ und _ ein, und fin- den we- der _ Hülf' _ noch Rath, ob wir gleich sor- gen _ früh und spat."
+   ]
+  },
+  {
+   "riemenschneider": 270,
+   "bwv": "161.6",
+   "title": "Befiehl du deine Wege",
+   "rescued_from": "5 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "E:phrygian",
+   "key_music21": "A:minor",
+   "text": [
+    "Be- fiehl du dei- ne We- ge, und was dein Her- ze kränkt,",
+    "der al- ler- treu- sten Pfle- ge des, der den Him- mel lenkt. Der Wol- _ _ ken, Luft und Win- den gibt We- ge, Lauf und Bahn, der wird auch We- ge fin- den, da dein Fuss ge- hen kann."
+   ],
+   "repeats": [
+    [
+     0,
+     12
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 271,
+   "bwv": "315",
+   "title": "Gib dich zufrieden und sei stille",
+   "rescued_from": "Notenwert unter einem Sechzehntel",
+   "changes": [
+    "1 Ton unter dem Sechzehntelraster weggelassen (Vorschlag oder Zweiunddreißigstel)"
+   ],
+   "key": "E:minor",
+   "text": [
+    "Gieb dich zu- _ _ frie- den und sei _ _ stil- _ le in dem Got- te dei- _ nes _ Le- bens, Er ist dein _ Quell und _ dei- ne _ Son- _ ne, scheint täg- lich _ hell _ zu _ dei- _ ner _ Won- _ ne, gieb dich zu- _ frie- _ den, zu- frie- _ _ den.",
+    "in ihm ruht _ _ al- ler Freu- den _ _ Fül- _ le, ohn' ihn mühst du dich _ ver- _ ge- gens."
+   ],
+   "repeats": [
+    [
+     0,
+     23
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 298,
+   "bwv": "19.7",
+   "title": "Weg, mein Herz, mit den Gedanken",
+   "rescued_from": "8 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "C:major",
+   "text": [
+    "Weg, mein Herz mit den Ge- dan- ken, als ob du ver- sto- ssen wärst, Bist du bös und un- ge- recht? Ei so ist Gott fromm und schlecht. Hast du Zorn und Tod ver- die- net? Sin- ke nicht, Gott is ver- süh- net.",
+    "bleib in Got- tes Wort und Schran- ken, da du an- ders re- den hörst."
+   ],
+   "repeats": [
+    [
+     0,
+     14
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 313,
+   "bwv": "112.5",
+   "title": "Allein Gott in der Höh’ sei Ehr’",
+   "rescued_from": "7 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "G:major",
+   "text": [
+    "1._Al- _ lein Gott in der Höh' sei Ehr' und Dank für _ sei- _ ne Gna- _ _ de, Ein Wohl- ge- fall'n Gott an uns hat, nun ist gross Fried ohn' Un- ter- lass, all' Fehd' hat _ nun _ ein En- _ _ de.",
+    "da- _ rum, dass nun und nim- mer- mehr uns rüh- ren _ kann _ kein Scha- _ _ de!",
+    "2._Der _ Herr ist mein ge- treu- er Hirt, dem ich mich _ ganz _ ver- trau- _ _ e; zum fri- schen Was- ser leit't er mich, mein' Seel' zu la- ben kräf- tig- lich durch's sel'- ge _ Wort _ der Gna- _ _ den.",
+    "Zur _ Weid' er mich, sein Schäf- lein, führt, auf schö- ner, _ grü- _ ner Au- _ _ e;"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 323,
+   "bwv": "172.6",
+   "title": "Wie schön leuchtet der Morgenstern",
+   "rescued_from": "5 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "F:major",
+   "text": [
+    "Wie schön _ leuch- _ tet der Mor- gen- stern voll Gnad' und Wahr- heit von dem Herrn, die sü- sse Wur- zel Jes- se; Lieb- lich, freund- lich, schön und herr- lich, gross und ehr- lich, reich von Ga- ben, hoch und sehr präch- tig er- ha- ben.",
+    "du Sohn _ Da- _ vids aus Ja- kobs Stamm, mein Kö- nig und mein Bräu- ti- gam, hast mir mein Herz be- ses- sen."
+   ],
+   "repeats": [
+    [
+     0,
+     24
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 327,
+   "bwv": "190.7",
+   "title": "Jesu, nun sei gepreiset",
+   "rescued_from": "15 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "D:major"
+  },
+  {
+   "riemenschneider": 329,
+   "bwv": "251",
+   "title": "Sei Lob und Ehr’ dem höchsten Gut",
+   "rescued_from": "6 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "G:major",
+   "text": [
+    "Sei Lob und Ehr' _ cem höch- sten Gut, dem Va- _ ter _ al- ler Gü- _ te, mit sei- nem rei- chen Trost _ er- füllt, dem Gott, der al- len _ Jam- mer stillt: gebt un- _ serm Gott die Eh- _ _ _ re!",
+    "dem Gott, der al- _ le Wun- der thut, dem Gott, _ der _ mein Ge- mü- _ the"
+   ],
+   "repeats": [
+    [
+     0,
+     18
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 330,
+   "bwv": "252",
+   "title": "Nun danket alle Gott",
+   "rescued_from": "6 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "G:major",
+   "text": [
+    "Nun dan- ket al- le Gott mit Her- zen, Mund und _ Hän- den, der uns von Mut- ter- leib und Kin- _ des- bei- nen an un- zäh- lig viel zu gut, und noch jetz- _ und _ ge- than.",
+    "der gro- sse Din- ge thut an uns und al- len _ En- den;"
+   ],
+   "repeats": [
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 331,
+   "bwv": "136.6",
+   "title": "Wo soll ich fliehen hin",
+   "rescued_from": "5 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "B:minor",
+   "text": [
+    "Wo soll ich flie- hen hin, weil ich be- schwe- ret bin, mit vie- len, gro- ssen Sün- den? Wo kann ich Ret- tung fin- den? Wann al- le Welt her- kä- me, mein Angst sie nicht weg- _ neh- me."
+   ]
+  },
+  {
+   "riemenschneider": 347,
+   "bwv": "250",
+   "title": "Was Gott tut, das ist wohlgetan",
+   "rescued_from": "6 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "G:major",
+   "text": [
+    "Was Gott thut, das ist _ _ wohl- ge- _ than, es bleibt ge- recht sein _ _ Wil- _ _ le; Er ist mein Gott, der in der Noth mich wohl weiss zu er- _ hal- ten: drum lass' ich ihn nur _ wal- ten.",
+    "wie er fängt mei- ne _ _ Sa- chen _ an, will ich ihm hal- ten _ _ stil- _ _ le."
+   ],
+   "repeats": [
+    [
+     0,
+     21
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 348,
+   "bwv": "70.11",
+   "title": "Meinen Jesum laß’ ich nicht, weil",
+   "rescued_from": "7 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "C:major",
+   "text": [
+    "Mei- nen Je- sum lass' ich nicht, weil er sich für mich ge- _ _ ge- ben: so er- for- dert mei- ne Pflicht, klet- ten- weis an ihm zu _ _ kle- ben Er ist mei- nes Le- bens Licht, mei- nen Je- sum lass' ich nicht."
+   ]
+  },
+  {
+   "riemenschneider": 362,
+   "bwv": "248.59-6",
+   "title": "Es ist gewißlich an der Zeit",
+   "rescued_from": "5 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "key": "G:major",
+   "text": [
+    "Es ist _ ge- wiss- lich an der Zeit, dass _ Got- tes Sohn wird _ kom- _ _ men Dann wird das La- chen wer- _ den theu'r, wann Al- les soll ver- gehn im Feu'r, wie _ Pe- trus da- von _ zeu- _ _ get.",
+    "in sei- _ ner gro- ssen Herr- lich- keit, zu _ rich- ten Bös' und _ From- _ _ men."
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ]
+  },
+  {
+   "riemenschneider": 368,
+   "bwv": "248.42-4",
+   "title": "Hilf, Herr Jesu, laß gelingen",
+   "rescued_from": "12 Stimmen",
+   "changes": [
+    "ohne die Instrumentalstimmen",
+    "Zwischenspiele herausgenommen (300 Sechzehntel)",
+    "6 Fermaten an den Zeilenenden ergänzt"
+   ],
+   "key": "F:major",
+   "text": [
+    "Hilf, Herr Je- su lass ge- _ _ lin- gen, hilf, das neu- e Jahr, geht an, lass es neu- e Kräf- te _ _ brin- gen, dass auf's neu' ich wan- deln kann. Neu- es Glück und neu- es _ _ Le- ben wollst du mir aus _ _ Gna- _ de ge- ben."
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "riemenschneider": 150,
+   "bwv": "27.6",
+   "title": "Welt, ade! ich bin dein müde",
+   "reason": "5 Stimmen: kein vierstimmiger Satz, nur die Melodie ist brauchbar",
+   "source": "4/4 B-:major R _ _ _ _ _ _ _ R _ _ _ D5 _ D5 _ | F5 _ _ _ _ _ F5 _ E-5 _ _ _ C5 _ _ _ | D5 _ _ _ _ _ _ _ C5 _ _ _ _ _ _ _ | R _ _ _ B-4 _ B-4 _ B-4 _ A4 _ B-4 _ C5 _ | D5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _ | D5 _ _ _ E5 _ _ _ F5 _ _ _ D5 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _ _ _ _ _ | G4 _ _ _ D5 _ D5 _ E-5 _ _ _ _ _ _ _ | E-5 _ _ _ D5 _ _ _ C5 _ _ _ _ _ C5 _ | B-4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ A4 _ _ _ B-4 _ _ _ C5 _ _ _ | D5 _ _ _ _ _ D5 _ C#5^ _ _ _ _ _ _ _ | F5 _ _ _ F5 _ _ _ E5 _ _ _ D5 _ _ _ | E5 _ _ _ _ _ E5 _ D5^ _ _ _ _ _ _ _ | B-4 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _ _ _ _ _ | D5 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ F5 _ _ _ _ _ _ _ | E-5 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ E-5 _ _ _ _ _ _ _ | D5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | F5 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ F5 _ _ _ _ _ _ _ | F5 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | E-5 _ _ _ _ _ _ _ C5 _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _ | B-4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _",
+   "changes": [
+    "nur der Sopran (der Satz hat 5 Singstimmen)"
+   ],
+   "key": "B-:major",
+   "text": [
+    "Welt, a- de! ich bin dein mü- de, ich will nach _ dem _ Him- mel zu, da wird sein der rech- te Frie- de und die ew'- ge stol- _ ze Ruh. Welt, bei dir ist Krieg und Streit, nichts, denn lau- ter Ei- tel- keit; In dem Him- mel al- le- zeit Frie- de, Freud' und See- lig- keit."
+   ]
+  },
+  {
+   "riemenschneider": 195,
+   "bwv": "36.4-2",
+   "title": "Wie schön leuchtet der Morgenstern",
+   "reason": "Notenwert unter einem Sechzehntel; derselbe Satz wie R86",
+   "source": "4/4 D:major D4 _ _ _ | A4 _ _ _ F#4 _ E4 _ D4 _ _ _ A4 _ _ _ | B4 _ _ C#5 B4 _ _ _ A4^ _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _ C#5 _ _ _ | B4 _ D5 _ C#5 _ B4 _ A4^ _ _ _ F#4 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ _ _ _ _ D4^ _ _ _ R _ _ _ | A4 _ _ _ _ _ _ _ F#4^ _ _ _ _ _ _ _ | A4 _ _ _ _ _ _ _ F#4^ _ _ _ _ _ _ _ | F#4 _ _ _ F#4 _ _ _ E4 _ _ _ E4 _ _ _ | F#4 _ _ _ F#4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4 _ _ _ _ _ _ _ | D4^ _ _ _ _ _ _ _ D5 _ _ _ C#5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ _ _ _ _ D4^ _ _ _",
+   "changes": [
+    "1 Ton unter dem Sechzehntelraster weggelassen (Vorschlag oder Zweiunddreißigstel)"
+   ],
+   "bach": "D4 A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 A3 E3 C#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4 A3 D3 D3 ; _ _ _ _ ; E4 _ E3 C#3 ; _ _ _ _ ; D4 B3 F#3 B2 ; _ _ _ _ ; _ _ G#3 _ ; _ _ _ _ ; A4 C#4 A3 F#3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; | B4 F#4 A3 D3 ; _ _ _ _ ; _ _ _ B2 ; C#5 _ _ _ ; B4 E4 G#3 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4^ E4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 F#4 D4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | B4 G4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C#5 G4 E4 F#3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; D5 F#4 A3 F#3 ; _ _ _ _ ; _ _ B3 G#3 ; _ _ _ _ ; C#5 E4 C#4 A3 ; _ _ _ _ ; _ A4 _ _ ; _ _ _ _ ; | B4 A4 F#3 D3 ; _ _ _ _ ; D5 _ F#4 _ ; _ _ _ _ ; C#5 G#4 E4 E3 ; _ _ _ _ ; B4 _ D4 _ ; _ _ _ _ ; A4^ E4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4 D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | B4 D4 G3 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; G4 D4 B3 E3 ; _ _ _ _ ; _ C#4 G3 _ ; _ _ _ _ ; F#4 D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | E4 D4 A3 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ C#4 _ _ ; _ _ _ _ ; _ _ G3 _ ; _ _ _ _ ; D4^ A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 E4 A3 C#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4^ D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 E4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4^ D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | F#4 D4 A3 D3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; F#4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ G3 ; _ _ _ _ ; E4 C#4 A3 A3 ; _ _ _ _ ; _ _ _ B3 ; _ _ _ _ ; E4 C#4 A3 A3 ; _ _ _ _ ; _ _ _ G3 ; _ _ _ _ ; | F#4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; F#4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ D3 ; _ _ _ _ ; E4 C#4 A3 A2 ; _ _ _ _ ; _ _ _ A3 ; _ _ _ _ ; F#4 E-4 A3 G3 ; _ _ _ _ ; _ _ _ F#3 ; _ _ _ _ ; | G4 E4 B3 E3 ; _ _ _ _ ; _ _ C#4 _ ; _ _ _ _ ; F#4 D4 D4 B3 ; _ _ _ _ ; _ C#4 _ A3 ; _ _ _ _ ; E4 B3 D4 G3 ; _ _ _ _ ; _ _ C#4 _ ; _ _ B3 _ ; _ C#4 A3 A3 ; _ _ _ _ ; _ _ G3 _ ; _ _ _ _ ; | D4^ A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 F#4 F#3 B2 ; _ _ _ _ ; _ _ G#3 _ ; _ _ _ _ ; C#5 F#4 B-3 F#2 ; _ _ _ _ ; _ E4 _ _ ; _ _ _ _ ; | B4 D4 B3 G2 ; _ _ _ _ ; _ E4 _ _ ; _ _ _ _ ; A4 F#4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; G4 F#4 D4 B2 ; _ _ _ _ ; _ E4 E4 C#3 ; _ _ _ _ ; F#4 E4 A3 D3 ; _ _ _ _ ; _ D4 _ _ ; _ _ _ _ ; | E4 D4 B3 G2 ; _ _ _ _ ; _ C#4 _ _ ; _ B3 _ _ ; _ C#4 A3 A2 ; _ _ _ _ ; _ _ G3 _ ; _ _ _ _ ; D4^ A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ;",
+   "key": "D:major",
+   "text": [
+    "Wie schön leuch- _ tet der Mor- _ gen- stern voll Gnad' und Wahr- heit von _ dem _ Herrn, die sü- sse Wur- zel Jes- se; Lieb- lich, freund- lich, schön und herr- lich, gross und ehr- lich, reich von Ga- ben, hoch und sehr präch- tig er- ha- ben.",
+    "du Sohn Da- _ vids aus Ja- _ kobs Stamm, mein Kö- nig und mein Bräu- _ ti- _ gam, hast mir mein Herz be- ses- sen."
+   ],
+   "repeats": [
+    [
+     0,
+     26
+    ]
+   ],
+   "same_as": 86
+  },
+  {
+   "riemenschneider": 305,
+   "bwv": "36.4-2",
+   "title": "Wie schön leuchtet der Morgenstern",
+   "reason": "Notenwert unter einem Sechzehntel; derselbe Satz wie R86",
+   "source": "4/4 D:major D4 _ _ _ | A4 _ _ _ F#4 _ E4 _ D4 _ _ _ A4 _ _ _ | B4 _ _ C#5 B4 _ _ _ A4^ _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _ C#5 _ _ _ | B4 _ D5 _ C#5 _ B4 _ A4^ _ _ _ F#4 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ _ _ _ _ D4^ _ _ _ R _ _ _ | A4 _ _ _ _ _ _ _ F#4^ _ _ _ _ _ _ _ | A4 _ _ _ _ _ _ _ F#4^ _ _ _ _ _ _ _ | F#4 _ _ _ F#4 _ _ _ E4 _ _ _ E4 _ _ _ | F#4 _ _ _ F#4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4 _ _ _ _ _ _ _ | D4^ _ _ _ _ _ _ _ D5 _ _ _ C#5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ _ _ _ _ D4^ _ _ _",
+   "changes": [
+    "1 Ton unter dem Sechzehntelraster weggelassen (Vorschlag oder Zweiunddreißigstel)"
+   ],
+   "bach": "D4 A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 A3 E3 C#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4 A3 D3 D3 ; _ _ _ _ ; E4 _ E3 C#3 ; _ _ _ _ ; D4 B3 F#3 B2 ; _ _ _ _ ; _ _ G#3 _ ; _ _ _ _ ; A4 C#4 A3 F#3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; | B4 F#4 A3 D3 ; _ _ _ _ ; _ _ _ B2 ; C#5 _ _ _ ; B4 E4 G#3 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4^ E4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 F#4 D4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | B4 G4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C#5 G4 E4 F#3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; D5 F#4 A3 F#3 ; _ _ _ _ ; _ _ B3 G#3 ; _ _ _ _ ; C#5 E4 C#4 A3 ; _ _ _ _ ; _ A4 _ _ ; _ _ _ _ ; | B4 A4 F#3 D3 ; _ _ _ _ ; D5 _ F#4 _ ; _ _ _ _ ; C#5 G#4 E4 E3 ; _ _ _ _ ; B4 _ D4 _ ; _ _ _ _ ; A4^ E4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4 D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | B4 D4 G3 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; G4 D4 B3 E3 ; _ _ _ _ ; _ C#4 G3 _ ; _ _ _ _ ; F#4 D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | E4 D4 A3 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ C#4 _ _ ; _ _ _ _ ; _ _ G3 _ ; _ _ _ _ ; D4^ A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 E4 A3 C#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4^ D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 E4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#4^ D4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | F#4 D4 A3 D3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; F#4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ G3 ; _ _ _ _ ; E4 C#4 A3 A3 ; _ _ _ _ ; _ _ _ B3 ; _ _ _ _ ; E4 C#4 A3 A3 ; _ _ _ _ ; _ _ _ G3 ; _ _ _ _ ; | F#4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; F#4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ D3 ; _ _ _ _ ; E4 C#4 A3 A2 ; _ _ _ _ ; _ _ _ A3 ; _ _ _ _ ; F#4 E-4 A3 G3 ; _ _ _ _ ; _ _ _ F#3 ; _ _ _ _ ; | G4 E4 B3 E3 ; _ _ _ _ ; _ _ C#4 _ ; _ _ _ _ ; F#4 D4 D4 B3 ; _ _ _ _ ; _ C#4 _ A3 ; _ _ _ _ ; E4 B3 D4 G3 ; _ _ _ _ ; _ _ C#4 _ ; _ _ B3 _ ; _ C#4 A3 A3 ; _ _ _ _ ; _ _ G3 _ ; _ _ _ _ ; | D4^ A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 F#4 F#3 B2 ; _ _ _ _ ; _ _ G#3 _ ; _ _ _ _ ; C#5 F#4 B-3 F#2 ; _ _ _ _ ; _ E4 _ _ ; _ _ _ _ ; | B4 D4 B3 G2 ; _ _ _ _ ; _ E4 _ _ ; _ _ _ _ ; A4 F#4 C#4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; G4 F#4 D4 B2 ; _ _ _ _ ; _ E4 E4 C#3 ; _ _ _ _ ; F#4 E4 A3 D3 ; _ _ _ _ ; _ D4 _ _ ; _ _ _ _ ; | E4 D4 B3 G2 ; _ _ _ _ ; _ C#4 _ _ ; _ B3 _ _ ; _ C#4 A3 A2 ; _ _ _ _ ; _ _ G3 _ ; _ _ _ _ ; D4^ A3 F#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ;",
+   "key": "D:major",
+   "text": [
+    "Wie schön leuch- _ tet der Mor- _ gen- stern voll Gnad' und Wahr- heit von _ dem _ Herrn, die sü- sse Wur- zel Jes- se; Lieb- lich, freund- lich, schön und herr- lich, gross und ehr- lich, reich von Ga- ben, hoch und sehr präch- tig er- ha- ben.",
+    "du Sohn Da- _ vids aus Ja- _ kobs Stamm, mein Kö- nig und mein Bräu- _ ti- _ gam, hast mir mein Herz be- ses- sen."
+   ],
+   "repeats": [
+    [
+     0,
+     26
+    ]
+   ],
+   "same_as": 86
+  },
+  {
+   "riemenschneider": 344,
+   "bwv": "248.23-2",
+   "title": "Vom Himmel hoch, da komm’ ich her",
+   "reason": "8 Stimmen; Taktart 12/8: das Raster zählt Schläge aus vier Sechzehnteln",
+   "source": "12/8 G:major G5 _ _ _ _ _ | F#5 _ _ _ _ _ E5 _ _ _ _ _ F#5 _ _ _ _ _ D5 _ _ _ _ _ | E5 _ _ _ _ _ F#5 _ _ _ _ _ G5^ _ _ _ _ _ R _ _ _ _ _ | R _ _ _ _ _ G5 _ _ _ _ _ G5 _ _ _ _ _ D5 _ _ _ _ _ | D5 _ _ _ C5 _ B4 _ _ _ C5 _ D5 _ _ _ _ _ C5 _ _ _ _ _ | B4^ _ _ _ _ _ R _ _ _ _ _ R _ _ _ _ _ B4 _ _ _ _ _ | E5 _ _ _ _ _ E5 _ _ _ _ _ D5 _ _ _ E5 _ F#5 _ _ _ _ _ | G5 _ _ _ F#5 _ E5 _ _ _ _ _ D5^ _ _ _ _ _ R _ _ _ _ _ | R _ _ _ _ _ G5 _ _ _ _ _ F#5 _ _ _ _ _ E5 _ _ _ _ _ | D5 _ _ _ _ _ E5 _ _ _ D5 _ C5 _ _ _ B4 _ A4 _ _ _ _ _ | G4^ _ _ _ _ _ R _ _ _ _ _ R _ _ _ _ _ R _ _ _ _ _",
+   "changes": [
+    "ohne die Instrumentalstimmen",
+    "Zwischenspiele herausgenommen (96 Sechzehntel)",
+    "4 Fermaten an den Zeilenenden ergänzt"
+   ],
+   "bach": "G5 B4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | F#5 A4 D4 D4 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; E5 B4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ A4 C#4 A3 ; _ _ _ _ ; F#5 A4 D4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ C4 _ ; _ _ _ _ ; D5 G4 C4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ B3 _ ; _ _ _ _ ; | E5 G4 B3 C3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ C5 A3 _ ; _ _ _ _ ; F#5 B4 D4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ A4 _ _ ; _ _ _ _ ; G5^ B4 D4 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; G5 B4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ F#3 ; _ _ _ _ ; G5 B4 E4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 B4 F#4 B3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ G4 _ ; _ _ _ _ ; | D5 A4 D4 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C5 _ _ _ ; _ _ _ _ ; B4 G4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C5 _ E4 E3 ; _ _ _ _ ; D5 A4 A3 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ E4 B3 G#3 ; _ _ _ _ ; C5 E4 C4 A3 ; _ _ _ _ ; _ _ _ _ ; _ G4 E4 _ ; _ F#4 E-4 _ ; _ _ _ _ ; | B4^ G4 E4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 G4 E4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ D3 ; _ _ _ _ ; | E5 G4 E4 C3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ D4 D3 ; _ _ _ _ ; E5 G4 C4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ A4 _ C3 ; _ _ _ _ ; D5 B4 B3 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; E5 A4 C#4 _ ; _ _ _ _ ; F#5 A4 D4 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ B4 _ B3 ; _ _ _ _ ; | G5 B4 G3 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; F#5 A4 D4 F#3 ; _ _ _ _ ; E5 B4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ A4 C#4 A3 ; _ _ _ _ ; D5^ A4 F#4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; G5 B4 E4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ G3 ; _ _ _ _ ; F#5 C5 E4 A3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ B4 D4 B3 ; _ _ _ _ ; E5 B4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ A4 C4 A3 ; _ _ _ _ ; | D5 A4 C4 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ G4 B3 G3 ; _ _ _ _ ; E5 G4 C4 C3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 _ B3 D3 ; _ _ _ _ ; C5 G4 C4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 _ D4 D3 ; _ _ _ _ ; A4 G4 E4 C3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ F#4 D4 D3 ; _ _ _ _ ; | G4^ D4 B3 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; R R R R ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ;",
+   "key": "G:major",
+   "text": [
+    "Wir sin- gen dir in dei- nem Heer aus al- ler Kraft, _ Lob, _ Preis und Ehr, dass du, o lang _ ge- wünsch- _ ter Gast, dich nun- mehr ein- ge- _ stel- _ let hast."
+   ]
+  },
+  {
+   "riemenschneider": 353,
+   "bwv": "112.5",
+   "title": "Der Herr ist mein getreuer Hirt",
+   "reason": "7 Stimmen; derselbe Satz wie R313",
+   "source": "4/4 G:major G4 _ A4 _ | B4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ A4 _ _ _ B4^ _ _ _ B4 _ _ _ | B4 _ _ _ A4 _ B4 _ C5 _ B4 _ A4 _ _ _ | G4 _ _ A4 A4 _ _ _ G4^ _ _ _ G4 _ _ _ | A4 _ _ _ B4 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ _ _ G#4 _ A4^ _ _ _ A4 _ _ _ | B4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ A4 _ _ _ B4^ _ _ _ B4 _ _ _ | B4 _ _ _ A4 _ B4 _ C5 _ B4 _ A4 _ _ _ | G4 _ _ A4 A4 _ _ _ G4^ _ _ _",
+   "changes": [
+    "ohne die Instrumentalstimmen"
+   ],
+   "bach": "G4 D4 B3 G2 ; _ _ _ _ ; A4 F#4 C4 _ ; _ _ _ _ ; | B4 G4 D4 G3 ; _ _ _ _ ; _ _ _ F#3 ; _ _ _ _ ; C5 G4 E4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 F#4 A3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C5 E4 A3 A2 ; _ _ _ _ ; _ F#4 _ _ ; _ _ _ _ ; | B4 G4 D4 B2 ; _ _ _ _ ; _ _ _ C3 ; _ _ _ _ ; A4 G4 D4 D3 ; _ _ _ _ ; _ F#4 _ _ ; _ _ _ _ ; B4^ G4 D4 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 G4 E4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | B4 G4 D4 B2 ; _ _ _ _ ; _ _ _ C3 ; _ _ _ _ ; A4 F#4 D4 D3 ; _ _ _ _ ; B4 G4 _ _ ; _ _ _ _ ; C5 A4 E4 A2 ; _ _ _ _ ; B4 G4 D4 B2 ; _ _ _ _ ; A4 F#4 D4 C3 ; _ _ _ _ ; _ _ C4 D3 ; _ _ _ _ ; | G4 G4 B3 E3 ; _ _ _ _ ; _ _ _ D3 ; A4 _ _ _ ; A4 _ E4 C3 ; _ _ _ _ ; _ F#4 D4 D3 ; _ _ C4 _ ; G4^ D4 B3 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; G4 D4 B3 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 D4 G3 F3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C5 E4 G3 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 E4 G#3 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | A4 E4 A3 C3 ; _ _ _ _ ; _ C4 _ F3 ; _ _ _ _ ; _ F4 D4 D3 ; _ _ _ _ ; G#4 E4 _ E3 ; _ _ _ _ ; A4^ E4 C4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 F#4 A3 D3 ; _ _ _ _ ; _ _ _ C3 ; _ _ _ _ ; | B4 G4 D4 B2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C5 F4 C4 A2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 E4 B3 G#2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; C5 E4 C4 A2 ; _ _ _ _ ; _ F#4 D4 _ ; _ _ _ _ ; | B4 G4 E4 E3 ; _ _ _ _ ; _ _ _ D3 ; _ _ _ _ ; A4 _ E3 C3 ; _ _ _ _ ; _ F#4 _ _ ; _ E4 _ _ ; B4^ E-4 F#3 B2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 E4 G3 E3 ; _ _ _ _ ; _ _ A3 F#3 ; _ _ _ _ ; | B4 D4 B3 G3 ; _ _ _ _ ; _ E4 C4 _ ; _ _ _ _ ; A4 F#4 D4 F#3 ; _ _ _ _ ; B4 G4 G3 E3 ; _ _ _ _ ; C5 A4 F#3 E-3 ; _ _ _ _ ; B4 G4 G3 E3 ; _ _ F#3 _ ; A4 _ E3 C#3 ; _ _ _ _ ; _ F#4 F#3 E-3 ; _ _ _ _ ; | G4 E4 G3 E3 ; _ _ _ _ ; _ D4 _ B2 ; A4 _ _ _ ; A4 E4 _ C3 ; _ _ _ _ ; _ D4 F#3 D3 ; _ _ _ _ ; G4^ D4 B3 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ;",
+   "key": "G:major",
+   "text": [
+    "1._Al- _ lein Gott in der Höh' sei Ehr' und Dank für _ sei- _ ne Gna- _ _ de, Ein Wohl- ge- fall'n Gott an uns hat, nun ist gross Fried ohn' Un- ter- lass, all' Fehd' hat _ nun _ ein En- _ _ de.",
+    "da- _ rum, dass nun und nim- mer- mehr uns rüh- ren _ kann _ kein Scha- _ _ de!",
+    "2._Der _ Herr ist mein ge- treu- er Hirt, dem ich mich _ ganz _ ver- trau- _ _ e; zum fri- schen Was- ser leit't er mich, mein' Seel' zu la- ben kräf- tig- lich durch's sel'- ge _ Wort _ der Gna- _ _ den.",
+    "Zur _ Weid' er mich, sein Schäf- lein, führt, auf schö- ner, _ grü- _ ner Au- _ _ e;"
+   ],
+   "repeats": [
+    [
+     0,
+     19
+    ]
+   ],
+   "same_as": 313
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "model_dir": "./models/default",
+  "data_file": "bach-chorales/chorales-366-modes",
+  "presets": [
+   null
+  ],
+  "seed": 0,
+  "overrides": {}
+ },
+ "chorales": [
+  {
+   "index": 1,
+   "name": "morgenlied",
+   "src": "4/4 G:major D4 _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ A4 _ _ _ | B4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ A4 _ G4^ _ _ _ _ _ _ _ B4 _ _ _ | D5 _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ A4 _ _ _ | B4 _ _ _ G4 _ _ _ E4 _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ G4^ _ _ _ D5 _ _ _ | E5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ G4^ _ _ _ _ _ _ _",
+   "bach": null,
+   "outs": [
+    "D4 B3 G3 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | G4 D4 B3 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 G4 G3 E3 ; _ _ _ _ ; _ F#4 _ D3 ; _ _ _ _ ; G4 E4 C4 C3 ; _ _ _ _ ; _ _ _ B2 ; _ _ _ _ ; | C5 A4 E4 A2 ; _ _ _ _ ; _ _ F#4 _ ; _ _ _ _ ; B4 D4 G4 B2 ; _ _ _ _ ; _ E4 _ C3 ; _ _ _ _ ; A4^ F#4 D4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 F#4 D4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | B4 G4 D4 G3 ; _ _ _ _ ; _ _ _ F#3 ; _ _ _ _ ; C5 G4 E4 E3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 A4 F#4 _ ; _ _ _ _ ; _ _ _ D3 ; _ _ _ _ ; C5 G4 E4 E3 ; _ _ _ _ ; _ A4 D4 F#3 ; _ _ _ _ ; | B4 G4 D4 G3 ; _ _ _ _ ; A4 F#4 _ D3 ; _ _ _ _ ; G4^ D4 B3 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; B4 G4 D4 G3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | D5 A4 D4 F#3 ; _ _ _ _ ; _ _ C4 _ ; _ _ _ _ ; D5 G4 B3 G3 ; _ _ _ _ ; _ F4 _ _ ; _ _ _ _ ; E5 E4 C4 C3 ; _ _ _ _ ; _ _ _ B2 ; _ _ _ _ ; D5 F4 B3 A2 ; _ _ _ _ ; _ _ _ G#2 ; _ _ _ _ ; | C5 E4 A3 A2 ; _ _ _ _ ; _ F#4 _ _ ; _ _ _ _ ; B4 G4 D4 B2 ; _ _ _ _ ; _ _ _ C3 ; _ _ _ _ ; A4^ F#4 D4 D3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; A4 A4 D4 F#3 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; | B4 A4 D4 G3 ; _ _ _ _ ; _ G4 _ _ ; _ _ _ _ ; G4 E4 C#4 G3 ; _ _ _ _ ; _ D4 B3 _ ; _ _ _ _ ; E4 C#4 A3 A3 ; _ _ _ _ ; _ _ _ G3 ; _ _ _ _ ; A4 D4 A3 F#3 ; _ _ _ _ ; _ _ _ E3 ; _ _ _ _ ; | G4 D4 A3 D3 ; _ _ _ _ ; _ _ _ C#3 ; _ _ _ _ ; F#4 _ _ D3 ; _ _ _ _ ; _ _ C4 D2 ; _ _ _ _ ; G4^ D4 B3 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; D5 G4 G3 B2 ; _ _ _ _ ; _ F4 _ _ ; _ _ _ _ ; | E5 E4 G3 C3 ; _ _ _ _ ; _ F4 _ B2 ; _ _ _ _ ; D5 G4 B3 A2 ; _ _ _ _ ; _ _ _ G#2 ; _ _ _ _ ; C5 E4 C4 A2 ; _ _ _ _ ; _ F#4 A3 _ ; _ _ _ _ ; B4 G4 D4 B2 ; _ _ _ _ ; _ _ E4 C3 ; _ _ _ _ ; | A4 G4 A3 D3 ; _ _ _ _ ; _ F#4 D4 _ ; _ _ C4 _ ; G4^ D4 B3 G2 ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ; _ _ _ _ ;"
+   ],
+   "files": [
+    "morgenlied-ChoraleHarmonizer"
+   ],
+   "title": "Der Tag bricht an",
+   "subtitle": "Melodie: Beispiel zu ChoraleHarmonizer",
+   "text": [
+    "Der Tag bricht an, die Nacht ver- geht, das Licht steigt aus den Wäl- _ dern; Nun sing, mein Herz, und fang es an, was die- ser Tag dir brin- gen kann, mit Dank und fro- hem Mu- te.",
+    "der Tau noch auf den Wie- sen steht und Ne- bel auf den Fel- _ dern."
+   ],
+   "repeats": [
+    [
+     0,
+     15
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+# Tested with Python 3.12 and torch 2.16, transformers 5.27, tokenizers 0.23,
+# accelerate 1.16, datasets 5.2, music21 10.5, numpy 2.5
+#
+# tokenizers comes with transformers, which accepts only the range it was built
+# for (transformers 5.27: tokenizers 0.23.x). Upgrading tokenizers on its own,
+# for example to 1.0, breaks `import transformers`; repair with
+#     pip install "tokenizers>=0.23.1,<0.24"
+# The stored data files are rebuilt byte for byte with music21 10.5
+# (tests.py checks this); another version may read the corpus differently.
+torch>=2.1
+transformers>=4.46
+accelerate>=0.26      # required by transformers.Trainer
+datasets>=2.14
+music21>=9.1
+numpy>=1.24
+
+# Optional, not a Python package: LilyPond (https://lilypond.org, 2.24 or newer)
+# on the PATH renders the PDF scores, e.g. `sudo apt install lilypond`.
+# Without it the export still writes MIDI, MusicXML and the .ly source.

@@ -1,0 +1,14 @@
+# Beispielmelodie im Token-Format des Datensatzes: ein Token je Sechzehntel.
+# Dieselbe Melodie wie morgenlied.musicxml; setzen mit
+#     python chorale_harmonizer.py examples/morgenlied.txt --presets konservativ,ausgewogen,kuehn --seed 0
+Titel: Der Tag bricht an
+Verfasser: Beispiel zu ChoraleHarmonizer
+Text: Der Tag bricht an, die Nacht ver- geht, das Licht steigt aus den Wäl- _ dern; Nun sing, mein Herz, und fang es an, was die- ser Tag dir brin- gen kann, mit Dank und fro- hem Mu- te.
+Text: der Tau noch auf den Wie- sen steht und Ne- bel auf den Fel- _ dern.
+
+4/4 G:major
+[: D4 _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ A4 _ _ _
+ | B4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ A4 _ G4^ _ _ _ _ _ _ _ :] B4 _ _ _
+ | D5 _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ A4 _ _ _
+ | B4 _ _ _ G4 _ _ _ E4 _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ G4^ _ _ _ D5 _ _ _
+ | E5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ G4^ _ _ _ _ _ _ _

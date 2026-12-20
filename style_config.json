@@ -1,0 +1,47 @@
+{
+  "_doc": [
+    "Stil-Konfiguration für die Generierung (siehe style_model.py).",
+    "Presets (Aufruf: python chorale_harmonizer.py --presets konservativ,kuehn) stellen die Suche ein:",
+    "consensus_weight (höher = näher am harmonischen Mehrheitsweg, niedriger = eigenständiger),",
+    "pitch_temperature und pitch_top_p (Schärfe der Tonhöhenwahl), hold_bias (negativ = mehr Einsätze).",
+    "Fehlende Werte bleiben bei config.py. Die Gewichte der Suche sind für 'ausgewogen' kalibriert.",
+    "'konservativ' ist nur das stärkere Konsens-Gewicht: gut ein halber Punkt mehr Übereinstimmung mit",
+    "Bachs Satz, dafür etwas schlichtere Harmonik; weil die Merkmale der Zeilenschlüsse für 'ausgewogen'",
+    "kalibriert sind, verfehlt es den phrygischen Schluss in 16 statt 5 von 48 Läufen. 'kuehn' kostet rund",
+    "zwei Punkte und trifft diesen Schluss in allen 48.",
+    "Eine zusätzlich niedrigere Tonhöhen-Temperatur (0,65, Top-p 0,9) brachte nichts dazu und machte",
+    "Schlüsse mit Mollterz häufiger.",
+    "Die beiden Stil-Terme (Akkord-Bigramme, Textur) bewerten |NLL - Ziel| eines Kandidaten gegen Bachs",
+    "Median; target_delta der Presets verschiebt das Ziel (in Nats: positiv = kühner). Mit der",
+    "Partikel-Suche sind sie abgeschaltet (enabled: false): Gemessen bringen sie dort keinen Gewinn,",
+    "und die Textur regeln kalibrierte Merkmale (rules.TEXTURE_WEIGHTS)."
+  ],
+  "chord_lm": {
+    "enabled": false,
+    "weight": 0.15,
+    "target_nll": null,
+    "tolerance": 0.15
+  },
+  "texture": {
+    "enabled": false,
+    "weight": 0.15,
+    "target_nll": null,
+    "tolerance": 0.04
+  },
+  "presets": {
+    "konservativ": {
+      "consensus_weight": 1.0,
+      "chord_target_delta": -0.25,
+      "texture_target_delta": -0.03
+    },
+    "ausgewogen": {},
+    "kuehn": {
+      "consensus_weight": 0.2,
+      "pitch_temperature": 0.85,
+      "pitch_top_p": 0.95,
+      "hold_bias": -0.2,
+      "chord_target_delta": 0.35,
+      "texture_target_delta": 0.05
+    }
+  }
+}
