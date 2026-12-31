@@ -10,17 +10,49 @@ of each event, including the ones textbooks forbid and Bach allows himself.
 
 Each setting is written as MIDI, MP3, MusicXML, LilyPond source and PDF,
 next to Bach's own setting of the same melody. A melody of your own is
-harmonized the same way (see Your own melodies).
+harmonized the same way (see Your own melodies), and a second, much smaller
+model invents chorale melodies, on request to a poem (see Inventing
+melodies).
 
 ## Quickstart
 
 ```bash
 pip install -r requirements.txt     # plus LilyPond on the PATH for the PDF scores
-                                    # and MuseScore 3 (mscore3) for the MP3 files
+                                    # and MuseScore 3 or 4 for the MP3 files
 
 # Harmonize the five test chorales with the trained model of the repository
-# (models/default, with its calibrated search weights; under a minute on a GPU)
+# (models/default, with its calibrated search weights; one to two minutes on a GPU)
 python chorale_harmonizer.py
+
+# More chorales, several stylistic variants per chorale
+python chorale_harmonizer.py --num-chorales 10 --presets konservativ,ausgewogen,kuehn
+
+# The melodies of the chorales that are not in the model's data file as well
+python chorale_harmonizer.py --extra
+
+# Every setting with a random seed of its own: it comes out the same whatever
+# else is generated in the same call
+python chorale_harmonizer.py --seed 0
+
+# A melody of your own, written in MuseScore (MusicXML) or as a text file
+python chorale_harmonizer.py examples/morgenlied.musicxml --seed 0
+
+# Invent a chorale melody in G minor, then harmonize it like one of your own
+python compose.py --key G:minor --seed 0
+
+# Or to a text that comes with the project: poems set by Schubert, folk songs, hymns
+python compose.py --texts lindenbaum
+python compose.py --poem "Der Lindenbaum"
+
+# Or listen to eight first lines and turn one of them into whole melodies
+python compose.py --key G:minor --openings --scores
+python compose.py --continue output/erfundene-melodien/g-moll-herausragend-seed0-2-anfang.txt --scores
+
+# A song sheet: the melody with every stanza of its poem that fits
+python song_sheet.py examples/der-mond-ist-aufgegangen.txt --output-dir output/liedblaetter
+
+# All of this in the browser: enter, pick or invent a melody, harmonize, read, listen
+python gui.py
 
 # A model of your own: train it (about 35 min on a consumer GPU), calibrate its
 # search against Bach (about 12 min) and harmonize with it. Until it is calibrated
@@ -33,40 +65,33 @@ python chorale_harmonizer.py --model-dir models/NAME --output-dir output/NAME
 # The dataset is part of the repository (bach-chorales/chorales-366-modes). If the
 # file is missing, this builds it from the music21 Bach corpus (about 3 min CPU)
 python bach_chorales.py
-
-# More chorales, several stylistic variants per chorale
-python chorale_harmonizer.py --num-chorales 10 --presets konservativ,ausgewogen,kuehn
-
-# Another model, its own target directory; --extra adds the melodies of the
-# chorales that are not in the model's data file
-python chorale_harmonizer.py --model-dir models/NAME --output-dir output/NAME --extra
-
-# Every setting with a random seed of its own: it comes out the same whatever
-# else is generated in the same call
-python chorale_harmonizer.py --seed 0
-
-# A melody of your own, written in MuseScore (MusicXML) or as a text file
-python chorale_harmonizer.py examples/morgenlied.musicxml --seed 0
 ```
 
 Results land in `output/`: for each chorale `<n>-Bach.*` (original) and
 `<n>-ChoraleHarmonizer.*` (generated), each as `.mid`, `.mp3`, `.mxl`, `.ly`
 and `.pdf`. The MP3 is the MIDI played by MuseScore (`audio.py`; every file
 is checked to be as long as its MIDI, and without MuseScore the export goes
-on and says that the MP3 is missing). The scores carry the title and BWV
-number of the chorale, key signature, pickup bar, voice names, the hymn text
-under the soprano, repeat signs where Bach's score has them, chord symbols
-above the staves and a harmonic analysis below them: the scale degree of
-every beat with figured-bass numerals, and the cadence formula at the end of
-each phrase (perfect, half, deceptive, plagal). A legend under the score
-explains the signs and names the key; for a chorale in a church mode it says
-how the degrees are read. `analyse.txt` in the output directory compares all
+on and says that the MP3 is missing). MIDI and MP3 play the note values as
+they are written, also under a fermata; with `FERMATA_HOLD = 2` in `config.py`
+a quarter under a fermata takes twice its time: it is held for half a quarter
+more, then the voices breathe for half a quarter. A section in repeat signs
+sounds once, or twice with `--play-repeats` (`PLAY_REPEATS` in `config.py`).
+The score is the same either way.
+The scores carry the title and BWV number of the chorale, key
+signature, pickup bar, changes of meter (read off the lengths of the bars,
+since a source names one time signature only: Riemenschneider 11, 252 and
+280), voice names, the hymn text under the soprano, repeat signs where
+Bach's score has them, chord symbols above the staves and a
+harmonic analysis below them: the scale degree of every beat with
+figured-bass numerals, and the cadence formula at the end of each phrase
+(perfect, half, deceptive, plagal). A legend under the score explains the
+signs and names the key; for a chorale in a church mode it says how the
+degrees are read. `analyse.txt` in the output directory compares all
 versions of a chorale line by line: the chord before each phrase ending,
 the closing chord and the cadence formula, how many phrases close on the
 same degree as Bach's setting, and the degrees of every beat. The console
-names every chorale and closes with an overview of the chorales and their
-files.
-
+names every chorale and closes with an overview of the chorales, their files
+and the time it took; `zeiten.json` keeps the seconds of every setting.
 The five test chorales are fixed by their numbers in Riemenschneider's
 collection, so examples 1 to 5 are the same melodies for every model. The
 settings are also kept as token sequences in `output/saetze.json`;
@@ -78,19 +103,30 @@ and search weights with it (`run_info.json`, `search_weights.json`). All
 knobs live in `config.py`.
 
 The repository contains the default model, `models/default` (45 MB: the
-architecture described under Results, trained on the 366 chorales with
-measured keys, with its calibrated search weights), and what it writes:
-`output/` holds the five examples at `--seed 0` in the three presets, and
-`output/eigene-melodien/` the example melody. With the versions named in
-`requirements.txt`, `python chorale_harmonizer.py --presets
-konservativ,ausgewogen,kuehn --seed 0` and `python chorale_harmonizer.py
-examples/morgenlied.musicxml --seed 0` write them again note for note.
+architecture described under "How it works", trained on the 366 chorales with
+measured keys, with its calibrated search weights), the model that invents
+melodies (`melody-model/`), the data both were trained on, and what the program
+writes: `output/` holds the five examples at `--seed 0` in the three presets,
+`output/eigene-melodien/` the example melody and `output/lieder/` three songs
+(see Your own melodies). With the versions named in `requirements.txt`, these
+calls write them again note for note:
+
+```bash
+python chorale_harmonizer.py --presets konservativ,ausgewogen,kuehn --seed 0
+python chorale_harmonizer.py examples/morgenlied.musicxml --seed 0
+python chorale_harmonizer.py examples/der-mond-ist-aufgegangen.txt examples/alle-voegel-sind-schon-da.txt \
+    examples/komm-lieber-mai.txt --presets konservativ,ausgewogen,kuehn --seed 0 --output-dir output/lieder
+```
 
 Run the test suite (no GPU and no model needed):
 
 ```bash
-python tests.py
+python tests.py                 # all tests, in four processes
+python tests.py gui melody      # only tests with one of these words in the name
 ```
+
+A test that lacks a package, LilyPond, MuseScore or the data file is
+reported as skipped; a failing one does not stop the others.
 
 ## Your own melodies
 
@@ -100,13 +136,23 @@ test chorales. It reads two formats: MusicXML as MuseScore exports it
 (`.musicxml`, `.mxl`) and a text file in the token format of the data set.
 `examples/morgenlied.musicxml` and `examples/morgenlied.txt` hold the same
 example melody in both formats, and `output/eigene-melodien/` holds what
-the program makes of it.
+the program made of it. Three well-known German songs stand next to it as text
+files, with settings in the three presets in `output/lieder/`. None of them is related to a chorale
+of the data set, so they show the model on melodies that it has not seen in
+training:
+
+| File | Song | Adapted |
+|---|---|---|
+| `der-mond-ist-aufgegangen.txt` | Der Mond ist aufgegangen (J. A. P. Schulz, 1790) | the repeat with its two endings is written out |
+| `alle-voegel-sind-schon-da.txt` | Alle Vögel sind schon da (traditional) | the last note of lines 2 and 6 is held through the rest after it |
+| `komm-lieber-mai.txt` | Komm, lieber Mai, und mache (W. A. Mozart, K. 596) | 6/8 becomes 3/4 with doubled values, since the data hold no 6/8; fermatas replace the rests between the lines; without the grace note |
 
 From MuseScore to the PDF:
 
 1. **Write the melody** as a single staff, or as the top staff of a score:
    time signature, pickup bar and key signature as usual. The grid is the
-   sixteenth: no shorter note values, no triplets, no grace notes.
+   sixteenth: no shorter note values, no triplets, no grace notes. Chord
+   symbols above the staff are ignored.
 2. **Put a fermata on the last note of every line.** The model and the
    search know phrases only by their fermatas. Without them the program
    stops and lists the notes by number, so that `--fermatas 7,14,21` can
@@ -164,6 +210,7 @@ Everything read from the file can be overridden on the command line:
 | `--key G:dorian` | final and mode |
 | `--meter 3/4`, `--upbeat 1` | time signature, and the length of the pickup in quarters (0: none); the barlines are set anew |
 | `--fermatas 7,14,21` | the notes that end a line, counted from 1 |
+| `--closes 2=G:major,4=E:minor` | the chord a line is to close on, lines counted from 1: a major or minor triad that contains the last note of the line (see How it works); `keine` drops those of the file |
 | `--repeats 1-14` | repeated section as notes from–to, counted from 1; `keine` drops the repeats of the file |
 | `--text "Der Tag bricht an, ..."` | lyrics: one word per note, `-` after a syllable that continues, `_` for a note without a syllable; a second `--text` is the second pass of a repeat |
 | `--title`, `--author` | header of the score |
@@ -173,8 +220,8 @@ Everything read from the file can be overridden on the command line:
 The text format has one token per sixteenth, as in the data set: `C4` is
 middle C, `B` the German h and `B-` the German b; `^` after a note is a
 fermata, `_` holds the note, `R` is a rest, `|` a barline, `[:` and `:]`
-enclose a repeated section. Lines `Titel:`, `Verfasser:` and `Text:` in
-front are optional:
+enclose a repeated section. Lines `Titel:`, `Verfasser:`, `Text:` and
+`Schlussklänge:` (written like `--closes`) in front are optional:
 
 ```
 Titel: Der Tag bricht an
@@ -185,6 +232,323 @@ Text: der Tau noch auf den Wie- sen steht und Ne- bel auf den Fel- _ dern.
 [: D4 _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ A4 _ _ _
  | B4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ A4 _ G4^ _ _ _ _ _ _ _ :] B4 _ _ _ | ...
 ```
+
+## Inventing melodies
+
+`compose.py` invents chorale melodies. It needs a key; the type of melody, the
+time signature, the number of lines or a stanza pattern, a repeat sign and a
+text are up to you:
+
+```bash
+python compose.py --key G:minor --count 5 --seed 0                 # five melodies
+python compose.py --key G:minor --type eingaengig                  # a catchy one
+python compose.py --key D:major --meter 3/4 --lines 4 --repeat     # wishes about the form
+python compose.py --key D:major --lines 8.7.8.7                    # a stanza pattern (syllables per line)
+python compose.py --texts                                          # the texts that come with the project
+python compose.py --poem "Gute Nacht"                              # to one of them
+python compose.py --text POEMS.txt --poem "Title"                  # to a poem from a file of your own
+python compose.py --key G:minor --openings                         # eight first lines to choose from
+python compose.py --continue OPENING.txt                           # melodies that begin like this file
+python compose.py --continue MELODY.musicxml --keep 2              # keep two lines, invent the rest anew
+python compose.py --key G:minor --end 1=G4 --top 3=D5              # wishes for single lines
+python compose.py --renew MELODY.txt --line 3                      # invent line 3 anew, keep everything else
+```
+
+Each melody becomes a text file in `output/erfundene-melodien/`, in the
+format described above, and `chorale_harmonizer.py` harmonizes it like any
+melody of your own. `--scores` adds the score, MIDI and MP3. The same call
+writes the same file on every computer; the call stands in the first lines
+of the file. Neither torch nor a trained harmonizer is needed.
+
+**Types.** `--type` chooses among five kinds of melody:
+
+| `--type` | What it does | What it rests on |
+|---|---|---|
+| `herausragend` (default) | like a chorale, but without extremes (five equal notes in a row, a run upwards over seven seconds, a line that spans a ninth) and without turns that hardly any chorale takes | the ear. What sets outstanding chorale melodies apart could not be measured |
+| `eingaengig` | catchy: lines and motifs return, and little comes as a surprise | which lines of a folk song stay the same in its variants |
+| `schlicht` | simple: a narrow range, small steps, few semitones | the meaning of the word; no measurement |
+| `ausdrucksvoll` | expressive: the opposite, and rare turns may occur | the same |
+| `typisch` | like the average chorale | the averages of the chorales |
+
+A melody is made in four steps:
+
+1. **The frame** (`melody_plan.py`): everything except the pitches. The form
+   comes from one chorale, the rhythm of each line from lines of other
+   melodies that fit in the bar. The first note and the closing notes of the
+   lines are drawn from tables counted on the chorales.
+2. **The pitches** (`melody_model.py`): several hundred candidates, drawn note
+   by note. The model is a weighted product of five small transformers and of
+   tables counted on the chorales. The transformers were pre-trained on 6,969
+   folk songs and then trained on Bach's chorales and 166 other hymns. On
+   melodies it has never seen, the model needs 1.42 bits per note. What a type
+   rules out is barred while drawing (`melody_guard.py`), and every candidate
+   carries a weight that makes up for it.
+3. **The choice** (`melody_selection.py`): one of the candidates, drawn with
+   weights under which 23 figures (range, leaps, steps into the closing notes,
+   notes outside the scale, steps that chorales rarely take, where the highest
+   note lies, motifs that return and others) have the same average as in the
+   chorales. The types `eingaengig`, `schlicht` and `ausdrucksvoll` shift the
+   figures they stand for by one standard deviation of the chorales and leave
+   the others alone. Taking the candidate with the best score instead would
+   give nothing but average melodies.
+4. **The check**: a melody that is related to a chorale of the data set is
+   discarded, and so is one that takes a leap no chorale takes (a tenth
+   between two lines, for example) or that the harmonizer would not accept as
+   it is. Then a new frame is drawn.
+
+**Openings.** `--openings` writes eight first lines instead of whole melodies,
+to listen to and choose from (`--scores` adds the sound), and `--continue`
+turns the one you like into three melodies that begin with it. It reads any
+melody that `chorale_harmonizer.py` reads. The opening may therefore be your
+own, or the first lines of a melody whose end does not convince you: `--keep`
+says how many lines stay. Key and time signature come from the file. The form
+is drawn from chorales whose first lines fit the given ones, and where such a
+chorale repeats its first lines, the given ones return. What the type leaves
+out is left out of the new lines only. With `--text` the given lines carry the
+first verses of the poem. With five or more given lines only a few chorales
+fit, and the rest often follows the form of a single one.
+
+**Wishes for single lines.** `--end 2=A4` names the note that line 2 closes on,
+`--top 3=D5` and `--bottom 1=D4` the highest and the lowest note of a line, and
+`--range D4-D5` the range of the whole melody. Every wish is met, and a highest
+or lowest note that you ask for does occur. Lines count as they are written, a
+repeated section once. With a text or a stanza pattern the numbers count
+verses, since the frame decides then where lines are repeated. If no frame can
+meet the wishes, the program names the line that stands in the way.
+
+**One line anew.** `--renew` replaces a single line of a melody, yours or an
+invented one, and leaves every other note alone. The new line has as many notes
+as the old one and is as long; under a text, or with `--same-rhythm`, it also
+keeps the rhythm. How well the rest of the melody goes on from it counts in the
+choice. You get three versions unless `--count` says otherwise, and `--end`,
+`--top` and `--bottom` work here, too. If the old line returned elsewhere in the
+melody, that line stays, and the program points it out.
+
+**A text.** 331 texts come with the project (`text_library.py`), and
+`--poem` with a title sets one of them:
+
+| Collection | Texts | Suitable | Where they are |
+|---|---|---|---|
+| Poems set by Schubert: Winterreise, Die schöne Müllerin, Erlkönig | 50 | 31 | `examples/gedichte/` |
+| Folk songs | 23 | 16 | `folk-songs/texts.txt` |
+| Hymns that Bach did not set | 39 | 24 | `hymns/` |
+| The texts of Bach's chorales | 219 | 139 | next to the data file |
+
+`--texts` lists them with their stanza patterns, and `--texts BWV` or any
+other words search in titles, collections, first verses and BWV numbers. The
+texts of Bach's chorales are those of the music21 corpus; misprints are
+corrected when they are read, not in the data file.
+
+A file of your own (`--text`) holds poems, one verse per line, with an empty
+line between stanzas and a line `Titel:` before each poem. The first stanza is
+set. If a chorale with the same stanza pattern puts the stresses in the right
+place, the melody takes its frame; otherwise each verse gets a line from a
+chorale on which its stresses are right. The program says which other stanzas
+fit the melody; a refrain that is written out with the first stanza only counts
+for all of them. Not every poem suits a chorale: the stanza needs 4 to 10 verses
+of 4 to 10 syllables, and at most one word in it may be stressed wrongly on the
+best lines there are. For any other poem the program names the verses that do
+not fit, and `--force` sets it anyway. A poem gets three melodies on different
+frames unless `--count` says otherwise. `--double` sets two stanzas to one
+melody of twice the length. An unstressed final syllable is never reached by a
+leap upwards if it can be avoided.
+
+**A reading.** What a poem is about, the program cannot see. A file with the
+ending `.lesarten` next to the poems can say it, in the words of someone who
+wants to set them to music:
+
+```
+Titel: Der greise Kopf
+Lage: Reif im Haar lässt ihn für einen Augenblick alt aussehen, und er freut sich darüber.
+Tonart: Moll
+Schlüsselwörter: Reif (1), Haar (2), Greis (3), gefreuet (4)
+Bögen: 1-2, 3-4 steigend bis „Greis“
+Betonung: Der *Reif ~hatt’ *ei|nen *wei|ßen *Schein
+```
+
+The mode makes `--key` unnecessary. A keyword gets the highest or the longest
+note of its verse or stands on the downbeat, and the word that an arc rises to
+gets its highest note; the first note and the closing notes are drawn so that
+they leave room for that. A line `Betonung:` stresses a verse differently from
+the rules. The program reports which words did not get their place. All lines
+but the title are optional, and `--no-reading` ignores the file. The 31
+suitable poems set by Schubert have a reading each; they are suggestions, not
+measurements. Texts of hymns and of Bach's chorales take the mode of the tune
+they belong to, and folk songs need `--key`. The type `typisch` takes no
+notice of readings.
+
+Syllables and stresses come from rules for German. Where they are wrong, mark
+the word in the poem: `|` divides it, `*` stands before the stressed syllable
+(`wi|der|*fah|ren`), and `~` before a word that carries no stress.
+
+**A song sheet.** `song_sheet.py` sets a melody as a single staff with all
+stanzas of its poem that fit, as PDF, LilyPond and MusicXML:
+
+```bash
+python song_sheet.py MELODY.txt                             # finds the poem under the notes among the project's texts
+python song_sheet.py MELODY.txt --poem "Der Lindenbaum"     # one of them by its title
+python song_sheet.py MELODY.txt --text POEM.txt             # a poem of your own
+```
+
+The stanza under the notes stays as it is. It tells which notes carry a syllable
+and which verse belongs to which line, also where a line holds two verses or
+the melody repeats one. Another stanza fits if its verses have as many
+syllables and at most 0.7 stresses per verse fall against the beat where those
+of the first stanza do not. `--all` lets the stresses pass; the syllables have
+to be right. What does not fit is printed as text below the melody, and the
+program says why. For the hymns and songs of the project, 166 of 200 stanzas
+get below the notes, 21 have other numbers of syllables or verses, and 13 run
+against the beat too often.
+
+**The harmony it suggests.** A melody has no harmony, but it suggests one.
+`implied_harmony.py` counts on Bach's settings which chord he puts under
+which notes of the melody, at which place in the phrase and after which
+chord, and reads the likely chords of a melody from that, with their degrees
+and cadence formulas:
+
+```bash
+python implied_harmony.py MELODY.txt      # beat by beat, and how each line would close
+```
+
+`compose.py` prints the closes of the lines under each melody. It is a
+proposal: on melodies it has not seen, it names the root of Bach's chord on
+62% of the beats and his closing chord in 75% of the phrases. Two settings by
+Bach of one melody agree in 69 and 83%. It says how sure it is of every chord,
+and nothing about inversions and sevenths. Because it always names the most
+probable chord, it is plainer than Bach. If the melody is one of Bach's, his
+settings of it are not counted.
+
+**In the browser.** The panel *Melodie erfinden* above the editor offers the
+same (see Graphical interface).
+
+**Training.** The model is part of the repository (`melody-model/`, 9 MB). To
+train it again, on the GPU if there is one:
+
+```bash
+python train_melody_model.py --evaluate     # five-fold cross-validation over melody families
+python train_melody_model.py                # the model for use, with all chorales
+python melody_selection.py --calibrate      # the weights of the choice; compares the result with the chorales
+python melody_selection.py --calibrate-types    # the weights of the three types with shifted figures
+```
+
+`--set WIDTH=192 --folds-dir models/melody-folds-192` tries another size.
+
+## Graphical interface
+
+```bash
+python gui.py                 # opens http://localhost:8765/ in the browser
+```
+
+The program is a small web server on the local machine and needs no packages
+beyond those of the project. The interface is in German. It has two views.
+
+**Melodie** is the editor. A melody comes from the keyboard (note names, and the
+digits of MuseScore for note values), from the piano keys on the screen, from a
+MusicXML or text file, from the melodies in `examples/`, or from the data file:
+*Choral Bachs* finds each of the 366 chorales by title, BWV or Riemenschneider
+number and loads its melody with text and repeats. Chorales that were not used
+for training carry the mark *nicht im Training*, and a checkbox shows only
+those. The mark follows the split of the selected model. Without a model it
+means that the chorale is held out by the split in `config.py` and also without its
+second measure of relatedness (`MELODY_ALIGNMENT`).
+
+*Melodie erfinden*, a panel that opens at a click, invents a melody with
+`compose.py`: key, type, time signature, number of lines or stanza pattern, a
+text and a seed. The text is your own or one of those that come with the
+project: a click on *Text aus dem Projekt* lists them, a collection at a time if
+you like, typing finds them by title, first verse or BWV number, and those that
+do not suit a chorale are marked. The panel shows the first
+stanza, or two of them as one, as the program reads it, divided into syllables
+with the stressed ones marked, and a click on a syllable moves the stress of its
+word. The lines of a reading may stand in the text field with the poem.
+*Erfinden* puts the melody into the editor, *Noch eine* the next one for the
+same wishes, and undo brings the one before back. *Anfänge vorschlagen* offers
+six first lines to listen to, and *Weiterführen* makes a whole melody from one
+of them.
+
+*Zeile 1 behalten, Rest erfinden* keeps the lines in the editor up to the
+selected note, your own ones too, and invents what follows. *Zeile 2 neu
+erfinden* replaces only the line with the selected note, and pressed again it
+gives another version of it. *Wünsche an einzelne Zeilen und an den Umfang*
+takes the closing, highest and lowest note of a line and the range of the
+melody. *Liedblatt* makes a song sheet of the melody with all stanzas of its
+poem that fit.
+
+Every change is checked at once in the way `melody_input.py` does it.
+*Harmonische Analyse der Melodie* writes the chords that the melody suggests,
+their degrees and the cadence formulas into the score (see Inventing melodies),
+pale where they are uncertain, and lists how Bach would probably close each line
+and what else he might do. There you can also choose the chord a line is to
+close on. The chords in the score then lead to it, and so does the setting.
+*Vorgeschlagene Klänge*, next to the playback button, lets these chords sound
+with the melody, softly and without a model: plain triads close below the
+melody, not a setting. *Wiederholungen* plays a section in repeat signs twice,
+here and in the view *Sätze*; the sound files of a run do so with
+*Wiederholungen ausspielen*.
+
+*Setzen* runs `chorale_harmonizer.py` with the chosen presets, model and seed,
+and with *Die harmonische Analyse entscheidet mit* also with `--analysis`. Every
+run gets a directory of its own, `output/gui/<time>-<title>/`, which also holds
+the melody as a text file.
+
+The first run loads the model, and it stays loaded for the next one
+(`model_service.py`): one version then takes 9 seconds instead of 15 on an
+RTX 5080. Twenty minutes after the last run (`KEEP_MODEL_MINUTES` in
+`config.py`), or at a click on *Entladen*, it leaves the 1.2 GB it holds on the
+card. *Abbrechen* stops the run and keeps the model.
+
+The page says how long things take: the seconds while a melody is invented,
+an estimate before *Setzen* (from the last runs with the same model on this
+machine, so not before the first one), the time passed and left during a run,
+and under every version what its notes and its files took.
+
+**Sätze** shows everything under `output/` that has a `saetze.json`: the
+score with chord symbols, degrees and cadence formulas, the phrase endings of
+all versions side by side, and the rule events of a version next to the
+number in Bach's setting, with their places above the staves on request. The
+playback in the browser can mute single voices, and changing the version
+(keys 1 to 9) keeps the place. If the melody of a run is in the data file,
+Bach's setting appears next to the generated ones. For 11 chorales it is cut
+like the melody, which loses the rests at its ends (and one bass note in a
+single chorale).
+
+*Vergleichen* sets the version on show beside another one and lists the places
+where the two differ. Between two whole versions these are only the places with
+another chord, because some note is different on almost every beat. A click on a
+place plays it in both versions in turn until you stop. The text says what to
+listen for and which version is sounding, the notes that differ are violet, and
+the arrow keys left and right go on to the next place.
+
+*Ändern* changes a setting, Bach's as well, in two ways:
+
+- *Neu schreiben:* drag across the beats that are to be written anew; a double
+  click takes the whole line. The model writes four versions of them, and more
+  if you like, while everything around them stays (see How it works). *Abwechselnd
+  hören* plays the place as it was and as it is now, *Behalten* goes on with the
+  version on show.
+- By hand, which needs no model: click a note of alto, tenor or bass, or choose
+  it with the keys A, T and B. The arrow keys up and down move it by a step, with
+  Shift by a semitone, and left and right go to the next note. Ctrl+Z takes back
+  one change after the other.
+
+After every change the page names the rule events that are new and those that are
+gone. New parallels and notes outside a voice's range are red and marked above
+the staves. *Sichern* writes the changed version with its score and sound to a
+new run, together with the versions that were there before; it is then called
+`ausgewogen-2`, for example. The old run stays as it is. What has not been saved
+stays in the browser, also after the page is closed.
+
+Inventing, reading, listening and checking work without a trained
+harmonizer, without torch and without a GPU. Harmonizing needs a trained
+harmonizer: the interface never starts a training. If it is on another
+machine, run the program there and forward the port:
+
+```bash
+ssh -L 8765:localhost:8765 MACHINE    # there: python gui.py --no-browser
+```
+
+The server listens on 127.0.0.1 only and has no login: anyone with an account
+on that machine can reach it while it runs.
 
 ## How it works
 
@@ -254,7 +618,7 @@ used side by side:
 |---|---|
 | `bach-chorales/chorales-366-modes` (`config.RAW_DATA_FILE`) | 366 chorales, measured keys with church modes: the main file, which new models train on |
 | `bach-chorales/chorales-366` (`config.ESTIMATED_KEYS_DATA_FILE`) | the same 366 chorales and settings, keys as estimated by music21 |
-| `bach-chorales/chorales-366-ties` (`config.TIES_DATA_FILE`) | as the main file, but a tied note in alto, tenor or bass is held instead of struck again |
+| `bach-chorales/chorales-366-ties` (`config.TIES_DATA_FILE`) | as the main file, but a tied note in alto, tenor or bass is held instead of struck again; `ties.py` learns from it |
 | `bach-chorales/data-3-voices-False-satb-ts-key` (`config.LEGACY_DATA_FILE`) | the 343 chorales that fit as they stand, estimated keys |
 
 Two properties of the data are documented in `bach_chorales.py`. 20 of the
@@ -283,10 +647,11 @@ change its view, and both are saved with the model:
   that information where the decision is made. The first preview takes the
   place of the separator, each further one lengthens the target by a fifth
   (seven tokens per sixteenth instead of five). The gain grows with the
-  reach up to four beats and ends there (see Results). With the four-beat
-  preview the decoder sees the end of the piece when the last note begins,
-  and a single sample ends on the right chord by itself: on the major tonic
-  in 83% of the major-key chorales (57% with a one-beat preview, Bach 80%).
+  reach up to four beats and ends there (see "The model" in
+  `docs/results.md`). With the four-beat preview the decoder sees the end of
+  the piece when the last note begins, and a single sample ends on the right
+  chord by itself: on the major tonic in 83% of the major-key chorales (57%
+  with a one-beat preview, Bach 80%).
 
 **Split.** Bach set many hymn tunes several times. A split by chorale number
 leaves most held-out melodies in the training set with another setting, and
@@ -299,14 +664,13 @@ one inserted note destroys every n-gram it is part of. The second
 (`data_prep.melody_alignment`, threshold `config.MELODY_ALIGNMENT = 0.76`)
 takes the longest common sequence of notes of two melodies as they are sung
 (repeats written out), in the most favourable transposition, as twice its
-length over the sum of both lengths. Two chorales are related when either
-measure says so. From 0.80 upwards exactly the versions with the same title
-or known as the same tune are joined; down to 0.76 two more pairs of one
-tune follow and three pairs of hymns that share whole lines; below that,
-different hymns grow together. Calling two tunes related in doubt costs a
-few training chorales, while a leak distorts the measurement. The 366
-chorales form 201 families; the split holds out 58 chorales and trains on
-308.
+length over the sum of both lengths. From 0.80 upwards exactly the versions
+with the same title or known as the same tune are joined; down to 0.76 two
+more pairs of one tune follow and three pairs of hymns that share whole
+lines; below that, different hymns grow together. Calling two tunes related
+in doubt costs a few training chorales, while a leak distorts the
+measurement. The 366 chorales form 201 families; the split holds out 58
+chorales and trains on 308.
 
 The 15 chorales at the core of the held-out set are fixed by their
 Riemenschneider numbers (`config.VAL_RIEMENSCHNEIDER`,
@@ -316,7 +680,10 @@ the same side, and `diff` and `spread` of the measuring tool count such a
 chorale once. A model stores its split settings in `run_info.json` and keeps
 the split it was trained with; `data_prep.split_leaks` lists the training
 chorales whose melody is held out, and a test checks every pair of a
-training and a held-out chorale on the data file.
+training and a held-out chorale on the data file. The default model was split
+with the n-gram measure alone: it holds out 52 chorales, and six of its 314
+training chorales are versions of a held-out melody (see "What a leak in the
+split is worth" in `docs/results.md`).
 
 **Model.** A deliberately small from-scratch T5 (d_model 256, 6+6 layers,
 relative attention, about 11 M parameters). T5 knows positions only as
@@ -346,7 +713,7 @@ own with a key-value cache:
    unresolved or leapt-to dissonances, suspensions that do not step down,
    tritone and seventh leaps, repeated bass notes, two beats in a row
    without a clear chord, the final chord (complete, with a major third,
-   in root position on the final of the key) and so on, 31 rules in all.
+   in root position on the final of the key) and so on, 34 rules in all.
    Texture features count onsets by metric position, dissonant sonorities
    on and off the beat, steps and leaps of the bass, tonic and dominant
    chords on the beat, and cadences whose root falls a fifth into the
@@ -361,11 +728,10 @@ own with a key-value cache:
 
 **Calibration instead of a rule book.** The weights of step 3 are not
 penalties for mistakes. `measure_rule_weights.py` runs the whole search on
-the held-out chorales that are not among the fixed 15, compares the rate of
-every event in the finished settings with Bach's rate, and adjusts each
-weight until the two agree. Rule weights stay at or above zero; texture
-weights may turn negative, which rewards a feature the search would
-otherwise thin out (for example movement on the second eighth, or the
+the held-out chorales that are not among the fixed 15, compares the rate of every event in the finished settings
+with Bach's rate, and adjusts each weight until the two agree. Rule weights stay at or above
+zero; texture weights may turn negative, which rewards a feature the search
+would otherwise thin out (for example movement on the second eighth, or the
 falling fifth into a cadence). The features of the phrase endings (below)
 are the exception among them: their weights never fall below zero, because
 a negative one would reward the rarest ending most. What Bach allows
@@ -392,14 +758,13 @@ motion in all voices, for instance) count as one incident.
 and the search holds the setting to it: `schluss_nicht_grundton` counts a
 final chord that is not in root position on the final the token names.
 Bach's settings break it once in 366 (Riemenschneider 14 ends on a six-four
-chord in the data). Like the other two rules about the final chord it is
-calibrated per chorale with Bach's rate as an upper bound. It belongs to
-models whose key token is measured: for a model with estimated keys the
-weight stays zero, because the estimate names another final for 57
-chorales. On the six Phrygian settings among the held-out chorales of the
-default model the close in root position on the final rises from 4% of the
-runs without the rule to 60% with it, and to 90% together with the search at
-the phrase endings described next.
+chord in the data). Like the other two rules about the final chord it is calibrated per
+chorale with Bach's rate as an upper bound. It belongs to models whose key
+token is measured: for a model with estimated keys the weight stays zero,
+because the estimate names another final for 57 chorales. On the six Phrygian
+settings among the held-out chorales of the default model the close in root
+position on the final rises from 4% of the runs without the rule to 60% with
+it, and to 96% with the rest of the search described below.
 
 **Phrase endings.** At a fermata the search knows what Bach does at such
 a place. `phrase_endings.py` counts a table on the training chorales of the
@@ -430,11 +795,11 @@ search it was calibrated with (`search_weights.json`, section `search`):
   the close on the final can only choose among what the particles happen
   to propose, and in 19 of 48 runs on Phrygian settings none proposes it.
 
-Seven features count what happens at the fermatas (`rules.ENDING_FEATURES`).
+Eight features count what happens at the fermatas (`rules.ENDING_FEATURES`).
 Like all weights of the search theirs are calibrated, and the target is
 what the table lets one expect for the melodies of the calibration
 chorales, not Bach's settings of them. The weights of the two models
-measured under Results:
+described under "Measuring Bach-likeness":
 
 | Feature | Counts | Weight, default model | second model |
 |---|---|---|---|
@@ -444,35 +809,116 @@ measured under Results:
 | `zeilenschluss_III_wiederholt` | the second and every further such ending in one setting; the target is the count for independent phrases times the factor by which Bach's settings differ from it | 0.00 | 0.19 |
 | `zeilenschluss_weg_selten` | an ending inside the chorale that is reached by a route Bach takes in fewer than 2% of the endings of this kind | 0.28 | 0.13 |
 | `teilschluss_weg_selten` | the same where a part of the chorale closes: in the last phrase and before a repeat sign | 1.51 | 0.02 |
+| `zeilenschluss_septakkord` | a phrase before the last that ends on a seventh chord | 0 | not calibrated |
 
 None of them is a ban: what Bach does rarely becomes rare, not impossible.
 The two features for rare routes have separate targets because Bach treats
-the two kinds of place differently. Counted on the 314 training chorales of
-the default model, each melody family against the table of all the others:
-inside a chorale he reaches 123 of 1467 phrase endings (8.4%) by a route
-the other melodies hardly show, but only 10 of 313 final chords (3.2%) and
-none of the 152 endings before a repeat sign. Where a part closes he takes
-the usual road.
+the two kinds of place differently. Counted on the training chorales of the
+default model, each melody family against the table of all the others: inside a chorale
+he reaches 123 of 1467 phrase endings (8.4%) by a route the other melodies
+hardly show, but only 10 of 313 final chords (3.2%) and none of the 152
+endings before a repeat sign. Where a part closes he takes the usual road.
 
-Three weights stay at zero on both models. On average the search already
-ends its phrases on more common chords and by more common routes than
-Bach (on the calibration chorales of the default model 2.01 against 2.35
-nats per ending for the chord and 2.97 against 3.25 for the route), and in a
-major reading it ends on the third degree less often there than the table
-expects; a weight above zero would make the endings plainer still. What
-the settings lack sits at the ends of the distribution, so the table acts
-through the two features for rare routes and through the targets of all
-seven. The weights differ between the models because each one makes up
-for what its model does differently from Bach: the default model needs a
-strong weight where a part closes (without it 8.0% of these endings come by
-a rare route where the table expects 2.3%; with it 3.5%), the second model
-hardly any.
+The first three weights stay at zero on both models, the last one on the
+default model. On average the search already ends its phrases on more common
+chords and by more common routes than Bach (on the calibration chorales of the
+default model 2.01 against 2.35 nats per ending for the chord and 2.97 against
+3.25 for the route), and in a major reading it ends on the third degree less
+often there than the table expects; a weight above zero would make the endings
+plainer still. What the settings lack sits at the ends of the distribution, so
+the table acts through the two features for rare routes and through the targets
+of all eight. The weights differ between the models because each one makes up
+for what its model does differently from Bach: the default model needs a strong
+weight where a part closes (without it 8.0% of these endings come by a rare
+route where the table expects 2.3%; with it 3.5%), the second model hardly any.
+
+**Mending.** Some faults the search sees too late, because it writes from
+left to right. When two voices move in parallel fifths or octaves into a
+beat, the chord before is already written, and the model offers hardly
+anything but the wrong note. So the finished setting is read once more
+(`revision.py`). Around each place that breaks one of the rules in
+`config.REVISION_RULES` a window of one to six beats opens, and the model
+writes only this window anew, 31 times. What counts is how well the
+standing setting goes on after it, the weights of the search, and a price
+for every beat that gets another chord: the voice leading is to change, not
+the harmony. No version may trade the fault for another of the three kinds
+that are mended:
+
+| Settings (default model) with | Before | Mended | Bach |
+|---|---|---|---|
+| parallels between soprano and bass inside a phrase (`parallelen_aussenstimmen`) | 15.4% | 0.0% | 1.6% |
+| parallels between tenor and bass inside a phrase (`parallelen_tenor_bass`) | 9.1% | 0.0% | 2.2% |
+| a lower voice outside the range Bach uses (`umfang`) | 6.5% | 1.0% | 0% |
+
+A setting without such a place stays as the search wrote it, note for note.
+What the mending costs in agreement with Bach's settings is five hundredths of
+a point at most. `--set "REVISION_RULES=()"` switches it off.
+
+**A calmer beginning.** Bach's chorales begin calmly and grow livelier. The
+search rewards movement everywhere alike and would make the first phrase too
+busy: with the default model a lower voice would move on the second eighth of
+54.1% of its beats, against 43.8% in Bach's settings of the same chorales. A
+feature that counts these onsets in the first phrase by themselves
+(`einsatz_achtel_zeile1`) brings it to 49.5%, inside Bach's spread.
+
+**Ties.** In the data the models learned from, every voice strikes again at a
+barline, also where Bach ties the note. So a suspension on the first beat would
+sound twice. The last step (`ties.py`) ties what Bach would tie: seven traits of
+a repeated note, such as a dissonance on the first beat that then steps down,
+give the chance of a tie, and a setting gets as many ties as these chances add
+up to. No pitch changes. Bach has two habits here: in the chorale collection
+(BWV 253 to 438), which has no words in the lower voices, he ties 53% of the
+suspensions across a barline, in the cantatas 17%. The program follows the
+collection (`TIES_LIKE_BWV`, `None` switches it off). Bach's own settings appear
+with the ties he wrote.
+
+**The analysis of the melody, if you ask for it.** With `--analysis` (in the
+interface a checkbox) the harmony the melody suggests (see Inventing melodies)
+takes part in the search: on every beat a particle also counts half the
+logarithm of the share the analysis gives its chord. The analysis is counted on
+the training chorales of the model only. On two sets of held-out chorales the
+settings then have Bach's root on 63.5 instead of 61.9% and on 60.4 instead of
+58.2% of the beats. They also become plainer: in major, 68 and 67% of the beats
+carry a major triad, more than Bach's spread allows on either set (up to 66 and
+67%). It is therefore off by default.
+
+**Closing chords of your choice.** For every line you can name the chord it is
+to close on (`--closes`, in the interface a list for each line), one of the six
+major and minor triads that contain its last note. Bach closes 98% of his lines
+on one of them in root position, and that is what the program aims at: any other
+ending costs more than a setting can gain elsewhere, the lower voices are offered
+only notes that fit the chord, and Bach's table of routes says where the line
+should come from. On the held-out chorales every chosen chord was reached, usual
+or not. A chord Bach hardly uses at such a place has its price: with every second
+line closing on one drawn from all six, the settings of the default model break
+1.4 more rules each (of about 32; +0.2 to +2.8). And whoever
+closes a line differently from Bach also begins the next one differently.
+Without a choice nothing changes.
+
+**A few beats anew.** In the interface you can mark some beats of a finished
+setting and have them written again (`rewriting.py`). The same search does it. It
+knows what stands before the place, and a particle also counts how well the
+setting that stands goes on behind it: the probability of the next eight
+sixteenths, and the rules up to the end. Every version comes from a search of its
+own, and the program takes its best result that is different from all versions so
+far (in at least a sixth of the notes in alto, tenor and bass), has no more
+parallels and notes out of range than before, and keeps the closing chords you
+chose. On the held-out chorales four versions came about at 96 to 100% of the
+places of four and eight beats, but only at 88% of those of two beats: on a
+closing chord hardly anything else fits. They break about as many rules as the
+setting that stood there; for two beats it is half a rule more. The version that
+stands is the first choice of the search, and the others have to be different.
 
 **Presets.** `--presets konservativ,ausgewogen,kuehn` shift the consensus
 weight (`style_config.json`): from close to the harmonic majority to more
 independent settings; `kuehn` also raises the pitch temperature. The search
-weights are calibrated for `ausgewogen`, the default. The figures are under
-Results.
+weights are calibrated for `ausgewogen`. With the phrase-ending features
+`konservativ` agrees with Bach's own setting 0.6 to 0.8 points more often
+than `ausgewogen` on both measurement sets (on each, one of the two seeds
+does not show it), has a plainer harmony and loses part of the Phrygian
+close on the default model; `kuehn` agrees about two points less often and
+moves more than Bach.
+The figures are in `docs/results.md`.
 
 ## Measuring Bach-likeness
 
@@ -482,8 +928,7 @@ and next to Bach's own spread (5th to 95th percentile over random groups of
 chorales of the same size). Rule score and texture features are part of the
 search and therefore prove nothing; the control is the agreement with
 Bach's own setting of the same melody, beat by beat (same chord root, same
-pitch-class set, same bass note), and phrase by phrase (the chord a phrase
-ends on).
+pitch-class set, same bass note).
 
 | Command | Purpose |
 |---|---|
@@ -513,8 +958,8 @@ two sets, each held out by its own model of the same recipe:
   chosen to contain what set 1 lacks: eight Phrygian chorales of three other
   tunes, a Mixolydian and two Dorian chorales, major-key tunes with phrase
   endings on the leading note, minor-key tunes with endings on the fifth and
-  a tune in triple time. Its model trains on 315 chorales, among them the
-  whole of set 1:
+  a tune in triple time. The second model trains on 315 chorales, among them
+  the whole of set 1:
 
   ```bash
   python train_model.py --model-dir models/set2 \
@@ -538,16 +983,15 @@ are read here:
   More than once a first seed showed an effect of almost one point that
   mostly vanished with the second.
 - *One random stream.* Without `--seed-each` all settings of a measurement
-  draw from a single random stream. When a change makes the search resample
-  once more in one chorale, the stream shifts and every later chorale comes
-  out differently, although the change does not touch it. A rule that acts
-  on the final chord alone seemed to cost 0.9 points of bass agreement that
-  way; broken down by position, the agreement under the final note had
-  risen and the loss sat in passages that were merely redrawn.
-  `generate --seed-each` reseeds before every setting (from seed,
-  Riemenschneider number and run), so two measurements differ only in the
-  chorales where the change acts. Measurements with and without the option
-  are not paired with each other.
+  draw from a single random stream. When a change makes the search resample once more in one
+  chorale, the stream shifts and every later chorale comes out differently,
+  although the change does not touch it. A rule that acts on the final
+  chord alone seemed to cost 0.9 points of bass agreement that way; broken
+  down by position, the agreement under the final note had risen and the
+  loss sat in passages that were merely redrawn. `generate --seed-each`
+  reseeds before every setting (from seed, Riemenschneider number and run),
+  so two measurements differ only in the chorales where the change acts.
+  Measurements with and without the option are not paired with each other.
 - *Teacher-forced figures do not predict free generation.* Several model
   variants predict Bach's notes clearly better when they are shown Bach's
   setting up to that point, and their own settings are no closer to Bach,
@@ -555,244 +999,43 @@ are read here:
 
 ## Results
 
-All figures: full search with the preset `ausgewogen`, eight runs per
-chorale from two seeds (`generate --seed-each`), each model with its own
-calibrated weights. Bach's figure is that of his own settings of the same
-chorales, in brackets his spread over random groups of the same size; an
-arrow marks a figure outside it.
+Agreement with Bach's own setting of the same melody, beat by beat, on
+chorales the model has not seen (full program, eight runs per chorale):
 
-| Figure | Set 1: Bach (spread) | Set 1 | Set 2: Bach (spread) | Set 2 |
+| | Chord root | Pitch-class set | Bass note | Phrase ending on Bach's chord |
 |---|---|---|---|---|
-| Eighth-note motion (beats with an onset on the second eighth) | 49.9% (45.8–54.1) | 52.3% | 46.6% (45.5–54.5) | 49.4% |
-| Onsets in A+T+B per 16 sixteenths | 13.61 (13.20–14.17) | 13.94 | 13.07 (13.11–14.22) | 13.90 |
-| Dissonant sonority on the beat | 6.5% (7.6–10.4) | 9.2% | 6.7% (7.6–10.3) | 9.1% |
-| Dissonant sonority on the off-beat eighth | 24.7% (20.6–25.1) | 23.3% | 23.1% (20.7–25.2) | 21.7% |
-| Beat before a fermata without a tertian chord | 0.3% (0.0–1.6) | 0.6% | 0.3% (0.0–1.3) | 0.5% |
-| Dissonance not resolved by step, weak position (per 100 sixteenths) | 0.50 (0.36–0.67) | 0.52 | 0.49 (0.35–0.67) | 0.51 |
-| Dissonance not resolved by step, on the beat | 0.35 (0.22–0.41) | 0.33 | 0.25 (0.22–0.42) | 0.34 |
-| Leap into a dissonance, weak position | 1.00 (0.83–1.29) | 1.13 | 0.80 (0.83–1.29) | 1.10 |
-| Leap into a dissonance, on the beat | 0.32 (0.41–0.74) | 0.62 | 0.34 (0.39–0.75) | 0.56 |
-| Final chord is the major tonic | 94.1% (90.0–98.1) | 98.8% ↑ | 100.0% (90.0–98.0) | 100.0% ↑ |
-| Rule score per 100 sixteenths (median) | 4.22 (3.67–4.37) | 3.86 | 3.52 (3.67–4.36) | 3.82 |
-| Bass moves by step | 62.3% (61.5–65.0) | 64.1% | 65.1% (61.6–65.0) | 64.3% |
-| Repeated notes in the bass | 4.2% (2.9–4.1) | 3.1% | 3.2% (2.9–4.1) | 3.0% |
-| Tonic triad in major-key chorales (share of beats) | 28.3% (27.7–32.5) | 29.1% | 26.5% (27.6–32.4) | 29.4% |
-| Dominant triad in major-key chorales | 17.8% (16.8–20.4) | 20.3% | 17.3% (16.7–20.3) | 20.3% ↑ |
-| Major triads in major-key chorales (all degrees) | 60.8% (59.5–66.3) | 64.9% | 60.3% (60.1–66.7) | 65.0% |
-| Seventh chords on the beat | 15.7% (13.1–15.6) | 12.2% ↓ | 15.0% (13.1–15.6) | 11.3% ↓ |
-| Chord change from beat to beat | 81.2% (79.7–83.5) | 82.3% | 83.3% (79.8–83.4) | 82.1% |
-| Root falls a fifth into the fermata | 61.2% (45.6–57.1) | 53.8% | 53.6% (46.1–57.8) | 54.4% |
-| Phrase endings on the third degree, major | 2.9% (1.8–7.9) | 8.0% ↑ | 10.4% (1.6–8.0) | 3.7% |
-| Phrase endings on the third degree, minor | 14.1% (13.8–23.9) | 16.0% | 24.4% (14.2–23.4) | 31.7% ↑ |
-| Settings with two or more such endings, major | 4.5% (0–13.8) | 18.8% ↑ | 26.3% (0–13.8) | 4.6% |
-| Settings with two or more such endings, minor | 13.0% (11.8–38.1) | 22.8% | 28.6% (11.8–38.5) | 49.4% ↑ |
-| Phrygian chorales: close in root position on the final | 100% (75–100) | 89.6% | 100% (80–100) | 100% |
-| Phrygian chorales: this close, reached as Bach reaches it | 83.3% (50–100) | 41.7% ↓ | 75.0% (50–100) | 73.4% |
-| Motion of the lower voices in the first phrase | 43.8% (41.3–53.0) | 54.1% ↑ | 41.0% (41.0–53.2) | 48.8% |
-| Bass onset on the second eighth in the first two beats | 27.9% (21.2–36.5) | 38.5% ↑ | 20.6% (20.6–36.3) | 34.6% |
-| **Control:** same root / pitch-class set / bass as Bach's setting, per beat | – | 61.5% / 42.8% / 50.7% | – | 58.4% / 41.3% / 48.3% |
-| **Control:** phrase ending on Bach's chord | – | 73.2% | – | 72.1% |
+| The default model on set 1 | 61.6% | 43.0% | 50.9% | 73.9% |
+| The second model on set 2 | 58.2% | 41.2% | 48.5% | 72.0% |
+| Two Bach settings of one melody, for comparison | 68.7% | 51.5% | 59.5% | – |
 
-"Minor" includes the Dorian and Phrygian chorales, which are read as minor.
-"As Bach reaches it" means from the first or second degree of the tonal
-reading or from the secondary dominant, which covers 24 of his 29 Phrygian
-settings. Bach's own figures can lie outside his spread: tunes that Bach
-set several times are not a random group of chorales.
+The figures on set 1 are about one point too good, because six training
+chorales of the default model are versions of a held-out melody. Texture,
+dissonance and voice leading lie inside Bach's spread on both sets.
 
-- *Texture, dissonance and voice leading* lie inside Bach's spread on both
-  sets. Where Bach's own figure on these melodies lies outside his spread
-  (fewer dissonant beats, fewer leaps into a dissonance), the settings stay
-  at his corpus-wide rate, as the calibration intends.
-- *No row lies outside Bach's spread on both sets* except two: the final
-  chord is the major tonic slightly more reliably than in Bach (the closing
-  rule), and seventh chords on the beat are rarer (a search weight can raise
-  their share, but not put them where Bach puts them).
-- *Phrase endings on the third degree* depend on the melodies. In major
-  they are too frequent on set 1, where Bach rarely uses them, and below
-  Bach on set 2, where he uses them often; measured against what Bach does
-  at such places in the training chorales the model is right, so no weight
-  is calibrated for it. In minor they are inside Bach's spread on set 1 and
-  too frequent on set 2, where the search amplifies what the single samples
-  already overdo.
-- *The control figures* stay below what Bach agrees with himself: two Bach
-  settings of the same melody agree on 68.7% of the roots, 51.5% of the
-  pitch-class sets and 59.5% of the bass notes (`bach_likeness.py
-  bach-vs-bach`, 228 pairs). The figures of the two sets are not comparable
-  with each other, because Bach agrees with himself to a different degree
-  on different melodies.
+What is still missing, in brief:
 
-The default model was split with the n-gram measure alone: six of its
-training chorales are versions of a melody in set 1. A model trained with
-the current configuration (both measures) agrees with Bach on the 51
-chorales both hold out as often (+0.1 / +0.6 / 0.0 points for root, pitch-class set and
-bass, +0.7 for the phrase endings, all within the noise); on the 16
-affected chorales the leak is worth about three points, over the whole set
-about one.
+- The Phrygian close on the Passion melody fails in 2 of 48 runs, more
+  often with the `konservativ` preset.
+- In minor-key chorales phrases end on the third degree more often than in
+  Bach's settings of the same melodies on set 2.
+- Seventh chords on the beat and secondary dominants are rarer than in Bach.
+- No note is held across a barline by the models themselves: their data strike
+  a tied note again. Ties are added to the finished setting (see Ties above).
 
-**What the search adds.** Single samples of the same models without the
-search (`--mode raw`, four per chorale), against the full search:
+The invented melodies (`compose.py`) are measured against the melodies of the
+chorales. On melody families it has not seen, the model needs 1.42 bits per
+note. Of the twelve figures that the program does not choose by, eleven lie
+within two standard errors of the chorales; the twelfth says that the melodies
+hold fewer sequences of notes known from other chorales. A classifier that is
+given a genuine melody and an invented one on the same rhythm and closing
+notes finds the genuine one in 51.5 ± 2.2% of the cases, where guessing gives
+50%. That makes them typical, not outstanding: what sets an outstanding chorale
+melody apart could not be measured.
 
-| | Set 1: single samples | Set 1: search | Set 2: single samples | Set 2: search |
-|---|---|---|---|---|
-| Same root / pitch-class set / bass as Bach | 58.5% / 40.1% / 48.6% | 61.5% / 42.8% / 50.7% | 54.8% / 37.4% / 44.9% | 58.4% / 41.3% / 48.3% |
-| Phrase ending on Bach's chord | 67.5% | 73.2% | 67.2% | 72.1% |
-| Phrygian chorales: close in root position on the final | 6.2% | 89.6% | 60.9% | 100% |
-
-The look-ahead, the steered proposal and the phrase-ending features, on
-top of the calibrated search with the closing rule, raise the control
-figures by +0.7 / +0.7 / +0.2 / +0.5 points on set 1 and +0.7 / +0.6 / +0.4 /
-+1.4 on set 2 (root, pitch-class set, bass, phrase ending); the Phrygian
-settings of set 1 close on their final in 43 instead of 29 of 48 runs and
-reach it by one of Bach's routes in 20 instead of 3.
-
-**The model.** Every variant on the 343 chorales with estimated keys and
-the melody split, validated on 46 chorales; agreement is the share of beats
-with Bach's chord root on 51 held-out chorales, in single samples and in
-the search with one fixed set of weights (so the last column compares
-models, not calibrations):
-
-| Variant | Note accuracy | Same root, single samples | Same root, search |
-|---|---|---|---|
-| Voices in the order S A T B, no preview | 0.642 | 49.0% | – |
-| Bass before the inner voices (S B A T) | 0.662 | 50.1% | – |
-| S B A T, preview one beat ahead | 0.682 | 55.3% | 58.5% |
-| S B A T, preview two beats ahead | 0.680 | 56.9% | – |
-| S B A T, preview one bar ahead | 0.664 | 56.1% | – |
-| S B A T, previews one and two beats ahead | 0.691 | 56.6% | 59.8% |
-| S B A T, previews one, two and four beats ahead | 0.701 | 59.8% | 62.4% |
-| S B A T, previews one, two, four and eight beats ahead | 0.701 | 59.0% | – |
-| **S B A T, previews one, two and four beats ahead, position in bar and phrase** | **0.708** | **59.7%** | **62.9%** |
-
-The bass before the inner voices cuts parallels with the bass from 0.49 to
-0.10 per 100 sixteenths in single samples. The position in bar and phrase
-adds about 1.5 points of bass agreement at every preview length. The step
-to three previews does not come from the longer sequences: the one-beat
-format with as many optimizer steps predicts Bach's notes better (0.697)
-and writes no closer to Bach (57.9% in the search). The default model is
-this architecture on the 366 chorales with measured keys (note accuracy
-0.707).
-
-Measured without gain, and therefore not used:
-
-- in the model: training without label smoothing (better teacher-forced,
-  worse in free generation: 47% instead of 50% of the roots); corrupting the
-  decoder input with the model's own predictions instead of random notes
-  (three points more agreement in single samples, worse voice leading: the
-  bass moves by step in 59% instead of 65%); a learned cross-attention bias
-  by distance to the melody position, the encoder state of the current
-  melody position or the sounding note of every voice with its age added to
-  the decoder input (`aligned_model.py`); a harmony token per beat,
-  predicted before the voices (no more agreement, bass −1.3 points); eight
-  attention heads instead of four; more optimizer steps;
-- in the data: the 23 rescued chorales (−0.6 / −0.3 / −1.0 points against
-  the 343 alone, within the noise of two trainings); measured instead of
-  estimated keys bring no more agreement per beat (−0.8 / 0.0 / −0.4) but the
-  right close: on the tonic in every major and minor run, and with the
-  closing rule on the final of the Phrygian settings; tied notes held in the
-  data (`chorales-366-ties`: the model then sets the suspensions Bach
-  prepares with a tie, but holds notes across the barline far too often,
-  14.7 per 100 bars against 6.2 in Bach's settings of the same chorales, the
-  alto alone 9.4 against 3.4, and closes the Phrygian settings on the final
-  in 19 instead of 34 of 48 runs); an embedding that marks the phrase before
-  a repeat sign (`ALIGN_REPEAT`: Bach's chord there in 217 instead of 213 of
-  264 runs, all control figures slightly lower);
-- in the search: a likelihood term (rewards held notes and thins out the
-  texture); the harmonic-bigram and texture style terms of `style_model.py`;
-  voting on the bass note in addition to the chord; 64 instead of 32
-  particles; a weight for seventh chords (Bach's share, but less agreement
-  on the bass); no consensus under the fermatas (the Phrygian close succeeds
-  in 47 of 48 runs, but the phrase endings match Bach's chord 1.3 to 1.5
-  points less often and the third degree becomes more frequent); no
-  consensus under the final note alone; self-distillation, fine-tuning the
-  model on its own search results (+0.2 / +0.8 / −0.2 points, within the
-  noise); a phrase-wise best-of-N selection with a repair loop instead of
-  the particle search;
-- for the beginning, which every model sets with more movement than Bach:
-  a feature for the opening or for the weight of the beat in the bar. No row
-  about the beginning or the beat lies outside Bach's spread on both sets,
-  and two training runs that differ only in the split differ there by six
-  to ten points.
-
-**Presets.** Against `ausgewogen`, eight runs per preset and set, in pairs
-(points, in brackets the range over melody families):
-
-| | Set 1 `konservativ` | Set 1 `kuehn` | Set 2 `konservativ` | Set 2 `kuehn` |
-|---|---|---|---|---|
-| Same root | +0.6 (+0.2 to +1.1) | −1.8 (−2.9 to −0.8) | +0.8 (+0.2 to +1.3) | −1.7 (−2.2 to −1.1) |
-| Same pitch-class set | +0.8 (+0.3 to +1.5) | −2.0 (−2.9 to −1.1) | +0.8 (+0.3 to +1.3) | −2.3 (−3.0 to −1.7) |
-| Same bass | +0.7 (−0.1 to +1.4) | −1.3 (−2.2 to −0.6) | +0.6 (0.0 to +1.1) | −1.7 (−2.3 to −1.0) |
-| Phrase ending on Bach's chord | +0.1 (−1.1 to +1.7) | −0.2 (−2.5 to +2.0) | +0.2 (−1.0 to +1.3) | −1.9 (−3.3 to −0.6) |
-| Phrygian settings closing on the final (`ausgewogen`: 43 of 48 on set 1, 64 of 64 on set 2) | 32 of 48 | 48 of 48 | 62 of 64 | 63 of 64 |
-| This close, reached as Bach reaches it (`ausgewogen`: 20 and 47) | 14 | 28 | 44 | 46 |
-| Major triads in major-key chorales (`ausgewogen`: 64.9% and 65.0%; Bach 60.8% and 60.3%) | 66.9% ↑ | 62.2% | 65.8% | 62.7% |
-| Motion of the lower voices in the first phrase (`ausgewogen`: 54.1% ↑ and 48.8%; Bach 43.8% and 41.0%) | 52.2% | 60.9% ↑ | 47.6% | 54.9% ↑ |
-
-`konservativ` gains 0.6 to 0.8 points, but on each set one of the two seeds
-shows nothing on its own, its harmony is plainer, and it loses part of the
-Phrygian close on set 1, because the phrase-ending weights are calibrated
-for `ausgewogen`. `kuehn` costs about two points and moves more than Bach on
-both sets. The default is `ausgewogen`.
-
-**Known limitations.**
-
-- *Parallel fifths and octaves between soprano and bass.* The search weighs
-  parallels with one weight for all pairs of voices. In sum the settings
-  have Bach's rate (0.20 per 100 sixteenths on set 1 and 0.14 on set 2
-  against 0.19 in the 366 chorales), so that weight is zero. They stand in
-  other voices, though: Bach's mostly between soprano and tenor, alto and
-  tenor or alto and bass, those of the settings between soprano and bass
-  and between tenor and bass. Inside a phrase Bach writes a parallel
-  between the outer voices eight times in 366 chorales; one setting in six
-  or seven on set 1 contains one, one in ten on set 2. The sampling penalty
-  (`config.PARALLEL_PENALTY`) leaves those of which the model is nearly
-  certain. A feature for the outer voices alone, calibrated like the
-  others, would be the next step. What else a harmony teacher marks in the
-  settings, Bach allows himself as often: the leading note doubled in a
-  dominant chord, voice crossings, leaps of a seventh.
-- *The Phrygian close of the Passion melody.* The model has seen no
-  Phrygian setting of this tune. Its six settings in set 1 close on the
-  final in 43 of 48 runs, by one of Bach's cadences in 20 (Bach: five of his
-  six). Set 2's three other Phrygian tunes close on the final in all runs.
-  With `konservativ` it is 32 of 48.
-- *The third degree after the leading note in major.* Where a phrase of a
-  major-key melody ends on the leading note, the default model closes on
-  the dominant of the relative minor in about every second case. Bach does
-  so in a third of such endings in the 366 chorales, but in 2 of 21 in set 1
-  and in 44% in set 2. Measured against the training chorales the model is
-  right, so no weight can be calibrated for it.
-- *The third degree in minor on set 2* is too frequent (31.7% of the
-  endings against Bach's 24.4%; half of the settings have two or more such
-  endings). The search amplifies what the single samples already overdo.
-- *Before a repeat sign* the Passion melody is led into the repeat on the
-  fourth degree of its tonal reading (the second degree in its two
-  major-key settings) in 11 of 56 runs; Bach never does.
-- *The beginning* has more movement than Bach's settings of the same
-  chorales (motion of the lower voices in the first phrase 54.1% on set 1
-  and 48.8% on set 2, Bach 43.8% and 41.0%).
-- *No note is held across a barline.* In the main data file a note that
-  Bach ties is struck again (810 notes in alto, tenor and bass, 603 of them
-  across a barline), and the model writes what it has seen. A suspension
-  that Bach prepares with a tie is therefore struck again where it sounds,
-  and so is Bach's own version in `output/`. `excerpts.py --bach-file
-  bach-chorales/chorales-366-ties` takes Bach's version with his ties.
-- *No rule on voice ranges.* In 6.5% of the runs on set 1 and 8.1% on set 2
-  a lower voice leaves the range Bach uses in the 366 chorales (alto f to
-  d'', tenor c to a', bass C to e'), by up to three semitones and mostly
-  the tenor at the top. On average the ranges match Bach's.
-
-**Training.** One run of 60 epochs takes 35 to 40 minutes on a 16 GB
-consumer GPU with the 366 chorales. Training stops early once the
-validation note accuracy has not risen by 0.001 above its best value for
-eight epochs (`EARLY_STOP_PATIENCE`, `EARLY_STOP_MIN_DELTA`); replayed on
-seven learning curves this ends between epoch 52 and 60, at most 0.001 below
-the accuracy of the last epoch. The learning rate follows a cosine schedule
-over 60 epochs, and the curve only flattens when the rate is close to zero;
-a patience of three to five epochs would stop as early as epoch 35 and lose
-up to 0.9 points. Batches are built by token budget (`BUCKET_MAX_TOKENS =
-12000`, 602 steps and 35 s per epoch, 4.7 GB allocated). Larger budgets fill
-the memory and take the same time, because whole chorales of up to 5450
-tokens dominate and attention costs the square of the length, and with
-fewer steps the model learns less per epoch.
+[docs/results.md](docs/results.md) holds all measurements: every figure beside
+Bach's on both sets, what the search and the steps after it add, the presets,
+the variants of the model, what was measured without gain, the known
+limitations in detail, and the invented melodies.
 
 ## Tools
 
@@ -802,10 +1045,13 @@ fewer steps the model learns less per epoch.
 | `python measure_rule_weights.py --model-dir models/NAME --write` | calibrate the search weights of a model against Bach; rerun after every retraining (`--warm` starts from the current weights and needs fewer rounds; `--only NAME,...` adjusts the named features and leaves the other weights as stored) |
 | `python bach_chorales.py --out FILE [--estimated-keys] [--without-rescued] [--hold-ties] [--max-chorales N] [--index-only] [--overwrite]` | build a data file and its index of chorales from the music21 corpus; an existing file is only replaced with `--overwrite`. `--estimated-keys` writes music21's key estimate instead of the measured key, `--without-rescued` the 343 chorales that fit as they stand; both together give the content of `config.LEGACY_DATA_FILE`. `--hold-ties` holds a tied note of alto, tenor or bass instead of striking it again |
 | `python melody_input.py FILE [--key G:dorian] [...]` | read and check a melody of your own without harmonizing it (see Your own melodies) |
+| `python implied_harmony.py FILE ...` | the chords a melody suggests, beat by beat, with the closes of its lines; `--measure` recounts how often they are Bach's |
 | `python key_suggestion.py` | how often the key proposed for a melody without a setting is the key measured on Bach's setting, by mode (each melody family predicted from the others) |
 | `python excerpts.py OUT --chorale N --phrases A-B NAME=FILE:PRESET ...` | listening excerpts: cuts the same phrases out of stored settings (`saetze.json`) and writes one score with Bach's setting and the named versions underneath each other, beat under beat and with the bar numbers of the full score, one MIDI with the versions in sequence and one MIDI per version, each with its MP3. `--blind SEED` labels the versions A, B in drawn order and keeps the key in `aufloesung/`; `--bach-file bach-chorales/chorales-366-ties` takes Bach's setting from the data file with ties, so that his version holds the notes he ties |
+| `python melody_features.py FILE ...` | sets the figures of a group of melodies beside those of the chorales, with the distance in standard errors |
+| `python melody_selection.py [--type NAME] [--folds]` | draws melodies of a type (`typisch` unless named) with the model in `melody-model/` and compares them with the chorales; `--folds` uses the chorales' own frames and the models of the cross-validation, which do not know them |
 | `python audio.py FILE.mid ...` | render MIDI files to MP3 with MuseScore and check that each MP3 is as long as its MIDI |
-| `python self_distill.py generate` / `train` | self-distillation: fine-tune a model on its own search results, with Bach's settings as anchors (`--set MODEL_DIR=... --set DISTILL_FILE=... --set DISTILL_MODEL_DIR=...`); measured without gain (see Results) |
+| `python self_distill.py generate` / `train` | self-distillation: fine-tune a model on its own search results, with Bach's settings as anchors (`--set MODEL_DIR=... --set DISTILL_FILE=... --set DISTILL_MODEL_DIR=...`); measured without gain (see `docs/results.md`) |
 
 ## Tuning
 
@@ -821,6 +1067,12 @@ The most useful knobs in `config.py`:
 - `PITCH_TEMPERATURE`, `PITCH_TOP_P`: stricter or more adventurous pitches
 - `HOLD_BIAS`: below zero gives more movement, above zero a plainer texture
 - `RULE_PENALTY_WEIGHT`: scales all calibrated weights (1 = Bach's rates)
+- `ANALYSIS_DECIDES` (`--analysis`), `ANALYSIS_WEIGHT`: the harmony the melody
+  suggests takes part in the search; more of Bach's roots, plainer chords
+- `REVISION_RULES`: the rules whose places are mended after the search; `()`
+  leaves every setting as the search wrote it
+- `TIES_LIKE_BWV`: the chorales whose habit decides which notes are tied across
+  a barline; `(1, 252)` ties seldom, like the cantatas, `None` never
 - `EXPORT_LILYPOND`, `EXPORT_PDF`, `LILYPOND_STAVES`, `EXPORT_CHORD_SYMBOLS`:
   score output
 
@@ -835,6 +1087,31 @@ rerun `measure_rule_weights.py` if the rates matter.
 | `chorale_harmonizer.py` | entry point: data → training → generation; melodies of your own |
 | `melody_input.py` | reads a melody of your own from MusicXML or token text, checks it and says what does not fit |
 | `key_suggestion.py` | proposes final and mode for a melody without a setting, counted on the training chorales |
+| `compose.py` | invents chorale melodies, with a text if you like (see Inventing melodies) |
+| `melody_notes.py` | melodies as notes over a frame (line, place in the bar, length, closing note); the 366 chorale melodies, their families and the folds of the cross-validation |
+| `melody_features.py` | figures of a melody, and a tool that sets a group of melodies beside the chorales |
+| `melody_plan.py` | the frame of a new melody: form, rhythm, closing notes, first note |
+| `melody_model.py` | the pitches: transformers in NumPy, tables, mixture, reproducible random numbers |
+| `line_wishes.py` | wishes for the closing, highest and lowest note of single lines and for the range |
+| `melody_check.py` | the last check of a finished melody: related to a chorale, a leap no chorale takes, not readable |
+| `new_line.py` | invents one line of a melody anew and leaves the rest as it is |
+| `melody_guard.py` | bars notes that lead to something a type or a text rules out, and keeps the weights that make up for it |
+| `melody_selection.py` | the choice among the candidates: its weights, and the comparison with the chorales |
+| `melody_types.py` | the types of melodies: what each one rules out or shifts |
+| `melody_keys.py` | final and mode of a chorale melody, read from the melody instead of Bach's setting |
+| `train_melody_model.py` | trains and cross-validates the melody model (torch; GPU if there is one) |
+| `implied_harmony.py` | the harmony a melody suggests, counted on Bach's settings, with its cross-validation |
+| `syllables.py`, `text_plan.py` | syllables and stresses of German verses; frames on which they fall right |
+| `text_library.py` | the texts that come with the project, to choose from |
+| `song_sheet.py` | a melody with all stanzas of a poem that fit it, on one sheet |
+| `poem_readings.py`, `sung_text.py` | readings of poems: their file format, and what they and the final syllables ask of the melody |
+| `folk_songs.py`, `folk-songs/` | 7,238 folk songs, for the pre-training of the melody model, and the words of 23 German ones |
+| `hymns.py`, `hymns/` | 167 hymns that Bach did not set, 38 of them with text |
+| `models/default/` | the trained default model with its calibrated search weights |
+| `melody-model/` | the trained melody model; its README says what it learned from and under which license it stands |
+| `gui.py`, `gui_web/` | graphical interface in the browser: melody editor, runs, stored settings with playback, comparing and changing them (see Graphical interface) |
+| `model_service.py` | a process of its own that keeps a model loaded between the jobs of the interface |
+| `workbench.py` | compares two versions of a setting, moves single notes, says what that does to the rule events, saves the result as a new run; no torch |
 | `config.py` | every path and hyperparameter |
 | `token_format.py` | the token format of source and setting, and its readers |
 | `music_tokenizer.py` | token strings ↔ ids, preview tokens |
@@ -844,7 +1121,12 @@ rerun `measure_rule_weights.py` if the rates matter.
 | `train_model.py` | experiment runner (own directory per run, overrides, run log) |
 | `rules.py` | rule engine (`RuleState`), rule and texture weights, features of the phrase endings; no torch |
 | `phrase_endings.py` | Bach's table of phrase endings (closing chord and the route into it), counted on the training chorales of a model |
-| `generation.py` | particle search, `ChoraleHarmonizer`, output of the examples |
+| `particle_search.py` | the particle search: weights of the particles, look-ahead, steered proposal, resampling |
+| `generation.py` | `ChoraleHarmonizer`: loads a model and writes settings with the search; output of the examples |
+| `rewriting.py` | several versions of a few beats in a finished setting |
+| `run_files.py` | the files of a run: scores, sound, `saetze.json`, `analyse.txt`; no torch |
+| `revision.py` | mends single places of a finished setting (`REVISION_RULES`) |
+| `ties.py` | ties across barlines in a finished setting, learned from Bach's |
 | `harmony.py` | keys and modes, spelling, chord classification, dissonance, Roman numerals, cadence formulas |
 | `analysis.py` | harmonic analysis of a setting: degrees per beat, phrase endings, comparison of several versions (`analyse.txt`) |
 | `notation.py` | score layout and export: MusicXML, MIDI, LilyPond, PDF, chord symbols, hymn text, repeats, analysis under the staves |
@@ -854,8 +1136,9 @@ rerun `measure_rule_weights.py` if the rates matter.
 | `style_model.py`, `style_config.json` | presets; harmonic-bigram and texture terms (switched off: no gain with the particle search) |
 | `self_distill.py` | self-distillation |
 | `excerpts.py` | listening excerpts: the same phrases of a chorale in several versions, as score, MIDI and MP3 |
-| `examples/` | an example melody for the input of your own melodies, as MusicXML and as text |
-| `tests.py` | 189 tests: dataset builder (also against the real corpus), keys and modes, tied notes and repeat signs, rules, calibration against Bach, the tables of the phrase endings (counted from training chorales only) and their features in the search, search on a stub model, model formats, splits and melody families, measuring tool, harmonic analysis, export and MP3, own melodies, listening excerpts |
+| `docs/results.md` | all measurements, and the known limitations |
+| `examples/` | melodies for the input of your own melodies: an example as MusicXML and as text, and three songs; `examples/gedichte/` holds 50 poems to set |
+| `tests.py` | 359 tests: dataset builder (also against the real corpus), keys and modes, tied notes and repeat signs, rules, calibration against Bach, the tables of the phrase endings (counted from training chorales only) and their features in the search, search on a stub model, chosen closing chords, mending of single places, writing a few beats anew, ties across the barline, model formats, splits and melody families, measuring tool, harmonic analysis, export and MP3, own melodies, listening excerpts, graphical interface, comparing and changing settings, invented melodies (figures checked by hand, networks in NumPy against PyTorch, training that keeps the melody families apart, keys of the tunes, frames, the guard, types, syllables, texts and readings, melodies that go on from a given opening, wishes for single lines, one line anew, eight melodies that must come out the same on every computer), song sheets, folk songs and hymns |
 
 ## Relation to the reference projects
 
@@ -863,5 +1146,35 @@ rerun `measure_rule_weights.py` if the rates matter.
 |---|---|---|---|
 | Generation | iterative pseudo-Gibbs resampling | causal transformer with constraints | one left-to-right pass of 32 particles, reweighted and resampled every beat |
 | Melody context | local windows around each time step | past context of the interleaved stream | full melody in a bidirectional encoder, plus explicit previews of the soprano one, two and four beats ahead and the position in bar and phrase in the decoder |
-| Voice leading | learned only | learned only | learned, then steered by 31 rules and 17 features of texture and phrase endings whose weights are calibrated to Bach's own rates |
+| Voice leading | learned only | learned only | learned, then steered by 34 rules and 19 features of texture and phrase endings whose weights are calibrated to Bach's own rates |
 | Evaluation | listening | loss and accuracy | distribution of musical features against Bach's spread, and agreement with Bach's own setting as control |
+
+## License
+
+This repository is under the MIT License ([LICENSE](LICENSE)): the code, the
+documentation, the default model, the generated settings, and what the data
+files add to their source (measured keys, melody families, text, repeats).
+The license does not extend to these things by others:
+
+- The musical symbols of the graphical interface (`gui_web/glyphs.js`) are
+  outlines of LilyPond's font Emmentaler and stay under the SIL Open Font
+  License 1.1 ([gui_web/OFL.txt](gui_web/OFL.txt)).
+- Bach's settings in `bach-chorales/` and `output/` come from the corpus of
+  music21. The music is in the public domain; the encodings
+  are distributed there with the permission of the encoders, some of the
+  corpus with restrictions on commercial use. The Bach files carry no
+  license note of their own.
+- The folk songs in `folk-songs/` come from the Essen folk song collection by
+  way of music21. Their legal status is unclear; the permission given to
+  music21 is for non-commercial distribution and use
+  ([folk-songs/license.txt](folk-songs/license.txt)).
+- The words of folk songs in `folk-songs/texts.txt` come from the German
+  Wikipedia (CC BY-SA 4.0); [folk-songs/README.md](folk-songs/README.md) names
+  the changes.
+- The hymns in `hymns/` come from the Chorale Corpus (CC BY-NC-SA 4.0) and
+  from the German Wikipedia (CC BY-SA 4.0); [hymns/README.md](hymns/README.md)
+  names the sources and the changes.
+- The model that invents melodies (`melody-model/`) was trained on both
+  collections and is therefore under CC BY-NC-SA 4.0
+  ([melody-model/README.md](melody-model/README.md)). The code that trains
+  and uses it stays under the MIT License.

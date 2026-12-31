@@ -6,6 +6,7 @@ Die Werkzeuge überschreiben einzelne Werte für einen Lauf mit --set KEY=VALUE
 """
 
 import ast
+import contextlib
 import sys
 
 # ====== PFADE ======
@@ -38,6 +39,34 @@ LEGACY_DATA_FILE = "bach-chorales/data-3-voices-False-satb-ts-key"  # die 343 Ch
                                 # merkt sich seine Datei (run_info.json), und die Werkzeuge stellen sich darauf
                                 # ein (data_prep.load_model_format); Modelle ohne run_info.json gehören hierher.
 OUTPUT_DIR = "output"
+MELODY_MODEL_DIR = "melody-model"  # das Modell, das Melodien erfindet (melody_model.py, compose.py). Es ist klein und
+                                # liegt deshalb im Repository, mit eigener Lizenz (README.md dort). Neu
+                                # trainieren: python train_melody_model.py
+FOLK_SONG_DIR = "folk-songs"    # Volkslieder für das Vortraining dieses Modells (folk_songs.py); für sie gilt die
+                                # Lizenz des Repositorys nicht (README.md und license.txt dort)
+HYMN_DIR = "hymns"              # Kirchenlieder, die Bach nicht gesetzt hat (hymns.py), mit eigener Lizenz (README.md
+                                # dort): Sie lernt das Melodiemodell mit den Chorälen
+
+# ====== MELODIEN ERFINDEN (compose.py, melody_types.py) ======
+MELODY_TYPE = 'herausragend'    # Typ ohne Angabe (--type, Auswahlfeld der Oberfläche); alle in melody_types.TYPES
+# Was die Typen von 'typisch' unterscheidet, je Änderung ein Schalter. Alle aus: die Melodien von 'typisch', Ton für
+# Ton. 'ausdrucksvoll' darf Seltenes enthalten.
+MELODY_DROP_EXTREMES = True     # keine fünf gleichen Töne in einer Zeile, kein Lauf aufwärts über sieben Sekunden, keine
+                                # Zeile ab 14 Halbtönen (melody_features.EXTREMES)
+MELODY_DROP_RARITIES = True     # nichts, was die Choräle an derselben Stelle kaum tun (melody_features.RARITIES)
+MELODY_BALANCED_ENDS = True     # innere Schlüsse so oft auf jeder Stufe wie bei Bach (melody_plan.PlanBook.balance)
+MELODY_OWN_KEYS = True          # die Choräle in den Tonarten ihrer Melodien statt in denen von Bachs Sätzen
+                                # (melody_keys.py)
+MELODY_MODAL_TONES = True       # jede dorische Melodie hat die große Sexte, jede mixolydische die kleine Septime, wie
+                                # alle Choräle dieser Modi, und sie kommen öfter vor (melody_model.MODAL_EXPONENT)
+MELODY_TYPE_INDEX = True        # die Indizes von 'eingaengig', 'schlicht' und 'ausdrucksvoll' (melody_types.py). Ihre
+                                # Gewichte gelten für den Stand der Schalter darüber: Wer einen ändert, bestimmt sie neu
+                                # (python melody_selection.py --calibrate-types)
+# Dasselbe für Melodien zu einem Gedicht
+MELODY_END_SYLLABLES = True     # kein Sprung mit einer Terz oder mehr aufwärts auf eine unbetonte Endsilbe, in keiner
+                                # Strophe, die auf die Melodie passt (sung_text.py)
+MELODY_READINGS = True          # Lesarten neben den Gedichten: Betonungen und Schlüsselwörter (poem_readings.py)
+MELODY_OWN_FRAMES = True        # jeder Vorschlag zu einem Gedicht auf einem eigenen Gerüst (text_plan.in_turn)
 
 # ====== NOTENAUSGABE (notation.py) ======
 # Jeder Export schreibt MIDI und MusicXML (vier Systeme, Tenor im oktavierenden
@@ -46,6 +75,12 @@ EXPORT_LILYPOND = True       # zusätzlich LilyPond-Quelltext (.ly)
 EXPORT_PDF = True            # .ly mit LilyPond zu PDF setzen; wird übersprungen, wenn `lilypond` nicht installiert ist
 EXPORT_MP3 = True            # .mid mit MuseScore zu MP3 rendern (audio.py, rund vier Sekunden je Satz); wird
                              # übersprungen, wenn MuseScore nicht installiert ist. Auch für die Ausschnitte (excerpts.py)
+FERMATA_HOLD = 1.0           # Fermaten in MIDI und MP3 (notation.write_midi): So viele Viertel dauert ein Viertel unter
+                             # der Fermate. Vom Zuschlag klingt die erste Hälfte, in der zweiten atmet der Satz. Längere
+                             # Töne bekommen denselben Zuschlag, der Schlusston hält ihn ganz aus. 1: weder Halten noch
+                             # Atem. Das Notenbild ändert sich nicht.
+PLAY_REPEATS = False         # Ein Teil mit Wiederholungszeichen klingt in MIDI und MP3 zweimal (notation.played_out). Für einen
+                             # Lauf: --play-repeats, in der Oberfläche beim Setzen. In den Noten stehen die Zeichen immer
 LILYPOND_STAVES = 2          # 2: Sopran+Alt und Tenor+Bass auf je einem System (wie in Choralausgaben); 4: jede Stimme eigenes System
 EXPORT_CHORD_SYMBOLS = True  # Akkordbezeichnungen über dem Sopran (MusicXML, LilyPond, PDF): je Schlag aus dem
                              # klingenden Satz bestimmt, nur terzgeschichtete Klänge, nur bei Akkordwechsel
@@ -53,6 +88,9 @@ EXPORT_LYRICS = True         # Liedtext unter dem Sopran und Wiederholungszeiche
                              # das Verzeichnis der Choräle sie kennt (aus dem music21-Korpus: bach_chorales.py)
 EXPORT_ANALYSIS = True       # Stufen unter dem Bass und Schlussformeln an den Fermaten (MusicXML, LilyPond, PDF),
                              # dazu die Übersicht analyse.txt im Ausgabeverzeichnis (analysis.py)
+KEEP_MODEL_MINUTES = 20      # So lange nach dem letzten Lauf behält die Oberfläche das Modell geladen (model_service.py):
+                             # Ein weiterer Lauf spart das Laden und Anlaufen (RTX 5080, eine Fassung: 8,6 statt 15 s).
+                             # Bis dahin sind 1,2 GB der Grafikkarte belegt. 0: nach jedem Lauf entladen
 STYLE_CONFIG_FILE = "style_config.json"          # Stil-Terme + Presets (konservativ..kuehn); Datei weg = Terme aus
 STYLE_STATS_FILE = "bach-chorales/style_stats.json"  # Cache der Harmonik-/Textur-Statistiken zu LEGACY_DATA_FILE; zu
                                                      # jeder anderen Datendatei: style_stats_file() am Ende der Datei
@@ -217,7 +255,7 @@ ALIGN_METRIC = True            # Architektur (aligned_model.py): Die Stellung im
                                # Schläge): Der Bass stimmt in der Suche je rund anderthalb Punkte öfter
                                # mit Bachs Satz überein; Akkordgrundton und Tonklassenmenge bleiben gleich.
                                # False: gewöhnliches T5.
-                               # Drei weitere Zusätze dieser Art sind gemessen und wieder entfernt
+                               # Drei weitere Zusätze dieser Art sind gemessen und nicht enthalten
                                # (Bias der Kreuz-Attention, Encoder-Zustand der Melodiestelle,
                                # klingender Ton je Stimme): siehe aligned_model.py.
 ALIGN_REPEAT = False           # Architektur (aligned_model.py, nur mit ALIGN_METRIC): Das Modell erfährt je
@@ -261,6 +299,14 @@ CONSENSUS_WEIGHT = 0.5     # Partikel-Suche: Schärfung der Harmonik. Partikel, 
                            # Weil die Merkmale der Zeilenschlüsse für 0.5 kalibriert sind, schließen die
                            # phrygischen Sätze dann nur noch in 32 statt 43 von 48 Läufen auf dem Grundton.
                            # Preset kuehn: 0.2.
+ANALYSIS_DECIDES = False   # Entscheidet die harmonische Analyse der Melodie (implied_harmony.py) in der Suche mit? Dann
+                           # wiegt jeder Partikel auf jedem Schlag dazu ANALYSIS_WEIGHT mal log des Anteils, den sie
+                           # seinem Klang gibt, und der Konsens nur noch ANALYSIS_CONSENSUS mal so viel wie sonst.
+                           # Gemessen auf zwei Mengen zurückgehaltener Choräle: Bachs Grundton 1,7 und 2,2 Punkte
+                           # öfter. Der Preis: In Dur stehen auf 68 und 67 % der Schläge Dur-Dreiklänge, mehr als an
+                           # jedem Rand von Bachs Streuung (66 und 67). Deshalb aus
+ANALYSIS_WEIGHT = 0.5
+ANALYSIS_CONSENSUS = 1.0
 RESAMPLE_ESS = 0.5         # neu ziehen, sobald die effektive Partikelzahl unter diesen Anteil fällt
 # Keine repetition_penalty / no_repeat_ngram: in dieser Darstellung sind
 # Wiederholungen ('_'-Haltungen, wiederkehrende Tonhöhen) musikalisch korrekt.
@@ -291,6 +337,18 @@ ENDING_PROPOSAL = None     # An diesen Stellen zieht die Suche die Töne aus der
                            # Chorals dazu schluss_nicht_grundton), statt erst hinterher unter den Partikeln
                            # auszuwählen. Das Partikelgewicht gleicht den Faktor aus: Das Ziel der
                            # Suche bleibt dasselbe, aber die Partikel bieten an, was sonst keiner gezogen hätte.
+# Nachbessern (revision.py): Stellen mit einem Verstoß gegen eine dieser Regeln schreibt das Modell nach der Suche in
+# einem kleinen Fenster neu, möglichst mit derselben Harmonie. () = aus. Bach tut alle drei Dinge fast nie: Eine
+# Parallele zwischen Sopran und Bass haben 1.6 % seiner Sätze (das Modell der Voreinstellung ohne Nachbessern 15.9, mit
+# 0.0 %), zwischen Tenor und Bass 2.2 % (8.3, 0.0), einen Ton außerhalb seines Stimmumfangs keiner (6.4, 0.6).
+# Zusammen gemessen sinkt auf keiner der zwei Messmengen eine Kontrollgröße; die Außenstimmen allein kosten auf der
+# ersten 0.07 Prozentpunkte gleiche Tonklassen (docs/results.md).
+REVISION_RULES = ('parallelen_aussenstimmen', 'parallelen_tenor_bass', 'umfang')
+# Überbinden (ties.py): Am Taktstrich setzt das Modell jeden Ton neu ein, weil seine Datendatei es so tut. Zuletzt bindet das
+# Programm dort so viele Töne, wie Bach es in den Chorälen mit diesen BWV-Nummern täte (erste, letzte). None = aus.
+# (253, 438) ist die Choralsammlung, ohne Text in den Unterstimmen: Bach bindet 53 % der Vorhalte. In den Kantaten und
+# Passionen, (1, 252), sind es 17 %, dort trägt der wiederholte Ton eine Silbe.
+TIES_LIKE_BWV = (253, 438)
 
 # ====== SELBST-DESTILLATION (self_distill.py) ======
 DISTILL_MODEL_DIR = "./models/distilled"   # Ziel des Feintunings
@@ -321,18 +379,30 @@ def style_stats_file(data_file=None):
     return STYLE_STATS_FILE if data_file == LEGACY_DATA_FILE else data_file + '.style_stats.json'
 
 
-# ====== ÜBERSCHREIBEN AUF DER KOMMANDOZEILE ======
+# ====== ÜBERSCHREIBEN ======
 
-def parse_overrides(pairs):
+@contextlib.contextmanager
+def changed(**values):
+    """Setzt Werte dieser Datei für die Dauer eines Blocks. Auch was der Block
+    selbst an ihnen ändert (data_prep.load_model_format), ist danach zurückgesetzt."""
+    saved = {key: value for key, value in globals().items() if key.isupper()}
+    try:
+        globals().update(values)
+        yield
+    finally:
+        globals().update(saved)
+
+
+def parse_overrides(pairs, known=None):
     """Angaben der Form KEY=VALUE (Option --set der Werkzeuge) -> dict.
 
-    Zulässig sind nur die Schlüssel dieser Datei. Der Wert wird als
-    Python-Literal gelesen (Zahl, True, Tupel, None) und sonst als Text
-    (Pfad, 'SBAT'). Ein unbekannter Schlüssel beendet das Programm."""
-    overrides = {}
+    Zulässig sind nur die Schlüssel dieser Datei (oder die in known). Der Wert
+    wird als Python-Literal gelesen (Zahl, True, Tupel, None) und sonst als
+    Text (Pfad, 'SBAT'). Ein unbekannter Schlüssel beendet das Programm."""
+    overrides, known = {}, globals() if known is None else known
     for item in pairs:
         key, sep, value = item.partition('=')
-        if not sep or not key.isupper() or key not in globals():
+        if not sep or not key.isupper() or key not in known:
             sys.exit(f"--set {item}: unbekannter Konfigurationsschlüssel '{key}'")
         try:
             overrides[key] = ast.literal_eval(value)

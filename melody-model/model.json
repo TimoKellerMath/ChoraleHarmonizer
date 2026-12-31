@@ -1,0 +1,256 @@
+{
+ "pitches": [
+  -14,
+  17
+ ],
+ "meters": [
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   4,
+   4
+  ]
+ ],
+ "lengths": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  12,
+  16,
+  24
+ ],
+ "settings": {
+  "NETWORKS": 5,
+  "WIDTH": 96,
+  "HEADS": 4,
+  "WIDE": 4,
+  "AHEAD": 2,
+  "ALONG": 2,
+  "DROPOUT": 0.4,
+  "LAYER_DROPOUT": 0.25,
+  "BATCH": 32,
+  "RATE": 0.0004,
+  "DECAY": 0.05,
+  "EPOCHS": 70,
+  "PATIENCE": 8,
+  "MIN_GAIN": 0.001,
+  "FOLK_EPOCHS": 16,
+  "FOLK_BATCH": 64,
+  "FOLK_RATE": 0.0015,
+  "FOLK_DROPOUT": 0.1,
+  "FOLK_LAYER_DROPOUT": 0.1,
+  "HYMN_WEIGHT": 0.3
+ },
+ "mixture": [
+  [
+   0.805147,
+   -0.006878,
+   0.054488,
+   0.02751,
+   0.056845,
+   0.048661,
+   0.157014,
+   0.289161,
+   0.294113,
+   -0.600801,
+   -0.763871,
+   -1.224394,
+   -0.816905,
+   -1.468467,
+   0.253597,
+   0.866229,
+   0.400158,
+   0.268483
+  ],
+  [
+   0.627927,
+   0.264973,
+   0.01828,
+   0.169936,
+   0.080422,
+   0.048661,
+   0.157014,
+   0.289161,
+   0.294113,
+   -0.600801,
+   -0.763871,
+   -1.224394,
+   -0.816905,
+   -1.468467,
+   0.253597,
+   0.866229,
+   0.400158,
+   0.268483
+  ],
+  [
+   0.720886,
+   0.083806,
+   0.018352,
+   0.205991,
+   0.076606,
+   0.048661,
+   0.157014,
+   0.289161,
+   0.294113,
+   -0.600801,
+   -0.763871,
+   -1.224394,
+   -0.816905,
+   -1.468467,
+   0.253597,
+   0.866229,
+   0.400158,
+   0.268483
+  ],
+  [
+   0.733017,
+   0.083787,
+   0.051479,
+   0.085103,
+   0.068244,
+   0.048661,
+   0.157014,
+   0.289161,
+   0.294113,
+   -0.600801,
+   -0.763871,
+   -1.224394,
+   -0.816905,
+   -1.468467,
+   0.253597,
+   0.866229,
+   0.400158,
+   0.268483
+  ]
+ ],
+ "epochs": 19,
+ "trained_on": "all",
+ "data_file": "bach-chorales/chorales-366-modes",
+ "cross_validated_bits": 1.4246,
+ "selection": {
+  "Umfang in Halbtönen": [
+   -0.422994,
+   11.987004,
+   2.688073
+  ],
+  "Umfang einer Zeile": [
+   0.155474,
+   6.627656,
+   1.331195
+  ],
+  "Terzen": [
+   0.205674,
+   7.515906,
+   6.040198
+  ],
+  "Sprünge ab einer Quarte": [
+   0.176817,
+   5.987313,
+   5.090657
+  ],
+  "Sprünge ab einer Quarte an Achteln": [
+   0.03481,
+   1.14523,
+   4.48033
+  ],
+  "Tritonus, Septime, über die Oktave": [
+   0.072444,
+   0.054318,
+   0.403544
+  ],
+  "Zeilen mit vier Tönen in Tonleiterschritten": [
+   0.054545,
+   53.795309,
+   25.724739
+  ],
+  "Zeilen mit einem Lauf über einen Tritonus": [
+   -0.285327,
+   7.681934,
+   12.978816
+  ],
+  "Terz oder Sprung in den Schlusston": [
+   -0.131896,
+   10.35986,
+   15.658958
+  ],
+  "seltener Schritt in den Schlusston": [
+   -0.392577,
+   7.696308,
+   13.032068
+  ],
+  "seltene Tonwiederholung": [
+   -0.505386,
+   0.72124,
+   1.582701
+  ],
+  "seltene Schrittfolge": [
+   -0.716957,
+   3.063033,
+   3.182151
+  ],
+  "seltene Rückkehr zum vorletzten Ton": [
+   -0.777942,
+   0.447442,
+   1.371722
+  ],
+  "Töne außerhalb der Leiter": [
+   0.305709,
+   2.670808,
+   3.668751
+  ],
+  "fremder Ton ohne Halbtonschritt danach": [
+   -1.274117,
+   0.664107,
+   1.856584
+  ],
+  "große Sexte in Moll fällt um einen Ganzton": [
+   -0.374306,
+   0.469008,
+   1.416885
+  ],
+  "chromatischer Halbton": [
+   -0.249989,
+   0.167396,
+   0.782407
+  ],
+  "Zeilen ab sieben Tönen mit höchstens drei Höhen": [
+   -0.461723,
+   9.660461,
+   16.665472
+  ],
+  "höchster Ton nur in einer Zeile": [
+   -0.069754,
+   49.851888,
+   49.999781
+  ],
+  "höchster Ton schon in der ersten Zeile": [
+   -0.36557,
+   32.067871,
+   46.673748
+  ],
+  "tiefster Ton in der letzten Zeile": [
+   0.633102,
+   39.831543,
+   48.955107
+  ],
+  "Gipfel oder Tiefpunkt wie in der Zeile davor": [
+   -0.409779,
+   42.662348,
+   27.537092
+  ],
+  "Motiv aus vier Tönen kehrt wieder": [
+   1.12945,
+   35.703647,
+   21.637189
+  ]
+ }
+}

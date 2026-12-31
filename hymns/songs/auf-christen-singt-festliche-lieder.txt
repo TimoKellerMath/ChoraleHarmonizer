@@ -1,0 +1,16 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Auf,
+# Christen, singt festliche Lieder“, Fassung 256999378; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton
+# davor geschlagen.
+#     python chorale_harmonizer.py hymns/songs/auf-christen-singt-festliche-lieder.txt --seed 0
+Titel: Auf, Christen, singt festliche Lieder
+Verfasser: Mainz, 18. Jahrhundert, Text: Fulda 1778, Heinrich Bone 1851
+Text: Auf, Chris- ten, singt fest- li- che Lie- _ der und jauch- zet mit fröh- li- chem Klang! Im _ Stal- le bei Beth- le- hems To- ren hat _ mit- ten in nächt- li- cher Zeit Ma- ri- a, die Jung- frau ge- bo- _ ren den Hei- land, der al- le er- freut.
+Text: Es schal- le auf Er- den laut wie- _ der süß tö- nen- der Ju- bel- ge- sang.
+
+4/4 D:major
+[: D5 _ _ _ | D5 _ _ _ A4 _ A4 _ G4 _ _ _ F#4 _ E4 _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ D5 _ _ _
+| C#5 _ _ _ B4 _ A4 _ B4 _ _ _ A4 _ G#4 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ :] F#4 _ G4 _
+| A4 _ _ _ A4 _ A4 _ A4 _ _ _ G4 _ F#4 _ | F#4 _ _ _ E4^ _ _ _ _ _ _ _ C#5 _ D5 _
+| E5 _ _ _ G4 _ G4 _ G4 _ _ _ F#4 _ E4 _ | F#4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ A4 _ A4 _ B4 _ _ _ C#5 _ C#5 _ | C#5 _ D5 _ D5^ _ _ _ _ _ _ _ G4 _ _ _
+| F#4 _ _ _ E4 _ D4 _ E4 _ _ _ D4 _ C#4 _ | D4^ _ _ _ _ _ _ _ _ _ _ _

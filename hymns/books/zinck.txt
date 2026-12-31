@@ -1,0 +1,444 @@
+# 34 Melodien; Herkunft, Lizenz und Bearbeitung: hymns/README.md
+
+# A-MCAU_ZI1785-002b
+Titel: Erwachet, Harf und Psalter
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 B-:major
+[: F4 _ _ _ B-4 _ _ _ A4 _ _ _ | B-4 _ _ _ G4 _ _ _ F4 _ _ _ E-4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _ F4 _ _ _
+| G4 _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _ | B-4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+| _ _ _ _ :] D5 _ _ _ C5 _ _ _ E4 _ _ _ | F4 _ _ _ C5 _ D5 _ C5 _ _ _ B-4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ C5 _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ _ _ C5 _ _ _ D5 _ _ _
+| E-5 _ _ _ D5 _ _ _ C5^ _ _ _ _ _ _ _ | _ _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-008
+Titel: Laßt Gott uns preisen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+A4 _ _ _ D5 _ _ _ C#5 _ B4 _ | C#5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | F#4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _
+| A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ B4 _ _ _ C#5 _ _ _ D5 _ _ _ | E5 _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ F#4 _ _ _ | E4 _ _ _ D4 _ _ _ A4 _ _ _ A4 _ _ _
+| B4 _ _ _ C#5 _ _ _ D5 _ _ _ C#5 _ _ _ | B4 _ _ _ B-4 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ E4 _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-010b
+Titel: Vergangen ist auch diese Nacht
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:mixolydian
+D4 _ _ _ F#4 _ _ _ E4 _ _ _ | D4 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| D5 _ _ _ B4 _ _ _ F#4 _ _ _ G#4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| A4 _ _ _ A4 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ A4 _ _ _ E4 _ G4 _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-011c
+Titel: Mein Gott nun ist es wieder Morgen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 F:major
+[: F4 _ _ _ C5 _ B-4 _ A4 _ _ _ | B-4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | C5 _ _ _ B-4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ G4 _ _ _ B4 _ _ _ | C5 _ _ _ A4 _ _ _ G4 _ _ _ F4 _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | _ _ _ _ :] G4 _ _ _ G4 _ _ _ G4 _ _ _
+| C5 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B-4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| D5 _ _ _ B-4 _ _ _ G4 _ _ _ C5 _ B-4 _ | A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-014b
+Titel: Auf dich,o Vater, schauen unsre
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+D5 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ G4 _ A4 _ _ _ B4 _ _ _ B4 _ _ _ | E5 _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | D5 _ _ _ C#5 _ _ _ D5 _ _ _ A4 _ C5 _
+| B4 _ _ _ B4 _ _ _ A4 _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ A4 _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ F#4 _ _ _ F#4 _ _ _ E4^ _ _ _ | _ _ _ _ A4 _ _ _ B4 _ _ _ A4 _ G4 _
+| F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-016b
+Titel: Wir danken freudig dir, für
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+[: A4 _ _ _ D5 _ _ _ A4 _ _ _ | B4 _ _ _ E5 _ D5 _ C#5^ _ _ _ _ _ _ _ | _ _ _ _ C#5 _ _ _ D5 _ _ _ A4 _ _ _
+| B4 _ _ _ G4 _ _ _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+| _ _ _ _ :] A4 _ _ _ E5 _ _ _ C#5 _ _ _ | D5 _ _ _ C#5 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _ | A4 _ _ _ G#4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ C#5 _ _ _ D5 _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ B4 _ _ _ E4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-022
+Titel: Gepriesen, Gott, sey dein Erbarmen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 C:major
+[: G4 _ _ _ G4 _ F4 _ E4 _ _ _ | A4 _ _ _ B4 _ _ _ C5 _ _ _ B4 _ A4 _ | G4 _ _ _ F4 _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ C5 _ B4 _ A4 _ _ _ | D5 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ :] | D5 _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | B4 _ _ _ A4 _ _ _ D5 _ _ _ G4 _ A4 _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _ | C5 _ _ _ B4 _ A4 _ G4 _ _ _ F4 _ _ _
+| E4^ _ _ _ _ _ _ _ G4 _ _ _ G4 _ _ _ | A4 _ _ _ G4 _ _ _ F4 _ _ _ E4 _ _ _
+| D4^ _ _ _ _ _ _ _ B4 _ _ _ A4 _ G4 _ | C5 _ _ _ G4 _ _ _ F4 _ _ _ E4 _ _ _
+| D4^ _ _ _ _ _ _ _ G4 _ _ _ A4 _ F4 _ | E4 _ _ _ D4 _ _ _ C4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-044
+Titel: Gott ist getreu; sein Hertz
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 G:major
+[: G4 _ _ _ A4 _ _ _ A4 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | A4 _ _ _ A4 _ _ _ A4 _ _ _ C5 _ _ _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | B4 _ C#5 _ D5 _ _ _ E5 _ _ _ C#5 _ _ _
+| D5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | _ _ _ _ :] A4 _ _ _ A4 _ _ _ A4 _ _ _
+| B4 _ _ _ A4 _ _ _ B4 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ F#4 _ _ _ A4 _ _ _ | B4 _ _ _ A4 _ _ _ B4 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ B4 _ _ _ F#4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-048b
+Titel: Preis sey dem Vater
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+A4 _ _ _ D5 _ _ _ A4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ B4 _ _ _ A4 _ _ _
+| A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _
+| A4 _ _ _ G#4 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ E5 _ _ _ D5 _ _ _ | C#5 _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ F#4 _ _ _ | E4 _ _ _ D4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ B4 _ _ _ B4 _ _ _ | E5 _ _ _ D5 _ _ _ C#5^ _ _ _ _ _ _ _
+| _ _ _ _ C#5 _ _ _ D5 _ _ _ G4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-052
+Titel: Erheb, erheb, o meine Seele
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 E-:major
+[: B-4 _ _ _ E-5 _ _ _ D5 _ _ _ | E-5 _ _ _ B-4 _ _ _ C5 _ _ _ B-4 _ _ _ | B-4 _ _ _ G#4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ F4 _ G4 _ G#4 _ _ _ G4 _ _ _ | F4 _ _ _ E-4 _ _ _ D4 _ _ _ E-4 _ _ _
+| G#4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _ | _ _ _ _ B-4 _ _ _ C5 _ _ _ D5 _ _ _
+| E-5 _ _ _ D5 _ _ _ C5 _ _ _ A4 _ _ _ | B-4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+| _ _ _ _ :] C5 _ _ _ C5 _ _ _ C5 _ _ _ | G4 _ _ _ G#4 _ _ _ B-4 _ _ _ B-4 _ _ _
+| C5 _ _ _ B-4 _ _ _ G#4^ _ _ _ _ _ _ _ | _ _ _ _ G#4 _ _ _ G4 _ _ _ C5 _ _ _
+| B4 _ _ _ C5 _ _ _ D5 _ _ _ E-5 _ _ _ | D5^ _ _ _ _ _ _ _ _ _ _ _ E-5 _ C5 _
+| B-4 _ _ _ C5 _ B-4 _ G#4 _ _ _ G4 _ _ _ | F4 _ _ _ C5 _ _ _ B-4 _ _ _ G#4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ G#4 _ _ _ | G4 _ _ _ F4 _ _ _ B-4 _ _ _ C5 _ G#4 _
+| G4 _ _ _ F4 _ _ _ E-4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-058
+Titel: Anbetung, Jubel und Gesang
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 B-:major
+F4 _ _ _ B-4 _ _ _ D5 _ _ _ | G4 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _ | B-4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ F4 _ _ _ G4 _ _ _ A4 _ B-4 _ | C5 _ _ _ B-4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ B-4 _ _ _ | A4 _ _ _ G4 _ _ _ C5 _ _ _ B-4 _ _ _
+| A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _ | _ _ _ _ C5 _ _ _ B4 _ _ _ C5 _ _ _
+| G4 _ _ _ G#4 _ _ _ G4 _ _ _ F4 _ _ _ | E-4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| A4 _ _ _ B-4 _ _ _ C5 _ _ _ D5 _ _ _ | E-5 _ _ _ D5 _ _ _ C5^ _ _ _ _ _ _ _
+| _ _ _ _ F5 _ _ _ E-5 _ _ _ D5 _ _ _ | C5 _ _ _ D5 _ _ _ E-5 _ _ _ D5 _ C5 _
+| D5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-059b
+Titel: Was Lobes solln wir dir, o Vater singen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+A4 _ _ _ F#4 _ _ _ G4 _ _ _ | A4 _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _ | D5 _ _ _ E5 _ D5 _ C#5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | C#5 _ _ _ A4 _ _ _ D5 _ _ _ A4 _ _ _
+| B4 _ _ _ E4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-062
+Titel: O Herr mein Gott durch den ich bin und lebe
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 G:minor
+G4 _ _ _ D5 _ _ _ E-5 _ _ _ | D5 _ _ _ G4 _ _ _ A4 _ _ _ B-4 _ _ _ | C5 _ _ _ B-4 _ A4 _ B-4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | D5 _ _ _ E-5 _ _ _ D5 _ _ _ B-4 _ _ _
+| C5 _ _ _ D5 _ _ _ E-5 _ _ _ D5 _ C5 _ | D5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+| _ _ _ _ D5 _ _ _ E-5 _ _ _ D5 _ C5 _ | B4 _ _ _ C5 _ _ _ D5 _ _ _ B4 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ E-5 _ _ _ | D5 _ _ _ C5 _ _ _ B-4 _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-063
+Titel: Preißt, Menschen, Gott, durch eure
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 B-:major
+[: F4 _ _ _ B-4 _ _ _ A4 _ _ _ | B-4 _ _ _ F4 _ _ _ G4 _ _ _ D4 _ E-4 _ | F4 _ _ _ E-4 _ _ _ D4^ _ _ _ _ _ _ _
+| _ _ _ _ F4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4 _ _ _ C5 _ D5 _ E-5 _ _ _ D5 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | _ _ _ _ :] C5 _ _ _ C5 _ B-4 _ A4 _ _ _
+| D5 _ _ _ G4 _ _ _ C5 _ _ _ B-4 _ A4 _ | B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ C5 _ _ _ D5 _ _ _ | E-5 _ _ _ C5 _ B-4 _ A4 _ _ _ B-4 _ _ _
+| E-5 _ _ _ D5 _ _ _ C5^ _ _ _ _ _ _ _ | _ _ _ _ C5 _ _ _ B-4 _ A4 _ G4 _ F4 _
+| B-4 _ _ _ C5 _ D5 _ E-5 _ _ _ D5 _ _ _ | C5^ _ _ _ _ _ _ _ _ _ _ _ F4 _ _ _
+| G4 _ _ _ A4 _ _ _ B-4 _ _ _ E-5 _ _ _ | D5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-067a
+Titel: Gott lebet noch, ich sorge nicht
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 A:major
+E4 _ _ _ A4 _ _ _ A4 _ G#4 _ | A4 _ _ _ C#5 _ _ _ B4 _ _ _ A4 _ G#4 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ C#5 _ _ _
+| B4 _ _ _ G#4 _ _ _ A4 _ _ _ G#4 _ F#4 _ | E4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ F#4 _ _ _ B4 _ _ _ B-4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _ B4 _ A4 _
+| G#4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ G4 _ | F#4 _ _ _ F#4 _ _ _ D5 _ _ _ C#5 _ _ _
+| B4 _ _ _ G#4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-071b
+Titel: Jauchzt, Himmel! Erde freue dich
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+A4 _ _ _ D5 _ _ _ C#5 _ _ _ | D5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4^ _ _ _ _ _ _ _ _ _ _ _ E4 _ _ _
+| F#4 _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+| F#4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4^ _ _ _ _ _ _ _ B4 _ _ _ B4 _ _ _
+| G#4 _ _ _ A4 _ _ _ D5 _ _ _ B4 _ _ _ | C#5^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ C#5 _ _ _ D5 _ _ _ G4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-072
+Titel: Gedancke, der uns Leben giebt
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 C:major
+C5 _ _ _ C5 _ _ _ B4 _ A4 _ | G4 _ _ _ A4 _ _ _ F4 _ _ _ G4 _ F4 _ | E4^ _ _ _ _ _ _ _ _ _ _ _ D4 _ _ _
+| E4 _ _ _ A4 _ G4 _ F#4 _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ C5 _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | A4 _ _ _ D5 _ C5 _ B4 _ _ _ C5 _ _ _
+| F5 _ _ _ E5 _ _ _ D5^ _ _ _ _ _ _ _ | _ _ _ _ F5 _ _ _ E5 _ _ _ D5 _ _ _
+| C5 _ _ _ A4 _ D5 _ C5 _ _ _ B4 _ _ _ | C5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-074
+Titel: Rühmt, Christen, euren Gott
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 F:major
+F4 _ _ _ G4 _ _ _ B-4 _ _ _ | A4 _ _ _ C5 _ _ _ F5 _ _ _ E5 _ _ _ | D5 _ _ _ C5 _ _ _ C5 _ _ _ B-4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | G4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4 _ _ _ F4 _ _ _ E4 _ _ _ F4 _ _ _ | E4 _ _ _ D4 _ _ _ C4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ B-4 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _ E-5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ B-4 _ _ _
+| A4 _ _ _ G4 _ _ _ C5 _ _ _ F4 _ _ _ | G4 _ _ _ A4 _ _ _ B-4 _ _ _ A4 _ G4 _
+| A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-076a
+Titel: Des Ewigen und der Sterblichen Sohn
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 A:major
+A4 _ _ _ B4 _ _ _ A4 _ G#4 _ | A4 _ _ _ B4 _ C#5 _ D5 _ _ _ C#5 _ B4 _ | C#5^ _ _ _ _ _ _ _ _ _ _ _ E5 _ _ _
+| D5 _ _ _ C#5 _ _ _ B4 _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ _ _ D5 _ _ _ C#5 _ _ _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | F#4 _ _ _ B4 _ _ _ A4 _ _ _ G#4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-078a
+Titel: Frölich laßt uns Gott lobsingen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 A:minor
+A4 _ _ _ A4 _ _ _ G#4 _ _ _ A4 _ B4 _ | C5 _ _ _ B4 _ _ _ B4 _ _ _ A4 _ _ _ | G#4^ _ _ _ _ _ _ _ G#4 _ _ _ G#4 _ _ _
+| A4^ _ _ _ _ _ _ _ G4 _ _ _ F4 _ _ _ | E4^ _ _ _ _ _ _ _ G4 _ _ _ G4 _ _ _
+| F4 _ _ _ E4 _ D4 _ E4 _ _ _ D4 _ _ _ | C4^ _ _ _ _ _ _ _ E4 _ _ _ E4 _ _ _
+| D4 _ _ _ G4 _ _ _ C5 _ _ _ B4 _ A4 _ | B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+| A4 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _ | B4 _ _ _ A4 _ _ _ G#4^ _ _ _ _ _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-078c
+Titel: Frölich laßt uns Gott lobsingen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 B-:major
+B-4 _ _ _ F4 _ _ _ G4 _ _ _ G4 _ _ _ | F4 _ _ _ G4 _ _ _ F4 _ _ _ E-4 _ _ _ | D4^ _ _ _ _ _ _ _ F4 _ _ _ B-4 _ _ _
+| A4^ _ _ _ _ _ _ _ B-4 _ _ _ D5 _ _ _ | C5^ _ _ _ _ _ _ _ C5 _ _ _ B-4 _ _ _
+| A4 _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _ F4 _ _ _ G#4 _ _ _
+| G4 _ _ _ B-4 _ _ _ E-5 _ _ _ C5 _ B-4 _ | A4 _ _ _ F4^ _ _ _ _ _ _ _ _ _ _ _
+| D4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _ | G4 _ _ _ B-4 _ _ _ A4^ _ _ _ _ _ _ _
+| B-4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _ B-4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-079a
+Titel: Von Furcht dahin gerissen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 G:major
+[: G4 _ A4 _ B4 _ _ _ C5 _ _ _ | D5 _ _ _ E5 _ _ _ D5 _ _ _ C#5 _ _ _ | D5^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _
+| D5 _ C5 _ B4 _ _ _ C5 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+| _ _ _ _ :] D5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ A4 _ _ _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | E5 _ _ _ D5 _ _ _ D5 _ _ _ B4 _ C5 _
+| D5 _ _ _ C5 _ _ _ B4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ D5 _ C5 _ B4 _ _ _
+| C5 _ _ _ B4 _ A4 _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-106
+Titel: An dir allein, an dir hab ich
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 A:minor
+A4 _ _ _ C5 _ _ _ G#4 _ _ _ | A4 _ _ _ A4 _ _ _ E5 _ _ _ E5 _ _ _ | D5 _ _ _ E5 _ _ _ D5 _ _ _ C5 _ _ _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ B4 _ | C5 _ _ _ G4 _ _ _ G4 _ _ _ A4 _ F4 _
+| E4 _ _ _ D4 _ _ _ C4^ _ _ _ _ _ _ _ | _ _ _ _ E4 _ _ _ G4 _ _ _ D4 _ _ _
+| E4 _ _ _ E4 _ _ _ F#4 _ _ _ G#4 _ _ _ | A4 _ _ _ B4 _ _ _ C5 _ _ _ D5 _ C5 _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | C5 _ _ _ D5 _ _ _ E5 _ _ _ A4 _ _ _
+| D5 _ _ _ C5 _ B4 _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-113
+Titel: Von ganzen Hertzen rühmen wir
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+[: A4 _ _ _ D5 _ _ _ B4 _ _ _ | A4 _ _ _ F#4 _ _ _ G4 _ _ _ G4 _ _ _ | F#4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| G#4 _ _ _ A4 _ _ _ D5 _ _ _ C#5 _ B4 _ | C#5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ :] B4 _ _ _ B4 _ _ _ A4 _ _ _ | G4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ _ _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ C#5 _ _ _ D5 _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ E4 _ _ _ A4 _ _ _ D4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ E4 _ _ _ D4 _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _ E4 _ _ _
+| D4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-118
+Titel: Ich bins voll zuversicht: am Ende
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 B-:major
+B-4 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ F4 _ _ _ G4 _ _ _ G4 _ _ _ | F4 _ _ _ E-4 _ _ _ D4^ _ _ _ _ _ _ _
+| _ _ _ _ F4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4 _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _
+| B-4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _ | D5 _ _ _ D5 _ _ _ C5 _ _ _ F4 _ _ _
+| G4 _ _ _ A4 _ _ _ B-4 _ _ _ B-4 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _ B-4 _ _ _ | E-5 _ _ _ D5 _ C5 _ D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ B-4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-122
+Titel: Wenn zur Vollführung deiner Pflicht
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 C:major
+[: G4 _ _ _ E4 _ _ _ F4 _ _ _ | G4 _ _ _ B-4 _ _ _ A4 _ _ _ B4 _ _ _ | C5^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| C5 _ _ _ D5 _ _ _ B4 _ _ _ A4 _ _ _ | G4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | _ _ _ _ :] B4 _ _ _ B4 _ _ _ C5 _ _ _
+| A4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _ | G#4^ _ _ _ _ _ _ _ _ _ _ _ E4 _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ C5 _ _ _ | D5 _ _ _ C5 _ B4 _ C5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _ A4 _ _ _
+| D5 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| A4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _ | E4 _ _ _ D4 _ _ _ C4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-123
+Titel: Anbetend stand der Seher Gottes da
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 E-:major
+B-4 _ _ _ B-4 _ _ _ G4 _ _ _ | E-4 _ _ _ G4 _ _ _ B-4 _ _ _ B-4 _ _ _ | C5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+| _ _ _ _ B-4 _ _ _ B-4 _ _ _ G#4 _ _ _ | B-4 _ _ _ E-4 _ _ _ G#4 _ _ _ G4 _ _ _
+| F4 _ _ _ F4 _ _ _ E-4^ _ _ _ _ _ _ _ | _ _ _ _ B-4 _ _ _ B-4 _ _ _ B-4 _ _ _
+| E-5 _ _ _ D5 _ _ _ E-5 _ _ _ B-4 _ _ _ | C5 _ _ _ B-4 _ G#4 _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ G#4 _ _ _ B-4 _ _ _ | G4 _ _ _ G#4 _ _ _ G4 _ _ _ E-4 _ _ _
+| F4 _ _ _ F4 _ _ _ E-4^ _ _ _ _ _ _ _ | _ _ _ _ E-4 _ _ _ G4 _ _ _ F4 _ _ _
+| G4 _ _ _ A4 _ _ _ B-4 _ _ _ B-4 _ _ _ | G4 _ _ _ A4 _ _ _ B-4^ _ _ _ _ _ _ _
+| _ _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _ | D5 _ _ _ B-4 _ _ _ B-4 _ _ _ A4 _ _ _
+| B-4 _ _ _ G#4 _ _ _ G4^ _ _ _ _ _ _ _ | _ _ _ _ F4 _ _ _ G4 _ _ _ G#4 _ _ _
+| B-4 _ _ _ B-4 _ _ _ C5 _ _ _ B-4 _ _ _ | C5 _ _ _ D5 _ _ _ E-5^ _ _ _ _ _ _ _
+| _ _ _ _ B-4 _ _ _ B-4 _ _ _ G#4 _ _ _ | G4 _ _ _ G#4 _ _ _ B-4 _ _ _ E-4 _ _ _
+| G4 _ _ _ F4 _ _ _ E-4^ _ _ _ _ _ _ _ | _ _ _ _ G4 _ _ _ G#4 _ _ _ B-4 _ _ _
+| C5 _ _ _ B-4 _ _ _ B-4 _ _ _ C5 _ _ _ | D5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+| _ _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _ | F5 _ _ _ E-5 _ _ _ D5 _ _ _ B-4 _ _ _
+| C5 _ _ _ D5 _ _ _ E-5^ _ _ _ _ _ _ _ | _ _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ C5 _ _ _ D5 _ _ _ B-4 _ _ _ | G#4 _ _ _ B-4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ C5 _ _ _ D5 _ _ _ B-4 _ _ _
+| G#4 _ _ _ B-4 _ _ _ G4^ _ _ _ _ _ _ _ | _ _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ C5 _ _ _ D5 _ _ _ B-4 _ _ _ | G#4 _ _ _ B-4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ C5 _ _ _ B-4 _ _ _ G#4 _ _ _ | B-4 _ _ _ E-4 _ _ _ G#4 _ _ _ G4 _ _ _
+| F4 _ _ _ F4 _ _ _ E-4^ _ _ _ _ _ _ _ | _ _ _ _ E-4 _ _ _ B-4 _ _ _ B-4 _ _ _
+| G4 _ _ _ A4 _ _ _ B-4 _ _ _ B-4 _ _ _ | C5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+| _ _ _ _ B-4 _ _ _ G#4 _ _ _ G4 _ _ _ | G#4 _ _ _ F4 _ _ _ G4 _ _ _ F4 _ _ _
+| E-4 _ _ _ D4 _ _ _ E-4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-124
+Titel: Ich will mein ganzes Hertz
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 G:major
+G4 _ _ _ G4 _ _ _ A4 _ _ _ | B4 _ _ _ C5 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ B4 _ _ _ D5 _ _ _
+| E5 _ _ _ D5 _ _ _ D5 _ _ _ C5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| A4 _ _ _ C5 _ _ _ B4 _ _ _ G4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+| _ _ _ _ D5 _ _ _ D5 _ _ _ C5 _ B4 _ | A4 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _
+| _ _ _ _ C5 _ _ _ F5 _ _ _ E5 _ _ _ | D5 _ _ _ C5 _ B4 _ C5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _ | B4 _ C5 _ D5 _ _ _ E5 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-125
+Titel: Dir danck ich heute für mein Leben
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 D:major
+A4 _ _ _ D5 _ _ _ C#5 _ _ _ | D5 _ _ _ B4 _ A4 _ G4 _ _ _ A4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+| _ _ _ _ E4 _ _ _ F#4 _ _ _ G#4 _ _ _ | A4 _ _ _ C#5 _ _ _ F#4 _ _ _ B4 _ _ _
+| G#4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ G4 _ F#4 _ _ _ D5 _ _ _
+| C#5 _ _ _ B4 _ _ _ A4 _ _ _ G#4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| G4 _ _ _ E4 _ _ _ F#4 _ _ _ G4 _ _ _ | A4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | A4 _ _ _ F#4 _ _ _ G#4 _ _ _ A4 _ _ _
+| B4 _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ G4 _ _ _ E4 _ _ _ A4 _ G4 _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-126
+Titel: Ich bin ein Christ! mein Hertz ist ruhig
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 G:major
+B4 _ _ _ C5 _ _ _ D5 _ _ _ | E5^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | A4 _ _ _ B4 _ _ _ C5 _ _ _ B4 _ _ _
+| A4 _ _ _ B4 _ A4 _ G4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| B4 _ _ _ A4 _ G4 _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ C5 _ _ _ | B4 _ A4 _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ C5 _ _ _ B4 _ _ _ | E5 _ _ _ D5 _ C5 _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-130
+Titel: Herr lehre mich, wenn ich der Tugend diene
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 G:major
+D5 _ _ _ G4 _ _ _ A4 _ _ _ | F#4 _ _ _ D4 _ _ _ G4 _ _ _ A4 _ _ _ | B4 _ _ _ E5 _ _ _ D5 _ _ _ C5 _ _ _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | G4 _ _ _ A4 _ G4 _ F#4 _ _ _ A4 _ _ _
+| B4 _ _ _ B4 _ _ _ A4 _ _ _ F#4 _ G4 _ | A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _ | D5 _ _ _ G4 _ _ _ F#4 _ _ _ E4 _ _ _
+| D4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | D5 _ _ _ B4 _ _ _ C5 _ _ _ A4 _ _ _
+| G#4 _ _ _ A4 _ _ _ B4 _ _ _ E5 _ _ _ | D5 _ _ _ C5 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ C5 _ _ _ A4 _ _ _ | B4 _ _ _ G4 _ _ _ F#4 _ _ _ G4 _ _ _
+| A4 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _ | A4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-132
+Titel: Nie will ich dem zu schaden suchen
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 C:major
+G4 _ _ _ E4 _ _ _ F4 _ _ _ | G4 _ _ _ G4 _ _ _ F4 _ _ _ G4 _ A4 _ | B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ G4 _ _ _ | F4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _
+| D5 _ _ _ C5 _ _ _ B4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ E5 _ _ _ C5 _ _ _
+| D5 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-133
+Titel: Diesen Samen seegne Gott
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 A:major
+A4 _ _ _ C#5 _ D5 _ E5 _ _ _ A4 _ _ _ | B4 _ _ _ G#4 _ _ _ A4^ _ _ _ _ _ _ _ | E4 _ _ _ E4 _ _ _ E4 _ _ _ E4 _ _ _
+| F#4 _ _ _ A4 _ _ _ G#4 _ _ _ F#4 _ _ _ | E4^ _ _ _ _ _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ C#5 _ _ _ B4 _ _ _ A4 _ _ _ | G#4^ _ _ _ _ _ _ _ A4 _ _ _ E4 _ _ _
+| F#4 _ _ _ F#4 _ _ _ D5 _ _ _ C#5 _ B4 _ | C#5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_ZI1785-135
+Titel: Mein Leben ist ein Prüfungsstand
+Verfasser: Bendix Friedrich Zinck, Vollständige Sammlung der Melodien, 1785
+
+4/4 F:major
+F4 _ _ _ G4 _ _ _ F4 _ _ _ | E4 _ _ _ F4 _ _ _ G4 _ _ _ G4 _ B-4 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ G4 _ _ _ G4 _ _ _ | A4 _ _ _ G4 _ _ _ A4 _ B4 _ C5 _ _ _
+| D5 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ C5 _ B-4 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ G4 _ _ _ G4 _ _ _ | A4 _ _ _ G4 _ _ _ A4 _ B4 _ C5 _ _ _
+| C5 _ D5 _ B4 _ _ _ C5^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ C5 _ B-4 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ G4 _ _ _ C5 _ B-4 _ | A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _

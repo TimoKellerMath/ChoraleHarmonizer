@@ -1,0 +1,16 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Geh aus,
+# mein Herz, und suche Freud“, Fassung 270891653; Lizenz und Bearbeitung: hymns/README.md. Die Dauern sind verdoppelt,
+# aus 2/4 ist 4/4 geworden.
+#     python chorale_harmonizer.py hymns/songs/geh-aus-mein-herz-und-suche-freud.txt --seed 0
+Titel: Geh aus, mein Herz, und suche Freud
+Verfasser: August Harder, vor 1813, Text: Paul Gerhardt, 1653
+Text: Geh aus, mein Herz, und su- _ che _ Freud in die- ser _ lie- ben Som- _ mer- _ zeit an dei- nes Got- _ tes _ Ga- ben; schau an der schö- nen Gär- _ ten _ Zier, und sie- he, wie sie mir _ und _ dir sich _ aus- ge- _ schmü- cket _ ha- ben, sich aus- ge- schmü- _ cket _ ha- ben.
+
+4/4 F:major
+C5 _ _ _ | C5 _ _ _ _ _ B-4 _ A4 _ _ _ A4 _ _ _ | A4 _ B-4 _ A4 _ G4 _ F4^ _ _ _ C5 _ _ _
+| F5 _ _ _ E5 _ D5 _ C5 _ _ _ A4 _ _ _ | G4 _ A4 _ B-4 _ C5 _ A4^ _ _ _ A4 _ _ _
+| G4 _ _ _ _ _ C5 _ E5 _ D5 _ C5 _ B4 _ | D5 _ _ _ _ _ _ _ C5^ _ _ _ C4 _ _ _
+| B-4 _ _ _ _ _ A4 _ G4 _ _ _ G4 _ _ _ | C5 _ D5 _ C5 _ B-4 _ A4^ _ _ _ C4 _ _ _
+| B-4 _ _ _ _ _ A4 _ G4 _ _ _ G4 _ _ _ | C5 _ D5 _ C5 _ B-4 _ A4^ _ _ _ A4 _ B-4 _
+| C5 _ _ _ A4 _ B-4 _ C5 _ _ _ A4 _ B-4 _ | C5 _ _ _ _ _ _ _ A4^ _ _ _ C5 _ _ _
+| F5 _ _ _ _ _ D5 _ C5 _ B-4 _ A4 _ G4 _ | G4 _ _ _ _ _ _ _ F4^ _ _ _

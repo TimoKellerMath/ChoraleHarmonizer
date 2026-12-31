@@ -239,9 +239,10 @@ def ending_text(ending, layout):
     return f"{text}  {ending['cadence']}" if ending['cadence'] else text
 
 
-def line_degrees(layout):
+def line_degrees(layout, unsure=()):
     """Die Stufen jeder Zeile als Text, ein Eintrag je Schlag, Taktstriche als
-    '|': ['i V6 i | iv6 V', ...]."""
+    '|': ['i V6 i | iv6 V', ...]. unsure: Rasterstellen, deren Stufe ein '?'
+    bekommt (implied_harmony.py)."""
     bar_starts, step = set(), 0
     for length in layout['bars']:
         bar_starts.add(step)
@@ -253,7 +254,7 @@ def line_degrees(layout):
             if begin <= step < end:
                 if step in bar_starts and items:
                     items.append('|')
-                items.append(numeral_text(chord, layout))
+                items.append(numeral_text(chord, layout) + ('?' if step in unsure else ''))
         out.append(' '.join(items))
     return out
 

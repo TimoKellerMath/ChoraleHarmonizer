@@ -109,6 +109,7 @@ import config as C
 from harmony import (CHURCH_MODES, DEGREES, DISSONANT, DISSONANT_CLASSES, SEVENTH_CHORDS, classify, parse_key,
                      parse_mode, roman_numeral, third_quality)
 from rules import rule_key, rule_violation_events, rule_violation_score
+from ties import strike_again
 from token_format import (analyze_source, beat_weight, melody_of, meter_of, metric_positions, num_steps, parse_grid,
                           token_to_midi)
 
@@ -1400,20 +1401,9 @@ def select_chorales(raw, which, music_tokenizer=None):
 
 
 def load_harmonizer(model_dir):
-    import torch
-    from aligned_model import load_model
-    from data_prep import build_voice_token_sets, load_model_format, load_raw_dataset
-    from generation import ChoraleHarmonizer
-    from music_tokenizer import MusicTokenizer
-
-    load_model_format(model_dir)
-    raw = load_raw_dataset()
-    tokenizer = MusicTokenizer()
-    tokenizer.build_vocab(raw)
-    model = load_model(model_dir)
-    model.to('cuda' if torch.cuda.is_available() else 'cpu').eval()
-    harmonizer = ChoraleHarmonizer(model, tokenizer, build_voice_token_sets(raw, tokenizer))
-    return harmonizer, raw
+    """generation.load_harmonizer; die Auswertungen kommen ohne torch aus und laden es hier nicht mit."""
+    from generation import load_harmonizer
+    return load_harmonizer(model_dir)
 
 
 def generate(model_dir, mode, which, samples, seed, overrides, out_path, quiet=True, runs=1, seed_each=False):
@@ -1664,7 +1654,7 @@ def show(src, target, bars=None, width=5, out=None):
     tonic = 0 if tonic is None else tonic
     tokens = target.split()
     events = {}
-    for gi, name in rule_violation_events(tokens, *rule_key(src)):
+    for gi, name in rule_violation_events(strike_again(src, target).split(), *rule_key(src)):
         events.setdefault(gi, []).append(name)
     bar_of, bar, started = [], 1, False
     for tok in tokens:

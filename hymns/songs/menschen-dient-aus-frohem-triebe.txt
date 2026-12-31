@@ -1,0 +1,16 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel
+# „Menschen, dient aus frohem Triebe“, Fassung 257200088; Lizenz und Bearbeitung: hymns/README.md. Je zwei 2/4-Takte
+# sind ein 4/4-Takt.
+#     python chorale_harmonizer.py hymns/songs/menschen-dient-aus-frohem-triebe.txt --seed 0
+Titel: Menschen, dient aus frohem Triebe
+Verfasser: Christoph Bernhard Verspoell, 1810, Text: Christoph Bernhard Verspoell, 1810
+Text: Men- schen, _ dient aus fro- hem Trie- _ be heut dem Hei- land Je- su _ Christ, _ der im _ Sa- kra- ment der Lie- _ be wahr- lich hier zu- ge- gen _ ist. _ Him- mel, Er- _ de, Luft und Meer jauchzt mit uns zu sei- ner _ Ehr, jauchzt mit uns zu sei- ner Ehr!
+
+4/4 D:major
+A4 _ _ _ G4 _ F#4 _ F#4 _ _ _ F#4 _ _ _ | G4 _ _ _ B4 _ _ _ B4 _ A4 _ A4^ _ _ _ | G4 _ _ _ F#4 _ _ _ B4 _ _ _ A4 _ _ _
+| A4 _ _ _ G4 _ F#4 _ F#4 _ _ _ E4^ _ _ _ | A4 _ _ _ G4 _ F#4 _ F#4 _ _ _ F#4 _ _ _
+| G4 _ _ _ B4 _ _ _ B4 _ A4 _ A4^ _ _ _ | G4 _ _ _ F#4 _ _ _ B4 _ _ _ A4 _ _ _
+| A4 _ _ _ G4 _ F#4 _ F#4 _ _ _ E4^ _ _ _ | A4 _ _ _ C#5 _ _ _ D5 _ _ _ A4 _ A4 _
+| A4 _ _ _ C#5 _ _ _ D5^ _ _ _ _ _ _ _ | D5 _ _ _ D5 _ _ _ B4 _ _ _ B4 _ _ _
+| A4 _ _ _ B4 _ C#5 _ D5^ _ _ _ _ _ _ _ | D5 _ _ _ D5 _ _ _ B4 _ _ _ B4 _ _ _
+| A4 _ _ _ C#4 _ _ _ D4^ _ _ _ _ _ _ _

@@ -1,0 +1,17 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „O
+# Heiland, reiß die Himmel auf“, Fassung 272196163; Lizenz und Bearbeitung: hymns/README.md. Aus jedem 6/4-Takt sind
+# zwei 3/4-Takte geworden.
+#     python chorale_harmonizer.py hymns/songs/o-heiland-reiss-die-himmel-auf.txt --seed 0
+Titel: O Heiland, reiß die Himmel auf
+Verfasser: Rheinfels 1666, Text: Friedrich Spee, 1622
+Text: O Hei- land, reiß die Him- mel auf, he- rab, he- rab vom Him- mel lauf, reiß ab vom Him- mel Tor und Tür, reiß ab, wo Schloss und Rie- gel für.
+
+3/4 D:dorian
+D4 _ _ _ | F4 _ _ _ _ _ _ _ G4 _ _ _ | A4 _ _ _ _ _ _ _ D4 _ _ _
+| F4 _ _ _ E4 _ _ _ _ _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _
+| A4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ _ _ _ _ F4 _ _ _
+| A4 _ _ _ G4 _ _ _ _ _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _
+| C5 _ _ _ C5 _ _ _ C5 _ _ _ | C5 _ _ _ _ _ _ _ A4 _ _ _
+| D5 _ _ _ _ _ _ _ D5 _ _ _ | C5^ _ _ _ _ _ _ _ _ _ _ _
+| A4 _ _ _ A4 _ _ _ G4 _ _ _ | A4 _ _ _ _ _ _ _ F4 _ _ _
+| G4 _ _ _ E4 _ _ _ _ _ _ _ | D4^ _ _ _ _ _ _ _

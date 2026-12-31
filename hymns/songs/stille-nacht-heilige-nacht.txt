@@ -1,0 +1,21 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Stille
+# Nacht, heilige Nacht“, Fassung 273340202; Lizenz und Bearbeitung: hymns/README.md. Aus jedem 6/8-Takt sind zwei
+# 3/4-Takte geworden, jedes Achtel ein Viertel. Pausen sind zum Ton davor geschlagen.
+#     python chorale_harmonizer.py hymns/songs/stille-nacht-heilige-nacht.txt --seed 0
+Titel: Stille Nacht, heilige Nacht
+Verfasser: Franz Xaver Gruber, 1818, Text: Joseph Mohr, 1816
+Text: Stil- _ le Nacht! Hei- li- ge Nacht! Al- _ les schläft; ein- _ sam wacht Nur das trau- _ te hei- li- ge Paar. Hol- der Knab’ _ im lo- ckig- ten Haar, schla- fe in himm- li- scher Ruh! _ Schla- fe in himm- li- scher Ruh!
+
+3/4 D:major
+A4 _ _ _ _ _ B4 _ A4 _ _ _ | F#4 _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ _ _ B4 _ A4 _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ | E5 _ _ _ _ _ E-5 _ E5 _ _ _
+| C#5 _ _ _ _ _ _ _ _ _ _ _ | D5 _ _ _ _ _ C#5 _ D5 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ | B4 _ _ _ _ _ _ _ B4 _ _ _
+| D5 _ _ _ _ _ C#5 _ B4 _ _ _ | A4 _ _ _ _ _ B4 _ A4 _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ | B4 _ _ _ _ _ _ _ B4 _ _ _
+| D5 _ _ _ _ _ C#5 _ B4 _ _ _ | A4 _ _ _ _ _ B4 _ A4 _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ | C#5 _ _ _ _ _ C#5 _ C#5 _ _ _
+| E5 _ _ _ _ _ D5 _ C#5 _ _ _ | D5 _ _ _ _ _ _ _ _ _ _ _
+| F#5^ _ _ _ _ _ _ _ _ _ _ _ | D5 _ _ _ _ _ A4 _ F#4 _ _ _
+| A4 _ _ _ _ _ G4 _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _
+| _ _ _ _ _ _ _ _ _ _ _ _

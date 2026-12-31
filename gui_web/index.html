@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChoraleHarmonizer</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <h1>ChoraleHarmonizer</h1>
+  <nav aria-label="Ansicht">
+    <button type="button" id="show-melody" aria-pressed="true">Melodie</button>
+    <button type="button" id="show-settings" aria-pressed="false">Sätze</button>
+  </nav>
+  <p id="model-state"></p>
+</header>
+
+<main id="melody">
+  <div class="bar">
+    <button type="button" id="open">Datei öffnen</button>
+    <input type="file" id="file" accept=".musicxml,.mxl,.xml,.txt" hidden>
+    <label id="part-field" hidden>Stimme <input id="part" size="10" placeholder="Nr. oder Name"></label>
+    <button type="button" id="reread" hidden>Noch einmal lesen</button>
+    <div id="chorale-field" class="picker">
+      <label for="chorale">Choral Bachs</label>
+      <div class="combo">
+        <input id="chorale" size="19" placeholder="Titel, BWV oder Nummer" autocomplete="off" role="combobox"
+               aria-expanded="false" aria-controls="chorales" aria-autocomplete="list">
+        <button type="button" class="opener" tabindex="-1" aria-label="Liste der Choräle">▾</button>
+      </div>
+      <div class="picker-box" hidden>
+        <label class="check"><input type="checkbox" id="unseen-only"> nur nicht im Training verwendete</label>
+        <p id="chorale-about" class="hint"></p>
+        <ul id="chorales" class="picker-list" role="listbox" aria-label="Choräle"></ul>
+      </div>
+    </div>
+    <select id="example" aria-label="Beispielmelodie laden"><option value="">Beispiel …</option></select>
+    <button type="button" id="clear">Neue Melodie</button>
+    <button type="button" id="save">Als Textdatei sichern</button>
+    <button type="button" id="make-sheet" title="Die Melodie allein, darunter alle Strophen, die auf sie passen, als PDF">Liedblatt</button>
+    <span class="gap"></span>
+    <div class="group">
+      <button type="button" id="undo" title="Strg+Z">Rückgängig</button>
+      <button type="button" id="redo" title="Strg+Umschalt+Z">Wiederholen</button>
+    </div>
+  </div>
+
+  <section id="sheet" class="panel" aria-label="Liedblatt" hidden>
+    <p id="sheet-progress"><span id="sheet-state" aria-live="polite"></span> <span id="sheet-time" role="timer"></span> <span id="sheet-files"></span></p>
+    <ul id="sheet-says"></ul>
+    <label class="check" id="sheet-all-field" hidden><input type="checkbox" id="sheet-all"> auch diese Strophen unter die Noten</label>
+  </section>
+
+  <details id="invention" class="panel">
+    <summary>Melodie erfinden <small>frei oder zu einem Text: Schubertlieder, Volkslieder, Kirchenlieder, Choräle Bachs oder ein eigener</small></summary>
+    <form id="invent">
+      <div class="row">
+        <label>Tonart <select id="invent-key"></select></label>
+        <label>Modus <select id="invent-mode"></select></label>
+        <label>Typ <select id="invent-type" aria-describedby="invent-says"></select></label>
+        <label>Taktart <select id="invent-meter">
+          <option value="">egal</option><option>4/4</option><option>3/4</option></select></label>
+        <label>Zeilen oder Strophenmaß <input id="invent-lines" size="18" placeholder="egal, 6 oder 8.7.8.7"></label>
+        <label>Seed <input type="number" id="invent-seed" min="0" step="1" value="0"></label>
+      </div>
+      <p id="invent-says" aria-live="polite"></p>
+      <div class="columns">
+        <div id="written">
+          <div id="song-field" class="picker">
+            <label for="song">Text aus dem Projekt, freiwillig</label>
+            <div class="combo">
+              <input id="song" placeholder="Texte werden geladen …" autocomplete="off" role="combobox" aria-expanded="false"
+                     aria-controls="songs" aria-autocomplete="list">
+              <button type="button" class="opener" tabindex="-1" aria-label="Liste der Texte">▾</button>
+            </div>
+            <div class="picker-box" hidden>
+              <div class="group" id="song-groups" role="group" aria-label="Sammlung"></div>
+              <label class="check"><input type="checkbox" id="suited-only"> nur geeignete</label>
+              <p id="song-about" class="hint"></p>
+              <ul id="songs" class="picker-list" role="listbox" aria-label="Texte"></ul>
+            </div>
+          </div>
+          <label>oder ein eigener, ein Vers je Zeile; vertont wird die erste Strophe
+            <textarea id="invent-text" rows="8" spellcheck="false" aria-describedby="reading-hint"></textarea></label>
+          <label class="check"><input type="checkbox" id="invent-double"> je zwei Strophen auf eine Melodie</label>
+          <p id="reading-hint">Vor den Versen darf eine Lesart stehen, etwa „Schlüsselwörter: Mai (3), Schnee (8)“: Diese
+            Wörter bekommen, soweit es geht, den höchsten oder den längsten Ton ihres Verses oder die Eins.</p>
+        </div>
+        <div id="reading" hidden>
+          <p>So liest das Programm die Verse. Ein Klick auf eine Silbe legt die Betonung um.</p>
+          <div id="verses"></div>
+          <p id="reasons" hidden></p>
+          <label class="check" id="force-field" hidden><input type="checkbox" id="invent-force"> trotzdem vertonen</label>
+        </div>
+      </div>
+      <details id="wishes">
+        <summary>Wünsche an einzelne Zeilen und an den Umfang<span id="wishes-count"></span></summary>
+        <div>
+          <div class="row">
+            <label>tiefster Ton der Melodie <select id="range-low"></select></label>
+            <label>höchster Ton der Melodie <select id="range-high"></select></label>
+          </div>
+          <div id="line-wishes"></div>
+          <div class="row"><button type="button" id="add-wish">Wunsch an eine Zeile</button></div>
+          <p class="hint">Alles davon wird eingehalten. Zeilen zählen, wie sie geschrieben stehen, ein wiederholter Teil also
+            einmal; mit einem Text oder einem Strophenmaß zählen die Verse.</p>
+        </div>
+      </details>
+      <div class="row">
+        <button type="submit" id="invent-start" class="main">Erfinden</button>
+        <button type="button" id="invent-more">Noch eine</button>
+        <button type="button" id="invent-openings">Anfänge vorschlagen</button>
+        <p id="invent-progress"><span id="invent-state" aria-live="polite"></span> <span id="invent-time" role="timer"></span></p>
+      </div>
+      <div class="row">
+        <button type="button" id="invent-rest"></button>
+        <button type="button" id="invent-line"></button>
+        <label class="check"><input type="checkbox" id="line-rhythm"> ihren Rhythmus behalten</label>
+      </div>
+      <p id="invent-hint">„Anfänge vorschlagen“ gibt sechs erste Zeilen zum Anhören; „Weiterführen“ macht aus einer davon
+        eine ganze Melodie. „Rest erfinden“ behält die Zeilen im Editor bis zum gewählten Ton und erfindet, was danach
+        kommt. „Zeile neu erfinden“ ändert nur die Zeile mit dem gewählten Ton; derselbe Knopf oder „Noch eine“ gibt ihr
+        eine andere Fassung. Steht ein Text darunter, bleibt ihr Rhythmus ohnehin.</p>
+      <ol id="openings" aria-label="Anfänge" hidden></ol>
+    </form>
+  </details>
+
+  <section id="editor" aria-label="Noten der Melodie">
+    <div id="editor-score" class="score"></div>
+    <p id="editor-empty">Noch keine Töne. Tippe Tonnamen (c d e f g a h, b für das deutsche b), klick auf die Klaviatur, wähl oben einen Choral Bachs, lass eine Melodie erfinden, auch zu einem Text aus dem Projekt, oder zieh eine MusicXML-Datei hierher.</p>
+  </section>
+
+  <div class="bar" id="entry">
+    <div class="group" id="lengths" role="group" aria-label="Notenwert"></div>
+    <div class="group">
+      <button type="button" id="rest" title="Pause einfügen (0)">Pause</button>
+      <button type="button" id="fermata" title="Zeilenende (Eingabetaste)">Fermate</button>
+      <button type="button" id="remove" title="Entfernen">Löschen</button>
+    </div>
+    <div class="group">
+      <button type="button" id="down" title="Halbton tiefer (Pfeil ab)">♭ tiefer</button>
+      <button type="button" id="up" title="Halbton höher (Pfeil auf)">♯ höher</button>
+    </div>
+    <div id="piano" role="group" aria-label="Klaviatur"></div>
+  </div>
+  <details id="keys">
+    <summary>Tasten</summary>
+    <p><kbd>c</kbd> bis <kbd>h</kbd> und <kbd>b</kbd> fügen hinter dem gewählten Ton ein, <kbd>0</kbd> eine Pause.
+    <kbd>3</kbd> bis <kbd>7</kbd> setzen den Notenwert wie in MuseScore (Sechzehntel bis Ganze), <kbd>.</kbd> punktiert.
+    <kbd>←</kbd> <kbd>→</kbd> wählen, <kbd>↑</kbd> <kbd>↓</kbd> versetzen um einen Halbton, mit <kbd>Strg</kbd> um eine Oktave.
+    <kbd>Eingabe</kbd> setzt die Fermate am Zeilenende, <kbd>Entf</kbd> löscht, <kbd>Leertaste</kbd> spielt ab.</p>
+  </details>
+
+  <div id="messages" aria-live="polite"></div>
+
+  <details id="harmony" class="panel" hidden>
+    <summary>Harmonische Analyse der Melodie</summary>
+    <div>
+      <p id="harmony-about" class="hint"></p>
+      <label class="check"><input type="checkbox" id="harmony-shown" checked> Akkorde und Stufen in den Noten</label>
+      <div class="wide"><table id="harmony-lines"></table></div>
+      <p class="hint">Kleinbuchstaben heißen Moll, o vermindert. GS Ganzschluss (in Klammern die Stufe, wenn er nicht auf der
+        Tonika steht), HS Halbschluss, TS Trugschluss, PS Plagalschluss.</p>
+    </div>
+  </details>
+
+  <div class="columns">
+    <form id="fields" class="panel">
+      <h2>Angaben</h2>
+      <label>Titel <input id="title"></label>
+      <label>Verfasser <input id="author"></label>
+      <div class="row">
+        <label>Tonart <select id="key"></select></label>
+        <label>Taktart <select id="meter"></select></label>
+        <label>Auftakt <select id="upbeat"></select></label>
+      </div>
+      <div class="row">
+        <label>Wiederholung (Töne von-bis) <input id="repeats" placeholder="keine, sonst etwa 1-14"></label>
+        <button type="button" id="repeat-here">Bis zum gewählten Ton</button>
+      </div>
+      <div class="row">
+        <span id="transpose-label">Transponieren</span>
+        <button type="button" id="lower" aria-describedby="transpose-label">Halbton tiefer</button>
+        <button type="button" id="higher" aria-describedby="transpose-label">Halbton höher</button>
+      </div>
+      <label><span>Text, ein Wort je Ton (<code>-</code> am Ende: Wort geht weiter, <code>_</code>: Ton ohne Silbe)</span>
+        <textarea id="text0" rows="3" spellcheck="false"></textarea></label>
+      <label>Text im zweiten Durchgang der Wiederholung
+        <textarea id="text1" rows="2" spellcheck="false"></textarea></label>
+    </form>
+
+    <form id="run" class="panel">
+      <h2>Setzen</h2>
+      <fieldset>
+        <legend>Was</legend>
+        <label class="check"><input type="radio" name="kind" value="melody" checked> diese Melodie</label>
+        <label class="check"><input type="radio" name="kind" value="chorales"> zurückgehaltene Choräle Bachs, Anzahl
+          <input type="number" id="count" min="1" max="60" value="5"></label>
+      </fieldset>
+      <fieldset id="presets"><legend>Fassungen</legend></fieldset>
+      <label class="check" title="Gemessen an Chorälen, die das Modell nicht kennt: Bachs Grundton stimmt auf 64 statt 62 von 100 Schlägen. In Dur stehen dafür mehr Dur-Dreiklänge als bei Bach."><input type="checkbox" id="run-analysis"> <span>Die harmonische Analyse entscheidet mit
+        <small>trifft Bachs Grundton etwas öfter, der Satz wird schlichter</small></span></label>
+      <label class="check" title="In den Noten stehen die Wiederholungszeichen immer."><input type="checkbox" id="run-repeats"> <span>Wiederholungen ausspielen
+        <small>ein wiederholter Teil klingt in MIDI und MP3 zweimal</small></span></label>
+      <p id="run-closes" class="hint"></p>
+      <div class="row">
+        <label>Modell <select id="model"></select></label>
+        <label>Seed <input type="number" id="seed" value="0" step="1"></label>
+      </div>
+      <div class="row">
+        <button type="submit" id="start" class="main">Setzen</button>
+        <button type="button" id="cancel" hidden>Abbrechen</button>
+        <p id="run-note"><span id="run-reason"></span><span id="run-forecast"></span></p>
+      </div>
+      <p id="loaded" hidden><span id="loaded-says"></span> <button type="button" id="unload">Entladen</button></p>
+      <div id="job" hidden>
+        <p><span id="job-state" aria-live="polite"></span> <span id="job-time" role="timer"></span></p>
+        <progress id="job-progress"></progress>
+        <button type="button" id="job-open" hidden>Sätze ansehen</button>
+        <details><summary>Ausgabe des Programms</summary><pre id="job-log"></pre></details>
+      </div>
+    </form>
+  </div>
+</main>
+
+<main id="settings" hidden>
+  <aside aria-label="Verzeichnisse">
+    <div id="runs"></div>
+  </aside>
+  <article>
+    <p id="setting-empty">Wähl links einen Choral.</p>
+    <div id="setting" hidden>
+      <div class="bar">
+        <div>
+          <h2><span id="setting-title"></span> <small id="setting-training" hidden></small></h2>
+          <p id="setting-about"></p>
+        </div>
+        <span class="gap"></span>
+        <button type="button" id="to-editor">Melodie in den Editor</button>
+      </div>
+      <div class="bar" id="version-bar">
+        <div class="group" id="versions" role="group" aria-label="Fassung"></div>
+        <div class="bar">
+          <label class="check"><input type="checkbox" id="with-chords" checked> Akkorde</label>
+          <label class="check"><input type="checkbox" id="with-degrees" checked> Stufen</label>
+          <button type="button" id="tool-compare" aria-pressed="false" aria-controls="bench">Vergleichen</button>
+          <button type="button" id="tool-change" aria-pressed="false" aria-controls="bench">Ändern</button>
+        </div>
+      </div>
+      <section class="panel" id="bench" hidden>
+        <div id="compare" hidden>
+          <div class="row">
+            <label>Die gezeigte Fassung, verglichen mit <select id="compare-with"></select></label>
+            <label class="check"><input type="checkbox" id="compare-chords"> nur andere Klänge</label>
+          </div>
+          <div class="group" id="places" role="group" aria-label="Stellen, an denen die Fassungen auseinandergehen"></div>
+          <p id="place-says" aria-live="polite"></p>
+        </div>
+        <div id="change" hidden>
+          <div class="row">
+            <label>Von <select id="mark-from"></select></label>
+            <label>bis <select id="mark-to"></select></label>
+            <button type="button" id="rewrite" class="main">Neu schreiben</button>
+            <button type="button" id="rewrite-cancel" hidden>Abbrechen</button>
+            <p><span id="rewrite-hint">Zieh in den Noten über die Schläge, die neu entstehen sollen; ein Doppelklick nimmt die ganze Zeile. </span><span id="rewrite-says" aria-live="polite"></span> <span id="rewrite-time" role="timer"></span></p>
+          </div>
+          <div class="row">
+            <span id="note-says" aria-live="polite"></span>
+            <span class="group" id="note-moves" hidden>
+              <button type="button" data-by="1" title="Pfeil nach oben">höher</button>
+              <button type="button" data-by="-1" title="Pfeil nach unten">tiefer</button>
+              <button type="button" data-by="1" data-chromatic title="Umschalt und Pfeil nach oben">Halbton höher</button>
+              <button type="button" data-by="-1" data-chromatic title="Umschalt und Pfeil nach unten">Halbton tiefer</button>
+            </span>
+          </div>
+          <div id="unsaved" hidden>
+            <p><span id="unsaved-says" aria-live="polite"></span> <span id="unsaved-time" role="timer"></span></p>
+            <div class="group" id="unsaved-buttons">
+              <button type="button" id="unsaved-turns">Abwechselnd hören</button>
+              <button type="button" id="unsaved-keep" title="Weiter mit dieser Fassung; die übrigen Vorschläge fallen weg">Behalten</button>
+              <button type="button" id="unsaved-undo" title="Strg+Z">Rückgängig</button>
+              <button type="button" id="unsaved-drop">Verwerfen</button>
+              <button type="button" id="store" title="Noten und Klang in einem neuen Verzeichnis; der alte Lauf bleibt, wie er ist">Sichern</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="score" id="setting-score" aria-label="Noten des Satzes"></section>
+      <p class="bar" id="files"></p>
+      <audio id="mp3" controls preload="none" hidden></audio>
+      <div class="columns findings">
+        <div class="panel">
+          <h2>Zeilenschlüsse</h2>
+          <div class="wide"><table id="endings"></table></div>
+          <div id="summary"></div>
+        </div>
+        <div class="panel">
+          <h2>Regelereignisse</h2>
+          <p id="events-about"></p>
+          <div id="events"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer aria-label="Wiedergabe">
+  <button type="button" id="play" class="main">Abspielen</button>
+  <button type="button" id="stop">Zum Anfang</button>
+  <span id="place"></span>
+  <label>Tempo <input type="range" id="tempo" min="40" max="140" value="80"> <output id="tempo-value">80</output></label>
+  <div class="group" id="mutes" role="group" aria-label="Klingende Stimmen"></div>
+  <button type="button" id="with-repeats" aria-pressed="false" title="Ein Teil mit Wiederholungszeichen klingt zweimal.">Wiederholungen</button>
+  <button type="button" id="with-harmony" aria-pressed="false" title="Die Dreiklänge aus der harmonischen Analyse klingen mit, leiser als die Melodie. Ein Satz ist das nicht.">Vorgeschlagene Klänge</button>
+</footer>
+</body>
+</html>

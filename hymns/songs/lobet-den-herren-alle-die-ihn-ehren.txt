@@ -1,0 +1,15 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Lobet
+# den Herren alle, die ihn ehren“, Fassung 242399410; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/lobet-den-herren-alle-die-ihn-ehren.txt --seed 0
+Titel: Lobet den Herren alle, die ihn ehren
+Verfasser: Johann Crüger, 1653, Text: Paul Gerhardt, 1653
+Text: Lo- bet den Her- ren al- le, die ihn eh- ren; laßt uns mit Freu- den sei- nem Na- men sin- gen und Preis und Dank zu sei- nem Al- tar brin- _ gen. Lo- bet den Her- ren!
+
+4/4 C:major
+G4 _ _ _ _ _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ _ _ _ _ G4 _ _ _ _ _ _ _ | E4 _ _ _ F4 _ _ _ G4 _ _ _ G4 _ _ _
+| F4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _ | G4 _ _ _ _ _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ _ _ _ _ A4 _ _ _ _ _ _ _ | B4 _ _ _ C5 _ _ _ D5 _ _ _ G4 _ _ _
+| A4 _ _ _ _ _ _ _ G4^ _ _ _ _ _ _ _ | E4 _ _ _ _ _ _ _ D4 _ _ _ C4 _ _ _
+| G4 _ _ _ _ _ _ _ G4 _ _ _ _ _ _ _ | A4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| A4 _ _ _ G#4 _ _ _ A4^ _ _ _ _ _ _ _ | G4 _ _ _ _ _ _ _ F4 _ _ _ E4 _ _ _
+| D4 _ _ _ _ _ _ _ C4^ _ _ _ _ _ _ _

@@ -1,0 +1,16 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Freu
+# dich, Erd und Sternenzelt“, Fassung 253337366; Lizenz und Bearbeitung: hymns/README.md. Die Dauern sind verdoppelt,
+# aus 2/4 ist 4/4 geworden. Pausen sind zum Ton davor geschlagen.
+#     python chorale_harmonizer.py hymns/songs/freu-dich-erd-und-sternenzelt.txt --seed 0
+Titel: Freu dich, Erd und Sternenzelt
+Verfasser: Böhmen, Text: aus dem Tschechischen, 19. Jahrhundert
+Text: Freu’ dich, Erd’ und Ster- nen- zelt, Hal- le- lu- ja! Got- tes Sohn kam in die Welt, Hal- le- lu- ja! Uns zum Heil er- ko- ren, ward er heut’ ge- bo- ren, heu- te uns ge- bo- ren!
+
+4/4 G:major
+G4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _ | D5 _ _ _ D5 _ _ _ D5^ _ _ _ _ _ _ _ | C5 _ _ _ D5 _ _ _ E5 _ _ _ _ _ _ _
+| D5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | D5 _ _ _ D5 _ _ _ C5 _ _ _ C5 _ _ _
+| B4 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | B4 _ _ _ C5 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | B4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _
+| D5 _ _ _ _ _ _ _ A4^ _ _ _ _ _ _ _ | B4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _
+| D5 _ _ _ _ _ _ _ A4^ _ _ _ _ _ _ _ | G4 _ _ _ _ _ _ _ E5 _ _ _ _ _ _ _
+| D5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _

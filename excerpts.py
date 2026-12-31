@@ -56,7 +56,7 @@ from pathlib import Path
 
 import config as C
 from audio import musescore_binary, render_checked
-from notation import lilypond_comparison, nominal_bar, read_chorale, render_pdf, to_music21
+from notation import bar_meters, lilypond_comparison, nominal_bar, read_chorale, render_pdf, write_midi
 from token_format import analyze_source, lower_voices, target_groups
 
 
@@ -75,6 +75,17 @@ def _source_layout(src):
             bar_before.append(pending)
             pending = False
     return head, steps, bar_before
+
+
+def _bar_lengths(bar_before, start=0, end=None):
+    """Taktlängen der Schritte start bis end-1 ('Taktstrich davor?' je Schritt, aus _source_layout)."""
+    end = len(bar_before) if end is None else end
+    bounds = [start] + [step for step in range(start + 1, end) if bar_before[step]] + [end]
+    return [b - a for a, b in zip(bounds, bounds[1:])]
+
+
+def _head_meter(head):
+    return next((tuple(int(x) for x in tok.split('/')) for tok in head if '/' in tok), (4, 4))
 
 
 def _silent(src, target, step):
@@ -104,14 +115,13 @@ def bar_numbers(src):
     """Taktnummer je Schritt, gezählt wie im Notenbild: Ein Auftakt ist Takt 0,
     der erste volle Takt ist Takt 1."""
     head, steps, bar_before = _source_layout(src)
-    meter = next((tuple(int(x) for x in tok.split('/')) for tok in head if '/' in tok), (4, 4))
     index, numbers = 0, []
     for step, before in enumerate(bar_before):
         if before and step:
             index += 1
         numbers.append(index)
-    first_length = numbers.count(0)
-    pickup = index > 0 and first_length < nominal_bar(meter)
+    meter = bar_meters(_bar_lengths(bar_before), _head_meter(head))[0][1]
+    pickup = index > 0 and numbers.count(0) < nominal_bar(meter)
     return [n if pickup else n + 1 for n in numbers]
 
 
@@ -119,7 +129,8 @@ def cut(src, target, start, end):
     """Die Schritte start bis end-1 eines Satzes als eigener kleiner Satz im
     Format des Projekts (Quelle mit Taktart, Tonart und Taktstrichen; Satz als
     "S A T B ;" je Sechzehntel). Ein Ton, der über den Schnitt herüberklingt,
-    setzt am Anfang des Ausschnitts neu ein.
+    setzt am Anfang des Ausschnitts neu ein. Als Taktart nennt die Quelle die,
+    die am Anfang des Ausschnitts gilt.
 
     Returns (Quelle, Satz, Nummer des ersten vollen Takts im Ausschnitt)."""
     head, steps, bar_before = _source_layout(src)
@@ -136,6 +147,11 @@ def cut(src, target, start, end):
                 return column[back].rstrip('^')
         return 'R'
 
+    # Takt des Stücks, in dem der Ausschnitt beginnt, und seine Taktart
+    first_bar = sum(1 for step in range(1, start + 1) if bar_before[step])
+    meter = [m for number, m in bar_meters(_bar_lengths(bar_before), _head_meter(head)) if number <= first_bar][-1]
+    head = ['{}/{}'.format(*meter) if '/' in tok else tok for tok in head]
+
     voices = max(len(g) for g in groups[:end])
     columns = [steps] + [[g[v] if v < len(g) else '_' for g in groups] for v in range(1, voices)]
     src_out, target_out = list(head), []
@@ -151,10 +167,8 @@ def cut(src, target, start, end):
     # oder mit dem Auftakt des Stücks), setzt ihn das Notenbild als Auftakt:
     # Der erste volle Takt ist dann der nächste.
     numbers = bar_numbers(src)
-    meter = next((tuple(int(x) for x in tok.split('/')) for tok in head if '/' in tok), (4, 4))
-    first_length = next((step - start for step in range(start + 1, end) if bar_before[step]), end - start)
-    several_bars = any(bar_before[step] for step in range(start + 1, end))
-    partial = several_bars and first_length < nominal_bar(meter)
+    lengths = _bar_lengths(bar_before, start, end)
+    partial = len(lengths) > 1 and lengths[0] < nominal_bar(bar_meters(lengths, meter)[0][1])
     return ' '.join(src_out), ' '.join(target_out), numbers[start] + (1 if partial else 0)
 
 
@@ -165,8 +179,7 @@ def join_for_playback(src, targets):
     voller Takt Pause: ein einziger Satz im Format des Projekts, zum Abspielen.
     Returns (Quelle, Satz)."""
     head, steps, bar_before = _source_layout(src)
-    meter = next((tuple(int(x) for x in tok.split('/')) for tok in head if '/' in tok), (4, 4))
-    full = nominal_bar(meter)
+    full = nominal_bar(_head_meter(head))
     voices = max(len(g) for target in targets for g in target_groups(target))
     src_out, target_out = list(head), []
     for number, target in enumerate(targets):
@@ -185,15 +198,6 @@ def join_for_playback(src, targets):
             src_out.append(steps[step])
             target_out += [group[v] if v < len(group) else '_' for v in range(voices)] + [';']
     return ' '.join(src_out), ' '.join(target_out)
-
-
-def write_midi(src, target, path, tempo=None):
-    """Schreibt den Satz als MIDI; tempo: Viertel je Minute (None: 120)."""
-    score = to_music21(read_chorale(src, lower_voices(target)))
-    if tempo:
-        from music21 import tempo as m21tempo
-        score.parts[0].getElementsByClass('Measure')[0].insert(0, m21tempo.MetronomeMark(number=tempo))
-    score.write('midi', fp=str(path))
 
 
 def root_agreement(src, target, bach, start, end):
@@ -351,7 +355,7 @@ def build(out_prefix, chorale, first_phrase, last_phrase, specs, blind=None, tem
     joined_src, joined_target = join_for_playback(cuts[0][0], [c[1] for c in cuts])
     playbacks = [(joined_src, joined_target)] + cuts
     for path, (cut_src, cut_target) in zip(midis, playbacks):
-        write_midi(cut_src, cut_target, path, tempo)
+        write_midi(read_chorale(cut_src, lower_voices(cut_target)), path, tempo=tempo)
         written.append(path)
         rendered = render_checked(path) if mp3 else None
         if rendered is not None:

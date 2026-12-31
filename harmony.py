@@ -160,6 +160,27 @@ def key_name(tonic_pc, mode, signature=None):
     return f"{name}-{_MODE_NAMES.get(mode, 'Dur')}"
 
 
+# Die Terz eines Dur- oder Molldreiklangs, wie Regeln und Suche sie nennen, und der Modus, unter dem er heißt
+THIRD_MODES = {'M': 'major', 'm': 'minor'}
+
+
+def triad(root, third):
+    """Die Tonklassen eines Dreiklangs: Grundton, Terz ('M': große, 'm': kleine) und Quinte."""
+    return root % 12, (root + (4 if third == 'M' else 3)) % 12, (root + 7) % 12
+
+
+def triads_with(tone):
+    """Die sechs Dur- und Molldreiklänge, die diese Tonklasse enthalten: [(Grundton, Terz)]."""
+    return [(root, third) for third in THIRD_MODES for root in ((tone - step) % 12 for step in triad(0, third))]
+
+
+def triad_name(root, third, signature=None):
+    """'G-Dur', 'e-Moll'. Zwischen Fis- und Ges-Dur, dis- und es-Moll entscheidet signature, die Vorzeichnung der
+    Umgebung; ohne sie stehen Kreuze."""
+    mode = THIRD_MODES[third]
+    return key_name(root, mode, signature if abs(key_signature(root, mode)) == 6 else None)
+
+
 def spell_midi(midi, signature):
     """MIDI-Nummer -> Notenname im music21-Stil ('F#4', 'B-3', 'E#4')."""
     letter, alter = spell_pitch_class(midi % 12, signature)
@@ -220,6 +241,21 @@ def classify_pcs(pcs):
 def classify(pitches):
     """Klingende Tonhöhen (None = Pause) -> (Klangklasse, Grundton oder None)."""
     return classify_pcs(p % 12 for p in pitches if p is not None)
+
+
+# Zusatz zum Grundton je Klangklasse; unvollständige Septakkorde heißen wie die vollständigen
+CHORD_SUFFIX = {'Dur': '', 'Moll': 'm', 'vermindert': 'o', 'uebermaessig': '+', 'Dom7': '7', 'Dom7o5': '7',
+                'Moll7': 'm7', 'Moll7o5': 'm7', 'Maj7': 'maj7', 'Maj7o5': 'maj7', 'Halbverm7': 'ø7', 'Verm7': 'o7',
+                'MollMaj7': 'm(maj7)'}
+
+
+def chord_text(chord, signature):
+    """Akkordbezeichnung eines Klangs (Grundton, Klangklasse, Basston) mit deutschen Tonnamen, wie im PDF:
+    'Am7/g', 'Hø7/a'."""
+    root, name, bass = chord
+    text = note_name(root, signature)
+    text = text[:1].upper() + text[1:] + CHORD_SUFFIX[name]
+    return text if bass == root else f'{text}/{note_name(bass, signature)}'
 
 
 def third_quality(pitches):

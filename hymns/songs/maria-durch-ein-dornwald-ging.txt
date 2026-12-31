@@ -1,0 +1,14 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Maria
+# durch ein Dornwald ging“, Fassung 272890142; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor
+# geschlagen.
+#     python chorale_harmonizer.py hymns/songs/maria-durch-ein-dornwald-ging.txt --seed 0
+Titel: Maria durch ein Dornwald ging
+Verfasser: Eichsfeld, gedruckt 1850, Text: Eichsfeld, gedruckt 1850
+Text: Ma- ri- a durch ein Dorn- wald _ ging, Ky- rie e- lei- son. Ma- _ ri- a durch ein _ Dorn- wald ging, der _ hat in sie- ben Jahrn kein Laub ge- tra- gen. Je- sus und Ma- ri- _ a.
+
+4/4 G:minor
+D4 _ _ _ | G4 _ _ _ _ _ A4 _ B-4 _ _ _ D5 _ _ _ | B-4 _ _ _ A4 _ G4 _ A4^ _ _ _ _ _ _ _
+| B-4 _ _ _ B-4 _ B-4 _ C5 _ _ _ _ _ _ _ | D5^ _ _ _ _ _ _ _ _ _ _ _ B-4 _ C5 _
+| D5 _ _ _ _ _ C5 _ D5 _ _ _ E-5 _ D5 _ | C5 _ _ _ _ _ B-4 _ C5^ _ _ _ D5 _ C5 _
+| B-4 _ _ _ _ _ A4 _ B-4 _ B-4 _ C5 _ B-4 _ | A4 _ _ _ _ _ G4 _ A4 _ _ _ A4^ _ _ _
+| G4 _ _ _ _ _ A4 _ B-4 _ _ _ D5 _ _ _ | B-4 _ A4 _ G4^ _ _ _ _ _ _ _

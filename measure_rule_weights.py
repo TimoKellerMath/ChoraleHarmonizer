@@ -12,9 +12,10 @@ Vorgehen:
      Choräle, auf denen gemessen wird, geht nichts ein, auch nicht in die
      Ziele: Sonst stellte sich die Suche auf Sätze ein, die sie nicht kennen
      darf.
-     Vier Merkmale folgen der Melodie (BY_MELODY: die Einsätze auf dem
-     Schlag, der Quintfall in die Fermate, die Häufigkeit von Tonika und
-     Dominante; ihrem Rhythmus, ihren Zeilenschlüssen, ihren Tönen). Gemessen
+     Fünf Merkmale folgen der Melodie (BY_MELODY). Vier von ihnen sind die
+     Einsätze auf dem Schlag, der Quintfall in die Fermate, die Häufigkeit
+     von Tonika und Dominante (sie folgen ihrem Rhythmus, ihren
+     Zeilenschlüssen, ihren Tönen). Gemessen
      an 228 Paaren verschiedener Bach-Sätze derselben Melodie (python
      bach_likeness.py bach-vs-bach): Die Rate der Einsätze auf dem Schlag
      korreliert mit +0,57, der Anteil der Quintfall-Kadenzen mit +0,37, alle
@@ -32,7 +33,10 @@ Vorgehen:
      Sechzehntel: Einsätze auf dem Schlag 1,8 statt 4,8, Quintfall 0,39 statt
      0,54, Tonika 1,0 statt 1,2, Dominante 0,9 statt 1,1). Von Bachs Sätzen
      der Messmenge selbst weicht die Vorhersage auf 37 Kalibrier-Chorälen um
-     höchstens 5 % ab.
+     höchstens 5 % ab. Das fünfte sind die Einsätze auf der zweiten Achtel in der ersten
+     Zeile: Wie viele es je 100 Sechzehntel sind, hängt daran, wie lang die
+     erste Zeile gegen den ganzen Choral ist. Ziel ist Bachs Zahl je Schlag
+     einer ersten Zeile.
      Die Merkmale der Zeilenschlüsse (rules.ENDING_FEATURES) folgen der
      Melodie noch enger. Ihr Ziel ist, was Bachs Tabelle aus den
      Trainingschorälen für die Melodien der Messmenge erwarten lässt
@@ -86,7 +90,7 @@ wird nur die Tabelle ausgegeben. In der Datei steht auch, mit welchen
 Schaltern der Suche kalibriert wurde (rules.SEARCH_OPTIONS): Die Suche
 übernimmt sie mit den Gewichten. Ein Lauf ohne Startdatei (ohne --warm, oder
 mit --warm an einem Modell ohne gespeicherte Gewichte) kalibriert mit den
-Schaltern des heutigen Stands (rules.CALIBRATION_OPTIONS), ein Lauf mit
+Schaltern aus rules.CALIBRATION_OPTIONS, ein Lauf mit
 Startdatei mit deren Schaltern; --set ENDING_LOOKAHEAD=True usw. erzwingt
 einen Schalter in beiden Fällen.
 """
@@ -116,8 +120,10 @@ T_MAX = 3.0         # Grenze der Textur-Gewichte nach beiden Seiten
 PER_CHORALE = ('schluss_mollterz', 'schluss_unvollstaendig', 'schluss_nicht_grundton')
 FIXED = ('stagnation',)               # Wächter-Regel: Bach-Rate exakt 0, bleibt hart
 # folgt der Melodie: Ziel ist, was Bach in den Trainingschorälen an Stellen dieser Art tut (melody_targets)
-BY_MELODY = ('einsatz_schlag', 'kadenz_quintfall', 'klang_tonika', 'klang_dominante')
-BEAT_FEATURES = ('einsatz_schlag', 'klang_tonika', 'klang_dominante')   # zählen je Schlag, der Quintfall je Fermate
+BY_MELODY = ('einsatz_schlag', 'kadenz_quintfall', 'klang_tonika', 'klang_dominante', 'einsatz_achtel_zeile1')
+# Art der Stelle (melody_places) -> was dort zählt
+FEATURES_AT = {'schlag': ('einsatz_schlag', 'klang_tonika', 'klang_dominante'), 'fermate': ('kadenz_quintfall',),
+               'zeile1': ('einsatz_achtel_zeile1',)}
 PLACE_PRIOR = 8.0   # so viele eigene Beobachtungen wiegt Bachs Rate in der Lesart gegenüber der an Stellen dieser Art
 # höchstens so häufig wie bei Bach: das Gewicht fällt nicht unter das Log-Ratio der Rohproben
 AT_MOST = PER_CHORALE
@@ -184,6 +190,7 @@ def melody_places(source):
                   der Sopran dort einsetzt ('einsatz'), liegt ('liegt') oder
                   einen Fermatenton hält ('fermate'))
       'fermate':  jeder Fermatenton. Kontext: (Lesart, Sopranstufe)
+      'zeile1':   jeder Schlag der ersten Zeile. Kontext: (Lesart,)
 
     Leer ohne Tonart-Token."""
     tonic, reading = parse_key(source)
@@ -191,17 +198,20 @@ def melody_places(source):
         return {}
     measure_pos = analyze_source(source)['measure_pos']
     places = {}
-    degree, under_fermata = None, False
+    degree, under_fermata, first_line = None, False, True
     for step, token in enumerate(source_steps(source)):
         onset = token != '_'
         if onset:
             pitch = token_to_midi(token)
             degree = (pitch - tonic) % 12 if isinstance(pitch, int) else None
+            first_line = first_line and not under_fermata    # der Ton nach der ersten Fermate beginnt die zweite Zeile
             under_fermata = token.endswith('^')
             if under_fermata:
                 places['fermate', step] = (reading, degree)
         if measure_pos[step] % 4 == 0:
             places['schlag', step] = (reading, degree, 'einsatz' if onset else 'fermate' if under_fermata else 'liegt')
+            if first_line:
+                places['zeile1', step] = (reading,)
     return places
 
 
@@ -211,8 +221,10 @@ def melody_events(source, target):
     fermatas = [step for step, token in enumerate(source_steps(source)) if token.endswith('^')]
     found = collections.defaultdict(collections.Counter)
     for step, name in texture_events(target.split(), *rule_key(source)):
-        if name in BEAT_FEATURES:
+        if name in FEATURES_AT['schlag']:
             found['schlag', step][name] += 1
+        elif name in FEATURES_AT['zeile1']:
+            found['zeile1', step - 2][name] += 1    # die zweite Achtel gehört zum Schlag davor
         elif name == 'kadenz_quintfall':
             # der Quintfall zählt mit dem ersten Terzklang unter dem Fermatenton: zur Fermate davor
             found['fermate', max(fermata for fermata in fermatas if fermata <= step)][name] += 1
@@ -248,7 +260,7 @@ def melody_targets(pairs, sources):
         steps += len(source_steps(source))
         for (kind, _), context in melody_places(source).items():
             cell, reading = cells.get((kind, context), {}), readings.get((kind, context[0]), {})
-            for name in (BEAT_FEATURES if kind == 'schlag' else ('kadenz_quintfall',)):
+            for name in FEATURES_AT[kind]:
                 prior = reading.get(name, 0) / max(1, reading.get('n', 0))
                 totals[name] += (cell.get(name, 0) + PLACE_PRIOR * prior) / (cell.get('n', 0) + PLACE_PRIOR)
     return {name: 100.0 * value / max(1, steps) for name, value in totals.items()}
@@ -305,12 +317,28 @@ def current_weights():
 
 def within_bounds(weights, only=None):
     """Bringt die Gewichte, die nachgestellt werden, in ihre Grenzen (verändert
-    weights): Eine Startdatei kann ein Gewicht mitbringen, das die Grenzen von
-    heute nicht mehr zulassen, etwa ein negatives für ein Merkmal, das nicht
+    weights): Eine Startdatei kann ein Gewicht mitbringen, das die Grenzen
+    nicht zulassen, etwa ein negatives für ein Merkmal, das nicht
     belohnt wird. only: wie bei adjust."""
     for name, value in weights.items():
         if name not in FIXED and (only is None or name in only):
             weights[name] = clip(name, value)
+
+
+def start_unknown(weights, path, raw, bach, only=None):
+    """Regeln und Merkmale der Zeilenschlüsse, die die Startdatei (path) noch
+    nicht kennt, weil sie nach ihr eingeführt sind, beginnen wie eine Regel
+    beim Kaltstart beim Log-Ratio der Rohproben (verändert weights). only: wie
+    bei adjust. Returns: ihre Namen."""
+    if not path:
+        return []
+    with open(path, encoding='utf-8') as f:
+        stored = json.load(f)
+    names = [name for name in RULE_NAMES + ENDING_FEATURES
+             if name not in stored.get('rules', {}) and name not in stored.get('texture', {})
+             and name not in FIXED and (only is None or name in only)]
+    weights.update({name: round(clip(name, log_ratio(raw, bach, name)), 2) for name in names})
+    return names
 
 
 def set_weights(weights):
@@ -377,16 +405,8 @@ def main(argv=None):
     calibration_switches(path)
     if args.warm:
         weights = current_weights()
-        # Regeln, die die gespeicherten Gewichte noch nicht kennen (nach ihnen
-        # eingeführt), beginnen wie bei einem Kaltstart beim Log-Ratio der Rohproben
-        known = weights
-        if path:
-            with open(path, encoding='utf-8') as f:
-                known = json.load(f).get('rules', {})
-        for name in RULE_NAMES:
-            if name not in known and name not in FIXED and (only is None or name in only):
-                weights[name] = round(clip(name, log_ratio(raw, bach, name)), 2)
-                print(f"neu: {name} beginnt bei {weights[name]:.2f}")
+        for name in start_unknown(weights, path, raw, bach, only):
+            print(f"neu: {name} beginnt bei {weights[name]:.2f}")
         within_bounds(weights, only)
     else:
         weights = {name: 0.0 for name in TEXTURE_NAMES}

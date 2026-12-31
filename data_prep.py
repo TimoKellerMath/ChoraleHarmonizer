@@ -368,7 +368,7 @@ def melody_families(raw_dataset, threshold=None, ngram=8, prefix=15):
     2. Die Melodien, wie sie gesungen werden, haben mindestens den Anteil
        config.MELODY_ALIGNMENT ihrer Töne in gleicher Reihenfolge gemeinsam
        (melody_alignment). Das findet verzierte Fassungen, an denen das erste
-       Maß scheitert; None schaltet es ab (so sind die Modelle bis X geteilt).
+       Maß scheitert; None schaltet es ab (so ist das Modell der Voreinstellung geteilt).
 
     Returns: Liste von Familien (sortierte Listen von Choral-Indizes)."""
     if threshold is None:
@@ -472,6 +472,11 @@ def chorale_pairs(raw_dataset, indices, transposition=ORIGINAL_KEY):
 # Die zurückgehaltenen Choräle, wie config.py sie festlegt (beim Laden dieses Moduls): Sie
 # gelten für jedes Modell, das keine eigenen nennt.
 PINNED_CHORALES = {key: tuple(getattr(C, key)) for key in ('VAL_RIEMENSCHNEIDER', 'TEST_RIEMENSCHNEIDER')}
+
+
+def has_final_model(path):
+    """Fertig trainiertes Modell (nicht nur Checkpoints) vorhanden?"""
+    return any((Path(path) / name).exists() for name in ('model.safetensors', 'pytorch_model.bin'))
 
 
 def load_model_format(model_dir):

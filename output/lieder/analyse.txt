@@ -1,0 +1,120 @@
+Harmonische Analyse der Sätze in diesem Verzeichnis (Modell ./models/default)
+
+Stufen in der Tonart des Chorals, mit den Ziffern des Generalbasses. Kleinbuchstaben heißen Mollterz,
+o vermindert, ø halbvermindert, + übermäßig, maj große Septime. Jeder Schlag ist für sich gelesen;
+Ausweichungen sind nicht erkannt: Die Dominante der Dominante heißt II. · ist ein Schlag ohne Terzklang.
+Schlussformeln: GS Ganzschluss (Dominante und Tonika in Grundstellung; in Klammern die Stufe, wenn er nicht
+auf der Tonika steht), HS Halbschluss (die Zeile endet auf der Dominante), TS Trugschluss (V–VI),
+PS Plagalschluss (IV–I). Kein Kürzel: keine dieser Formeln.
+Kirchentonarten: Steht ein Choral dorisch, phrygisch oder mixolydisch, sind die Stufen in der Dur- oder
+Molltonart gelesen, die dabeisteht: dorisch in Moll auf demselben Grundton, phrygisch und mixolydisch in
+der Tonart eine Quarte höher: Der Choral schließt dann auf deren V. Stufe, und dieser Schluss heißt hier HS.
+Bei Sätzen zu einer Datendatei mit geschätzter Tonart (nur Dur und Moll) zeigt sich die Kirchentonart daran,
+dass Bachs Satz auf V schließt; schließt er auf einer anderen Stufe, trifft die Schätzung den Satz nicht.
+
+
+der-mond-ist-aufgegangen  Der Mond ist aufgegangen
+
+Zeilenschlüsse in F-Dur: Klang davor – Schlussklang, Schlussformel
+  Zeile Text                                   konservativ  ausgewogen  kuehn
+  1     Der Mond ist aufgegangen,              V–I  GS      V–I  GS     V–I  GS
+  2     die goldnen Sternlein prangen          V65–I        ii6–VI      V7–I  GS
+  3     am Himmel hell und klar.               I6–V  HS     I6–V  HS    I6–V  HS
+  4     Der Wald steht schwarz und schweiget,  V–I  GS      V–I  GS     V–I  GS
+  5     und aus den Wiesen steiget             V7–I  GS     V7–I  GS    ii6–VI
+  6     der weiße Nebel wunderbar.             V–I  GS      V–I  GS     V–I  GS
+  Schlussklang auf derselben Stufe wie bei konservativ: ausgewogen 5 von 6, kuehn 5 von 6
+
+Stufen je Schlag (· kein Terzklang, | Taktstrich)
+  Zeile 1: Der Mond ist aufgegangen,
+    konservativ  I | V6 · IV I64 | ii65 V I
+    ausgewogen   I | V vi viio6 I6 | ii65 V I
+    kuehn        I | viio vi IV6 I | ii65 V I
+  Zeile 2: die goldnen Sternlein prangen
+    konservativ  I | vi IVmaj7 IV V | IV6 V65 I
+    ausgewogen   I | vi I6 IV iiio7 | ii ii6 VI
+    kuehn        I | I vi IV V65 | ii V7 I
+  Zeile 3: am Himmel hell und klar.
+    konservativ  I | vi VI64 ii I6 | V V V
+    ausgewogen   I | vi I6 ii7 I6 | V V V
+    kuehn        I | vi · ii I6 | V V V
+  Zeile 4: Der Wald steht schwarz und schweiget,
+    konservativ  vi | V6 vi viio6 I6 | · V I
+    ausgewogen   vi | V6 I IV6 vi2 | · V I
+    kuehn        vi | V6 I IV6 I6 | ii65 V I
+  Zeile 5: und aus den Wiesen steiget
+    konservativ  I | vi iii6 IVmaj7 biio6 | ii V7 I
+    ausgewogen   I | I vi IV I6 | ii7 V7 I
+    kuehn        I | vi VI64 IV iiiø2 | · ii6 VI
+  Zeile 6: der weiße Nebel wunderbar.
+    konservativ  I | vi vi6 ii7 I6 | ii65 V I
+    ausgewogen   I | vi I IV6 I | ii65 V I
+    kuehn        III65 | vi vi6 ii7 VI64 | ii6 V I
+
+
+alle-voegel-sind-schon-da  Alle Vögel sind schon da
+
+Zeilenschlüsse in D-Dur: Klang davor – Schlussklang, Schlussformel
+  Zeile Text                              konservativ      ausgewogen       kuehn
+  1     Alle Vögel sind schon da,         IV–I6            II7–V  GS (V)    IV–I  PS
+  2     alle Vögel, alle.                 V–I  GS          V–I  GS          V–I  GS
+  3     Welch ein Singen, Musiziern,      VI7–ii  GS (ii)  VI7–ii  GS (ii)  I6–V  HS
+  4     Pfeifen, Zwitschern, Tiriliern!   vi7–ii           I6–V  HS         I6–V  HS
+  5     Frühling will nun einmarschiern,  IV6–I            IV6–I            II65–V  HS
+  6     kommt mit Sang und Schalle.       V–I  GS          V64–I            V–I  GS
+  Schlussklang auf derselben Stufe wie bei konservativ: ausgewogen 4 von 6, kuehn 3 von 6
+
+Stufen je Schlag (· kein Terzklang, | Taktstrich)
+  Zeile 1: Alle Vögel sind schon da,
+    konservativ  I I6 I6 I6 | IV IV I6 I6
+    ausgewogen   I I6 iii I | · II7 V V
+    kuehn        I I6 I6 I6 | IV IV I I
+  Zeile 2: alle Vögel, alle.
+    konservativ  ii V65 I vi | ii6 V I I
+    ausgewogen   ii V65 Imaj2 vi | ii65 V I I
+    kuehn        IV64 V6 Imaj2 vi7 | ii65 V I I
+  Zeile 3: Welch ein Singen, Musiziern,
+    konservativ  V6 I IV6 ii6 | iiiø65 VI7 ii ii
+    ausgewogen   I I6 IV6 ii6 | iii65 VI7 ii ii
+    kuehn        I I6 IV ii64 | · I6 V V
+  Zeile 4: Pfeifen, Zwitschern, Tiriliern!
+    konservativ  V6 I IV6 ii6 | iii65 vi7 ii ii
+    ausgewogen   V6 I IV6 V7 | I64 I6 V V
+    kuehn        iii I IVmaj65 V65 | · I6 V V
+  Zeile 5: Frühling will nun einmarschiern,
+    konservativ  vi vi6 I I6 | · IV6 I I
+    ausgewogen   I6 I6 I6 I6 | · IV6 I I
+    kuehn        I6 I vi7 vi | IVmaj7 II65 V V
+  Zeile 6: kommt mit Sang und Schalle.
+    konservativ  ii IVmaj65 I vi | ii6 V I I
+    ausgewogen   IV6 V6 · Imaj65 | ii V64 I I
+    kuehn        IV6 V6 · I6 | ii65 V I I
+
+
+komm-lieber-mai  Komm, lieber Mai, und mache
+
+Zeilenschlüsse in F-Dur: Klang davor – Schlussklang, Schlussformel
+  Zeile Text                                                   konservativ   ausgewogen    kuehn
+  1     Komm, lieber Mai, und mache die Bäume wieder grün,     V7–I  GS      V7–I  GS      V–I  GS
+  2     und lass mir an dem Bache die kleinen Veilchen blühn!  V–I  GS       V–I  GS       V7–I  GS
+  3     Wie möcht ich doch so gerne ein Veilchen wieder sehn,  II–V  GS (V)  II–V  GS (V)  II–V  GS (V)
+  4     ach, lieber Mai, wie gerne einmal spazieren gehn!      V–I  GS       V7–I  GS      V7–I  GS
+  Schlussklang auf derselben Stufe wie bei konservativ: ausgewogen 4 von 4, kuehn 4 von 4
+
+Stufen je Schlag (· kein Terzklang, | Taktstrich)
+  Zeile 1: Komm, lieber Mai, und mache die Bäume wieder grün,
+    konservativ  I | vi vi2 · | I6 · vi | V6 V V7 | V6 I vi7 | ii ii2 V65 | IV6 V6 V7 | I I
+    ausgewogen   I | vi I64 IVmaj7 | I6 · · | V6 V V7 | V6 I I6 | ii · viiø7 | IV6 · V7 | I I
+    kuehn        I | vi · I | I6 I I6 | I · V | I Imaj2 vi | ii ii · | V65 V · | I I
+  Zeile 2: und lass mir an dem Bache die kleinen Veilchen blühn!
+    konservativ  I | IV IVmaj2 · | I6 · I | V6 V V2 | V Imaj7 I6 | II7 V V | ii6 I6 V | I I
+    ausgewogen   I | IV IVmaj2 · | I · I6 | V6 V I | V6 I I6 | ii65 viio6 V | ii65 iii6 V | I I
+    kuehn        I | IV I64 vi | V6 V vi | V6 V V7 | V6 I IV6 | V7 viio64 · | ii65 iii6 V7 | I I
+  Zeile 3: Wie möcht ich doch so gerne ein Veilchen wieder sehn,
+    konservativ  I | ii viio6 · | ii6 I6 ii | I6 · I | IV vi2 II65 | I6 viio6 vi6 | II iii II | V V
+    ausgewogen   I | IV6 V65 · | viio I2 IV6 | V · I | vi vi2 II65 | I6 viio6 vi6 | II Vmaj7 II | V V
+    kuehn        I | ii7 viio6 VI43 | ii6 I6 ii | iii V43 I | I6 · I6 | · V II | II2 I II | V V
+  Zeile 4: ach, lieber Mai, wie gerne einmal spazieren gehn!
+    konservativ  vi | IV IVmaj2 · | I6 · I6 | IV IV IV | · V IV | V6 I · | IV6 · V | I I
+    ausgewogen   vi | vi vi2 · | I6 · I6 | IV IV ii6 | · V2 IVmaj2 | V6 I I6 | IV6 I64 V7 | I I
+    kuehn        vi | IV I6 · | I · I6 | IV IVmaj7 ii | V V2 IVmaj2 | V6 I · | ii7 iii6 V7 | I I

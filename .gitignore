@@ -167,3 +167,5 @@ DeepBach/
 constraint-transformer-bach/
 models/*
 !models/default/
+# Wie lange ein Lauf gedauert hat: gehört zum Rechner, nicht zum Ergebnis
+zeiten.json

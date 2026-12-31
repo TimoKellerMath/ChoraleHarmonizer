@@ -1,0 +1,21 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Vom
+# Himmel hoch, o Engel, kommt“, Fassung 272196194; Lizenz und Bearbeitung: hymns/README.md. Aus jedem 6/4-Takt sind
+# zwei 3/4-Takte geworden.
+#     python chorale_harmonizer.py hymns/songs/vom-himmel-hoch-o-engel-kommt.txt --seed 0
+Titel: Vom Himmel hoch, o Engel, kommt
+Verfasser: Köln 1623, Text: Köln 1623
+Text: Vom Him- _ mel hoch, o En- _ gel, kommt! Ei- a, ei- a, su- sa- ni, su- sa- ni, su- sa- ni, kommt, singt und klingt, kommt, pfeift _ und trombt. Al- le- _ lu- ja, al- le- lu- ja. Von Je- _ sus singt _ und Ma- ri- a.
+
+3/4 F:major
+A4 _ _ _ | A4 _ _ _ G4 _ _ _ F4 _ _ _ | C5 _ _ _ _ _ _ _ A4 _ _ _
+| F4 _ _ _ G4 _ _ _ A4 _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _
+| C5 _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ _ _ _ _ _ _ _ _
+| C5 _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ _ _ _ _ _ _ _ _
+| F4 _ _ _ G4 _ _ _ A4 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _
+| F4 _ _ _ _ _ _ _ E4 _ _ _ | F4^ _ _ _ _ _ _ _ C5 _ _ _
+| C5 _ _ _ _ _ _ _ B-4 _ _ _ | A4 _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ C5 _ _ _
+| G4 _ _ _ A4 _ _ _ B-4 _ _ _ | C5 _ _ _ _ _ _ _ F4 _ _ _
+| F4 _ _ _ _ _ _ _ E4 _ _ _ | F4^ _ _ _ _ _ _ _ B-4 _ _ _
+| B-4 _ _ _ A4 _ _ _ G4 _ _ _ | A4 _ _ _ B-4 _ _ _ C5 _ _ _
+| A4 _ _ _ _ _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _

@@ -1,0 +1,18 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Großer
+# Gott, wir loben dich“, Fassung 265879463; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor
+# geschlagen.
+#     python chorale_harmonizer.py hymns/songs/grosser-gott-wir-loben-dich.txt --seed 0
+Titel: Großer Gott, wir loben dich
+Verfasser: Wien um 1776, Text: Ignaz Franz, 1768
+Text: Gro- ßer Gott, _ wir lo- _ ben dich Herr, wir prei- _ sen dei- _ ne Stär- ke. Wie du warst _ vor al- ler Zeit, so bleibst du _ in E- _ wig- keit.
+Text: Vor dir neigt _ die Er- _ de sich und be- wun- _ dert dei- _ ne Wer- ke.
+
+3/4 F:major
+[: F4 _ _ _ _ _ _ _ F4 _ _ _ | F4 _ _ _ E4 _ _ _ F4 _ _ _ | G4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ _ _ _ _ A4 _ _ _
+| A4 _ _ _ G4 _ _ _ F4 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _
+| A4 _ _ _ G4^ _ _ _ _ _ _ _ :] | G4 _ _ _ _ _ _ _ A4 _ _ _
+| B-4 _ _ _ A4 _ _ _ G4 _ _ _ | A4 _ _ _ _ _ _ _ B-4 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ | D5 _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _

@@ -1,0 +1,14 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Wahrer
+# Gott, wir glauben dir“, Fassung 215358317; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/wahrer-gott-wir-glauben-dir.txt --seed 0
+Titel: Wahrer Gott, wir glauben dir
+Verfasser: Christoph Bernhard Verspoell, 1810, Text: Christoph Bernhard Verspoell, 1810
+Text: Wah- rer Gott, wir glau- ben dir, du bist mit Gott- heit und Mensch- heit hier; du, der den Sa- tan und Tod ü- ber- wand, der im Tri- umph aus dem Gra- be er- stand; Preis dir, du Sie- ger auf Gol- ga- _ ta, Sie- ger wie kei- ner! Hal- le- lu- ja!
+
+4/4 F:major
+A4 _ _ _ G4 _ _ _ F4 _ _ _ F4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _ | C5 _ _ _ B-4 _ A4 _ A4 _ _ _ B-4 _ C5 _
+| B-4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _ | G4 _ _ _ G4 _ G4 _ A4 _ _ _ A4 _ A4 _
+| B-4 _ _ _ B-4 _ A4 _ G4^ _ _ _ _ _ _ _ | A4 _ _ _ A4 _ A4 _ B-4 _ _ _ B-4 _ B-4 _
+| C5 _ _ _ C5 _ B-4 _ A4^ _ _ _ _ _ _ _ | C5 _ _ _ D5 _ C5 _ C5 _ _ _ B-4 _ A4 _
+| B-4 _ _ _ A4 _ G4 _ A4^ _ _ _ _ _ _ _ | C5 _ _ _ B-4 _ A4 _ D5 _ _ _ C5 _ B-4 _
+| A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _

@@ -1,0 +1,14 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Weißt
+# du, wie viel Sternlein stehen“, Fassung 263820130; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/weisst-du-wie-viel-sternlein-stehen.txt --seed 0
+Titel: Weißt du, wie viel Sternlein stehen
+Verfasser: Volksweise, vor 1818, Text: Wilhelm Hey, 1837
+Text: Weißt du, wie viel Ster- ne ste- _ hen an dem blau- _ en Him- mels- zelt? Gott der Herr _ hat sie ge- zäh- _ let, an der gan- zen gro- ßen Zahl, _ an der gan- _ zen gro- ßen Zahl.
+Text: Weißt du, wie viel Wol- ken ge- _ hen weit- hin ü- _ ber al- le Welt? dass ihm auch _ nicht ei- nes feh- _ let,
+
+3/4 F:major
+[: F4 _ G4 _ | A4 _ _ _ A4 _ _ _ B-4 _ G4 _ | D5 _ C5 _ C5^ _ _ _ A4 _ C5 _
+| C5 _ B-4 _ B-4 _ _ _ C5 _ B-4 _ | A4^ _ _ _ _ _ _ _ C5 _ A4 _
+| A4 _ G4 _ G4 _ _ _ D5 _ B-4 _ | B-4 _ A4 _ A4^ _ _ _ :] F4 _ G4 _
+| A4 _ _ _ A4 _ _ _ B-4 _ G4 _ | D5 _ _ _ C5^ _ _ _ A4 _ C5 _
+| C5 _ B-4 _ B-4 _ _ _ C5 _ B-4 _ | A4^ _ _ _ _ _ _ _

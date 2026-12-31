@@ -1,0 +1,14 @@
+# Volkstümliches Lied im Token-Format des Datensatzes (melody_input.py): ein Token je Sechzehntel.
+# Die Wiederholung mit zwei Schlüssen ist ausgeschrieben, weil das Format keine Voltenklammern kennt.
+#     python chorale_harmonizer.py examples/der-mond-ist-aufgegangen.txt --seed 0
+Titel: Der Mond ist aufgegangen
+Verfasser: Johann Abraham Peter Schulz (1790), Text: Matthias Claudius
+Text: Der Mond ist auf- ge- gan- gen, die gold- nen Stern- lein pran- gen am Him- mel hell und klar. Der Wald steht schwarz und schwei- get, und aus den Wie- sen stei- get der wei- ße Ne- bel wun- der- bar.
+
+4/4 F:major
+F4 _ _ _ | G4 _ _ _ F4 _ _ _ B-4 _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ F4^ _ _ _ A4 _ _ _
+ | A4 _ _ _ A4 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ _ _ _ _ A4^ _ _ _ A4 _ _ _
+ | A4 _ _ _ A4 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ F4 _ _ _
+ | G4 _ _ _ F4 _ _ _ B-4 _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ F4^ _ _ _ A4 _ _ _
+ | A4 _ _ _ A4 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ _ _ _ _ A4^ _ _ _ A4 _ _ _
+ | A4 _ _ _ A4 _ _ _ B-4 _ _ _ A4 _ _ _ | G4 _ _ _ G4 _ _ _ F4^ _ _ _

@@ -23,14 +23,9 @@ from transformers import (
 )
 
 import config as C
+from data_prep import has_final_model
 from music_tokenizer import is_separator
 from token_format import REPEAT_UNKNOWN
-
-
-def has_final_model(path):
-    """Fertig trainiertes Modell (nicht nur Checkpoints) vorhanden?"""
-    return (Path(path) / 'model.safetensors').exists() \
-        or (Path(path) / 'pytorch_model.bin').exists()
 
 
 def has_checkpoints(path):

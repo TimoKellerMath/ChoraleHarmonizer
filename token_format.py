@@ -165,6 +165,12 @@ def analyze_source(sequence: str):
     }
 
 
+def beat_steps(layout):
+    """Die Rasterstellen, an denen ein Schlag beginnt, dazu das Ende: Gezählt wird ab dem Taktstrich, ein Auftakt ab
+    seinem Anfang. layout: aus analyze_source."""
+    return {step for step, position in enumerate(layout['measure_pos']) if position % 4 == 0} | {len(layout['measure_pos'])}
+
+
 # ====== METRUM ======
 
 def meter_of(source):
@@ -249,6 +255,22 @@ def parse_grid(tokens):
 def target_groups(target):
     """Satz -> je Sechzehntel die Tokens der Stimmen (Sopran zuerst), ohne Taktstriche."""
     return [g.split() for g in target.replace('|', ' ').split(';') if g.strip()]
+
+
+def joined_groups(source, groups):
+    """Je Sechzehntel die Tokens der Stimmen -> der Satz, mit den Taktstrichen der Quelle: das Gegenstück zu
+    target_groups."""
+    bars = analyze_source(source)['bar_before']
+    return ' '.join(f"{'| ' * bar}{' '.join(group)} ;" for bar, group in zip(bars, groups))
+
+
+def sounding_tokens(target):
+    """Satz -> je Sechzehntel, welcher Ton in jeder Stimme klingt, gleich ob gehalten oder neu angeschlagen."""
+    rows, now = [], ()
+    for group in target_groups(target):
+        now = tuple(before if token == '_' else token for before, token in zip(now or group, group))
+        rows.append(now)
+    return rows
 
 
 def lower_voices(target):

@@ -1,0 +1,314 @@
+# 25 Melodien; Herkunft, Lizenz und Bearbeitung: hymns/README.md
+
+# 121_Chorale_16_Bass_1
+Titel: Choral 16 mit acht Bässen (ohne Titel)
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+2/4 B-:major
+[: B-4 _ _ _ B-4 _ _ _ | A4 _ _ _ B-4 _ _ _ | G4 _ _ _ A4 _ _ _
+| B-4^ _ _ _ _ _ _ _ | D5 _ _ _ D5 _ _ _
+| C5 _ _ _ F5 _ _ _ | E-5 _ _ _ D5 _ _ _
+| C5 _ _ _ _ _ _ _ | B-4^ _ _ _ _ _ _ _ :]
+| D5 _ _ _ C5 _ _ _ | B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ D5 _ _ _ | C5^ _ _ _ _ _ _ _
+| D5 _ _ _ F5 _ _ _ | E-5 _ _ _ D5 _ _ _
+| C5 _ _ _ C5 _ _ _ | B-4^ _ _ _ _ _ _ _
+
+# 169_Chorale_22_Bass_1
+Titel: Choral 22 mit acht Bässen (ohne Titel)
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+2/4 A:major
+[: A4 _ _ _ | A4 _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ _ _
+| F#4 _ _ _ F#4 _ _ _ | E4^ _ _ _ _ _ _ _
+| _ _ _ _ E4 _ _ _ | F#4 _ _ _ G#4 _ _ _
+| A4 _ B4 _ C#5 _ _ _ | B4 _ _ _ _ _ _ _
+| A4^ _ _ _ _ _ _ _ | _ _ _ _ :] B4 _ _ _
+| B4 _ _ _ B4 _ _ _ | B4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ | C#5 _ _ _ A4 _ _ _
+| B4^ _ _ _ _ _ _ _ | _ _ _ _ E4 _ _ _
+| F#4 _ _ _ G#4 _ _ _ | A4 _ _ _ G#4 _ _ _
+| F#4 _ _ _ _ _ _ _ | G#4^ _ _ _ _ _ _ _
+| _ _ _ _ E4 _ _ _ | A4 _ _ _ B4 _ _ _
+| C#5 _ _ _ E5 _ _ _ | D5 _ _ _ C#5 _ _ _
+| B4^ _ _ _ _ _ _ _ | _ _ _ _ C#5 _ _ _
+| A4 _ _ _ A4 _ _ _ | D5 _ _ _ C#5 _ _ _
+| B4 _ _ _ _ _ _ _ | A4^ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-012
+Titel: Anbetung, Jubel und Gesang
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 E-:major
+E-4 _ _ _ E-4 _ _ _ F4 _ _ _ | G4 _ _ _ E-4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4^ _ _ _ B-4 _ _ _ B-4 _ _ _ G4 _ _ _
+| C5 _ D5 _ E-5 _ _ _ G4 _ _ _ A4 _ _ _ | B-4^ _ _ _ E-4 _ _ _ C5 _ _ _ G#4 _ _ _
+| B-4 _ _ _ E-4 _ _ _ G#4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _ E-4^ _ _ _ E-5 _ _ _
+| E-5 _ _ _ E-5 _ _ _ D5 _ _ _ B-4 _ _ _ | C5 _ _ _ C5 _ _ _ B-4^ _ _ _ E-5 _ _ _
+| E-5 _ _ _ E-5 _ _ _ D5 _ _ _ B-4 _ _ _ | C5 _ _ _ C5 _ _ _ B-4^ _ _ _ B-4 _ _ _
+| C5 _ _ _ D5 _ _ _ E-5 _ _ _ G4 _ _ _ | C5 _ _ _ G#4 _ _ _ G4 _ _ _ F4 _ _ _
+| E-4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-013
+Titel: An dir allein, an dir hab'
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 E:minor
+B4 _ _ _ | C5 _ _ _ A4 _ _ _ B4 _ _ _ G4 _ _ _ | A4 _ _ _ F#4 _ _ _ G4 _ _ _ A4 _ _ _
+| G4 _ _ _ _ _ _ _ F#4^ _ _ _ F#4 _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ B4 _ _ _ | A4 _ _ _ G#4 _ _ _ A4 _ _ _ C5 _ _ _
+| B4 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | C5 _ _ _ _ _ _ _ A4^ _ _ _ A4 _ _ _
+| G4 _ _ _ F#4 _ _ _ B4 _ _ _ E4 _ F#4 _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _
+
+# A-MCAU_KI1803-015
+Titel: Auferstehn, ja auferstehn
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 E-:major
+E-4 _ _ _ G4 _ G#4 _ B-4 _ _ _ G4 _ _ _ | G#4 _ _ _ B-4 _ _ _ C5 _ _ _ D5 _ _ _ | E-5^ _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ B-4 _ G#4 _ G4^ _ _ _ F4 _ _ _ | G4 _ _ _ A4 _ _ _ B-4 _ _ _ _ _ _ _
+| B-4^ _ _ _ B-4 _ _ _ C5 _ _ _ D5 _ _ _ | E-5 _ _ _ D5 _ _ _ C5 _ _ _ _ _ _ _
+| B-4^ _ _ _ E-5 _ _ _ F5 _ _ _ D5 _ _ _ | E-5^ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-024
+Titel: Besitz' ich nur ein ruhiges Gewissen
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 C:major
+G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ D5 _ _ _ E5 _ _ _ E5 _ _ _ | D5 _ _ _ D5 _ _ _ C5 _ _ _ _ _ _ _
+| B4^ _ _ _ C5 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ E5 _ _ _ D5 _ _ _ G4 _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ _ _ _ _ | B4^ _ _ _ C5 _ _ _ A4 _ _ _ G4 _ _ _
+| F4 _ _ _ D4 _ _ _ E4 _ _ _ D4 _ _ _ | C4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-037
+Titel: Des Ewigen und der Sterbl.
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+3/4 G:major
+D4 _ _ _ | G4 _ _ _ _ _ A4 _ G4 _ _ _ | E5 _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ B4 _ _ _
+| A4 _ _ _ _ _ _ _ A4 _ _ _ | A4 _ _ _ _ _ G4 _ F#4 _ _ _
+| G4 _ _ _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ G4 _ _ _
+| C5 _ _ _ _ _ _ _ B4 _ _ _ | A4 _ _ _ _ _ _ _ G4^ _ _ _
+
+# A-MCAU_KI1803-038
+Titel: Die Himmel rühmen des Ewigen
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+3/4 D:major
+D4 _ _ _ F#4 _ _ _ D4 _ _ _ | A4 _ _ _ A4 _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _
+| C#5 _ _ _ _ _ _ _ A4^ _ _ _ | A4 _ _ _ D5 _ _ _ A4 _ _ _
+| G4 _ _ _ F#4 _ _ _ E4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| B4 _ _ _ B4 _ _ _ B4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _
+| C#5 _ _ _ _ _ _ _ A4^ _ _ _ | A4 _ _ _ D5 _ _ _ A4 _ _ _
+| B4 _ _ _ _ _ _ _ E5 _ _ _ | A4 _ _ _ _ _ _ _ C#5 _ _ _
+| D5^ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-039
+Titel: Diese Samen segne Gott
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 A:minor
+A4 _ _ _ B4 _ _ _ C5 _ _ _ G4 _ _ _ | A4 _ _ _ G4 _ F4 _ E4^ _ _ _ _ _ _ _ | D4 _ _ _ D4 _ _ _ E4 _ F4 _ G4 _ _ _
+| F4 _ _ _ E4 _ _ _ D4 _ _ _ _ _ _ _ | C4^ _ _ _ _ _ _ _ E4 _ _ _ G4 _ _ _
+| F#4 _ _ _ F#4 _ _ _ F#4 _ G#4 _ A4 _ _ _ | G#4^ _ _ _ _ _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ D5 _ _ _ E5 _ _ _ A4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-042
+Titel: Dir versöhnt von deinem
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 E:minor
+E4 _ _ _ F#4 _ _ _ G4 _ _ _ G4 _ _ _ | A4 _ _ _ A4 _ _ _ B4 _ _ _ B4^ _ _ _ | E4 _ _ _ F#4 _ _ _ G4 _ _ _ G4 _ _ _
+| A4 _ _ _ A4 _ _ _ B4 _ _ _ B4^ _ _ _ | D5 _ _ _ D5 _ _ _ C5 _ _ _ C5 _ _ _
+| B4 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _ | B4 _ _ _ B4 _ _ _ C5 _ _ _ C5 _ _ _
+| B4 _ _ _ B4 _ A4 _ G#4 _ F#4 _ E4^ _ _ _ | A4 _ _ _ B4 _ _ _ C5 _ _ _ B4 _ _ _
+| A4 _ _ _ G#4 _ _ _ A4 _ _ _ A4^ _ _ _ | A4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _ | A4 _ _ _ A4 _ _ _ B4 _ A4 _ G4 _ _ _
+| F#4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-054
+Titel: Es jauchze Gott und preise
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+3/4 G:major
+G4 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ F#4 _ _ _ G4 _ _ _
+| A4 _ _ _ _ _ B4 _ A4 _ G4 _ | F#4 _ _ _ G4 _ _ _ E4 _ _ _
+| D4^ _ _ _ _ _ _ _ _ _ _ _ | D5 _ _ _ D5 _ _ _ D5 _ _ _
+| D5 _ _ _ _ _ _ _ B4 _ _ _ | C5 _ _ _ _ _ _ _ D5 _ _ _
+| B4 _ _ _ _ _ _ _ A4^ _ _ _ | D4 _ _ _ E4 _ _ _ F#4 _ _ _
+| G4 _ _ _ _ _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-059
+Titel: Gebeugte Sünder hört!
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 G:minor
+G4 _ _ _ | F#4 _ _ _ G4 _ A4 _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4^ _ _ _ A4 _ _ _ | B-4 _ _ _ C5 _ _ _ D5 _ _ _ E5 _ _ _
+| D5 _ _ _ C#5 _ _ _ D5^ _ _ _ B-4 _ _ _ | C5 _ _ _ D5 _ _ _ E-5 _ _ _ C5 _ _ _
+| D5^ _ _ _ F4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4 _ C5 _ D5 _ _ _ C5 _ _ _ _ _ _ _
+| B-4^ _ _ _ G4 _ _ _ B-4 _ _ _ A4 _ _ _ | B-4 _ _ _ C5 _ _ _ D5^ _ _ _ _ _ _ _
+| G4 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ D5 _ _ _ G4 _ A4 _
+| B-4 _ _ _ A4 _ _ _ G4^ _ _ _
+
+# A-MCAU_KI1803-062
+Titel: Gepriesen sey Gott dein Erbarmen
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 D:major
+[: D4 _ _ _ F#4 _ _ _ G4 _ _ _ | A4 _ _ _ F#4 _ _ _ B4 _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ F#4^ _ _ _ D5 _ _ _
+| C#5 _ _ _ B4 _ _ _ E5 _ _ _ A4 _ B4 _ | C#5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ :]
+| A4 _ _ _ F#4 _ _ _ B4 _ _ _ C#5 _ _ _ | D5 _ _ _ _ _ _ _ D5^ _ _ _ _ _ _ _
+| B4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _
+| F#4 _ _ _ B4 _ _ _ A4 _ _ _ G#4 _ _ _ | A4^ _ _ _ _ _ _ _ F#4 _ _ _ D4 _ _ _
+| G4 _ _ _ A4 _ _ _ B4 _ _ _ _ _ _ _ | A4^ _ _ _ _ _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ E5 _ D5 _ C#5 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ B4 _ _ _ E5 _ _ _
+| D5 _ _ _ C#5 _ _ _ D5^ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-076
+Titel: Herr! lehre mich, wenn ich der Tugend
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 G:major
+G4 _ _ _ A4 _ _ _ F#4 _ _ _ | G4^ _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ B4 _ _ _ G4 _ _ _ _ _ _ _
+| F#4^ _ _ _ A4 _ _ _ G4 _ _ _ E4 _ _ _ | F#4 _ _ _ D4 _ _ _ G4 _ _ _ A4 _ _ _
+| B4 _ _ _ D5 _ _ _ C5 _ _ _ _ _ _ _ | B4^ _ _ _ A4 _ _ _ B4 _ _ _ G4 _ _ _
+| A4 _ _ _ G4 _ _ _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ A4 _ _ _ B4 _ _ _ G#4 _ _ _
+| A4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _ | D5 _ _ _ C5 _ _ _ B4 _ _ _ _ _ _ _
+| A4^ _ _ _ A4 _ _ _ C5 _ _ _ A4 _ _ _ | B4 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _
+| A4 _ _ _ B4 _ _ _ G4 _ _ _ _ _ _ _ | F#4^ _ _ _ B4 _ _ _ G4 _ _ _ A4 _ _ _
+| F#4 _ _ _ G4 _ A4 _ B4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-078
+Titel: Ich bin ein Christ! mein
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 F:major
+C5 _ _ _ A4 _ _ _ B-4 _ _ _ | C5^ _ _ _ F4 _ _ _ E4 _ _ _ F4 _ _ _ | G4 _ _ _ F4 _ _ _ B-4 _ _ _ A4 _ _ _
+| G4^ _ _ _ G4 _ _ _ C5 _ _ _ G4 _ _ _ | A4 _ _ _ F4 _ _ _ E4 _ _ _ D4 _ _ _
+| C4^ _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | G4 _ _ _ B-4 _ _ _ A4 _ _ _ C5 _ _ _
+| B-4^ _ _ _ G4 _ _ _ A4 _ _ _ D5 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-079
+Titel: Ich bin’s voll Zuversicht
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 A:major
+E4 _ _ _ | A4 _ _ _ C#5 _ _ _ B4 _ _ _ D5 _ _ _ | C#5 _ _ _ B4 _ A4 _ G#4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ C#5 _ _ _ B4 _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ F#4 _ E4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ E4 _ _ _ B4 _ _ _ A4 _ _ _ | G#4 _ F#4 _ E4 _ F#4 _ G#4 _ A4 _ B4 _ C#5 _
+| D5 _ _ _ _ _ _ _ C#5^ _ _ _ _ _ _ _ | A4 _ _ _ B4 _ C#5 _ A4 _ _ _ G#4 _ G#4 _
+| A4^ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-083
+Titel: Ich will mein ganzes Herz
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 G:major
+D4 _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ A4^ _ _ _ B4 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ B4 _ _ _ | G4 _ _ _ _ _ _ _ F#4^ _ _ _ A4 _ _ _
+| B4 _ _ _ E4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ _ _ _ _ E4 _ _ _ _ _ _ _
+| D4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | D5 _ _ _ B4 _ _ _ A4 _ _ _ G#4 _ _ _
+| A4^ _ _ _ B4 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ B4 _ _ _ G4 _ _ _ _ _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | G4 _ _ _ _ _ _ _ A4 _ _ _ _ _ _ _
+| F#4 _ _ _ _ _ _ _ G4 _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-101
+Titel: Mein Leben ist ein Prüfungs-Stand
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 E:minor
+B4 _ _ _ | G4 _ _ _ E4 _ _ _ F#4 _ _ _ A4 _ _ _ | G4 _ _ _ G4 _ _ _ F#4^ _ _ _ B4 _ _ _
+| G4 _ _ _ C5 _ _ _ A4 _ _ _ D5 _ _ _ | B4 _ _ _ B4 _ _ _ A4^ _ _ _ A4 _ _ _
+| A4 _ _ _ A4 _ _ _ B4 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ B4 _ _ _ D5 _ _ _ A4 _ _ _ | B4 _ _ _ D5 _ _ _ G4 _ _ _ G4 _ _ _
+| F#4^ _ _ _ A4 _ _ _ F#4 _ _ _ A4 _ _ _ | B4 _ _ _ B4 _ _ _ B4 _ _ _ A4 _ _ _
+| B4^ _ _ _ E-5 _ _ _ E5 _ _ _ B4 _ _ _ | C5 _ _ _ A4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ _ _ _ _ E4^ _ _ _ B4 _ _ _ | E5 _ _ _ B4 _ _ _ C5 _ _ _ A4 _ _ _
+| D5 _ _ _ D5 _ C5 _ B4^ _ _ _ B4 _ _ _ | A4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4 _ _ _ F#4 _ _ _ E4^ _ _ _
+
+# A-MCAU_KI1803-104a
+Titel: Nie will ich dem zu schaden
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 G:major
+D5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ D4 _ _ _ | E4 _ _ _ E4 _ _ _ E4 _ _ _ _ _ _ _
+| D4^ _ _ _ G4 _ _ _ F#4 _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ A4 _ _ _
+| F#4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ D5 _ _ _ C5 _ _ _ _ _ _ _
+| B4^ _ _ _ A4 _ _ _ B4 _ _ _ D5 _ _ _ | E5 _ _ _ A4 _ _ _ G4^ _ _ _
+
+# A-MCAU_KI1803-104b
+Titel: Nie will ich dem zu schaden
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 G:major
+D5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ A4 _ G4 _ | F#4 _ _ _ G4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ F#4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ D4 _ _ _
+| G4 _ _ _ A4 _ _ _ B4 _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| A4^ _ _ _ B4 _ C5 _ D5 _ _ _ G4 _ A4 _ | B4 _ _ _ A4 _ _ _ G4^ _ _ _
+
+# A-MCAU_KI1803-114
+Titel: O Herr mein Gott! Durch den ich bin
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 C:minor
+C4 _ _ _ E-4 _ _ _ F4 _ _ _ | G4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _
+| C5^ _ _ _ E-5 _ _ _ B-4 _ _ _ G#4 _ _ _ | G4 _ _ _ B-4 _ _ _ C5 _ _ _ B-4 _ _ _
+| G#4 _ _ _ G4 _ _ _ F4 _ _ _ _ _ _ _ | E-4^ _ _ _ G4 _ _ _ C5 _ _ _ B-4 _ _ _
+| G#4 _ _ _ F4 _ _ _ B-4 _ _ _ G#4 _ _ _ | G4^ _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ D5 _ _ _ E-5 _ _ _ D5 _ _ _ | C5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-123
+Titel: Rühmt Christen euren Gott
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 D:major
+D4 _ _ _ F#4 _ _ _ E4 _ _ _ | F#4 _ _ _ G4 _ _ _ A4 _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _ _ _ _ _
+| D5^ _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _ | E5 _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ C#5 _ _ _ B4 _ _ _ _ _ _ _ | A4^ _ _ _ E4 _ _ _ E4 _ _ _ F#4 _ _ _
+| G4 _ _ _ A4 _ _ _ B4 _ _ _ E4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _ _ _ _ _
+| E4^ _ _ _ E4 _ _ _ F#4 _ _ _ G4 _ _ _ | A4 _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ G4 _ _ _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-142
+Titel: Wer bin ich von Natur
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 D:minor
+A4 _ _ _ F4 _ _ _ E4 _ _ _ | F4 _ _ _ G4 _ _ _ A4^ _ _ _ D5 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _ C5 _ _ _
+| B-4 _ _ _ _ _ _ _ A4^ _ _ _ A4 _ _ _ | F4 _ _ _ G4 _ _ _ A4 _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ G4 _ _ _ A4 _ _ _ B-4 _ _ _
+| C5 _ _ _ A4 _ _ _ G4^ _ _ _ A4 _ _ _ | F4 _ _ _ G4 _ _ _ A4 _ _ _ F4 _ _ _
+| E4 _ _ _ D4 _ _ _ C4^ _ _ _ E4 _ _ _ | F4 _ _ _ G4 _ _ _ A4 _ _ _ D4 _ _ _
+| G4 _ _ _ F4 _ _ _ E4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-144
+Titel: Wer hat den Glauben, dessen Früchte
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 E:minor
+B4 _ _ _ A4 _ _ _ F#4 _ _ _ | G4 _ _ _ E4 _ _ _ E-4 _ _ _ E4 _ _ _ | G4 _ _ _ _ _ _ _ F#4^ _ _ _ A4 _ _ _
+| G4 _ _ _ B4 _ _ _ A4 _ _ _ C5 _ _ _ | B4 _ _ _ A4 _ _ _ G4^ _ _ _ D5 _ _ _
+| B4 _ _ _ G4 _ _ _ A4 _ _ _ F#4 _ _ _ | G4 _ _ _ B4 _ _ _ G4 _ _ _ _ _ _ _
+| F#4^ _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | B4 _ _ _ E4 _ F#4 _ G4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_KI1803-154
+Titel: Wo sind die Weisen, die mich
+Verfasser: Johann Christian Kittel, Vierstimmige Choräle, 1803
+
+4/4 C:major
+[: G4 _ _ _ C5 _ _ _ C5 _ _ _ | B4 _ _ _ E4 _ _ _ A4 _ _ _ A4 _ _ _ | G4 _ _ _ C4^ _ _ _ _ _ _ _ C4 _ _ _
+| F4 _ _ _ F4 _ _ _ E4 _ F4 _ G4 _ _ _ | A4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ :] D4 _ _ _ G4 _ _ _ G4 _ _ _ | A4 _ _ _ B4 _ _ _ C5 _ _ _ C5 _ _ _
+| C5 _ _ _ _ _ _ _ B4^ _ _ _ D5 _ _ _ | B4 _ _ _ G4 _ _ _ C5 _ _ _ B4 _ _ _
+| A4 _ _ _ A4 _ _ _ G4^ _ _ _ G4 _ _ _ | C5 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ E5 _ D5 _ C5 _ B4 _ _ _ _ _ _ _ | G4^ _ _ _ G4 _ _ _ E4 _ _ _ F4 _ _ _
+| G4 _ _ _ C4 _ _ _ F4 _ E4 _ D4 _ _ _ | C4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _

@@ -1,0 +1,289 @@
+# 16 Melodien; Herkunft, Lizenz und Bearbeitung: hymns/README.md
+
+# 012_Den_prægtig'_Soel_ſom_heele_Verden_glæder
+Titel: Den prægtig' Soel som heele Verden glæder
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 C:dorian
+C5 _ _ _ | C5 _ _ _ _ _ B4 _ | C5 _ _ _ G4 _ _ _
+| G4 _ _ _ _ _ F4 _ | G4 _ F4 _ E-4 _ _ _
+| D4 _ _ _ _ _ _ _ | C4^ _ _ _ D4 _ _ _
+| E-4 _ _ _ F4 _ _ _ | G4 _ _ _ _ _ A4 _
+| B-4 _ _ _ A4 _ _ _ | B4 _ _ _ _ _ C5 _
+| D5 _ _ _ D5^ _ _ _ | _ _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ | D5 _ _ _ _ _ C5 _
+| B-4 _ _ _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _
+| G4^ _ _ _ G4 _ _ _ | G4 _ _ _ G#4 _ _ _
+| B-4 _ _ _ _ _ G#4 _ | G4 _ _ _ F4 _ _ _
+| G#4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _
+| E-4^ _ _ _ D4 _ _ _ | E-4 _ _ _ F4 _ _ _
+| G4 _ _ _ A4 _ _ _ | B-4 _ _ _ B4 _ _ _
+| C5 _ _ _ E-5 _ _ _ | D5 _ _ _ D5^ _ _ _
+| _ _ _ _ C5 _ _ _ | C5 _ _ _ _ _ B4 _
+| C5^ _ _ _
+
+# 015_Eet_er_nødigt_dette_eene
+Titel: Eet er nødigt, dette eene
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 A:major
+[: A4 _ _ _ G#4 _ F#4 _ | E4 _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _
+| B4 _ _ _ A4^ _ _ _ | B4 _ _ _ B4 _ _ _
+| C#5 _ _ _ B4 _ A4 _ | G#4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _ | _ _ _ _ :] E4 _ _ _
+| A4 _ _ _ B4 _ B4 _ | C#5 _ _ _ B4 _ A4 _
+| D5 _ _ _ C#5 _ D5 _ | B4 _ _ _ B4^ _ _ _
+| _ _ _ _ B4 _ _ _ | C#5 _ _ _ E-5 _ E-5 _
+| E5 _ _ _ E-5 _ C#5 _ | B4 _ _ _ A4 _ G#4 _
+| F#4 _ _ _ E4^ _ _ _ | _ _ _ _ E4 _ _ _
+| A4 _ _ _ E4 _ G4 _ | F#4 _ _ _ D5 _ C#5 _
+| B4 _ _ _ B4 _ A4 _ | G#4^ _ _ _ E5 _ _ _
+| A4 _ _ _ B4 _ C#5 _ | D5 _ _ _ C#5 _ D5 _
+| C#5 _ _ _ B4 A4 B4 _ | A4^ _ _ _ _ _ _ _
+
+# 023_Gud_Fader_udi_Himmerig
+Titel: Gud Fader udi Himmerig
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 E:minor
+E4 _ _ _ | E4 _ _ _ E4 _ _ _ | B4 _ _ _ C5 _ _ _
+| D5 _ _ _ B4 _ A4 _ | G4^ _ _ _ A4 _ _ _
+| B4 _ _ _ B4 _ _ _ | C5 _ _ _ D5 _ _ _
+| B4 _ _ _ _ _ _ _ | B4^ _ _ _ G4 _ _ _
+| A4 _ _ _ B4 _ _ _ | E4 _ _ _ A4 _ _ _
+| G4 _ _ _ E4 _ _ _ | D4^ _ _ _ E4 _ _ _
+| G4 _ _ _ E4 _ _ _ | F#4 _ _ _ E-4 _ _ _
+| E4 _ _ _ _ _ _ _ | E4^ _ _ _
+
+# 030_Herre_Jeſu_Chriſt!_ſand_Menneſke
+Titel: Herre Jesu Christ! sand Menneske
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 D:major
+D4 _ _ _ | D4 _ _ _ D4 _ _ _ | A4 _ _ _ A4 _ _ _
+| B4 _ _ _ B4 _ _ _ | A4^ _ _ _ A4 _ _ _
+| A4 _ _ _ D5 _ _ _ | C#5 _ _ _ A4 _ _ _
+| B4 _ _ _ B4 _ _ _ | A4^ _ _ _ A4 _ _ _
+| D5 _ _ _ C#5 _ _ _ | B4 _ _ _ A4 _ _ _
+| B4 _ _ _ G4 _ _ _ | F#4^ _ _ _ F#4 _ _ _
+| B4 _ _ _ B4 _ _ _ | A4 _ _ _ F#4 _ _ _
+| G4 _ _ _ E4 _ _ _ | D4^ _ _ _
+
+# 040_J_Jeſu_Navn_ſkal_ald_vor
+Titel: I Jesu Navn skal ald vor
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 G:minor
+B-4 _ _ _ | A4 _ _ _ G4 _ _ _ | F#4^ _ _ _ F#4 _ _ _
+| G4 _ _ _ A4 _ _ _ | B-4 _ _ _ C5 _ _ _
+| D5^ _ _ _ A4 _ _ _ | B-4 _ _ _ G4 _ _ _
+| C5 _ _ _ B-4 _ _ _ | A4 _ _ _ G4 _ _ _
+| F4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _
+| B-4 _ _ _ C5 _ _ _ | D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _
+| A4 _ _ _ _ _ _ _ | A4 _ _ _ A4 _ _ _
+| A4^ _ _ _ _ _ _ _ | B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ _ _ _ _ | C5 _ _ _ B-4 _ _ _
+| A4^ _ _ _ A4 _ _ _ | B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ _ _ | B-4^ _ _ _ B-4 _ _ _
+| C5 _ _ _ D5 _ _ _ | C5 _ _ _ C5 _ _ _
+| B-4^ _ _ _ _ _ _ _ | D5 _ _ _ E-5 _ _ _
+| F5 _ _ _ B-4 _ _ _ | A4 _ _ _ B-4 _ _ _
+| C5^ _ _ _ _ _ _ _ | D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ G4 _ _ _ | F#4 _ _ _ G4 _ _ _
+| A4^ _ _ _ _ _ _ _ | D4 _ _ _ E4 _ _ _
+| F#4 _ _ _ G4 _ _ _ | B-4 _ _ _ A4 _ _ _
+| G4^ _ _ _
+
+# 043_Jeg_raaber_faſt_o_Herre!
+Titel: Jeg raaber fast o Herre!
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 D:dorian
+A4 _ _ _ | D4 _ _ _ E4 _ _ _ | F4 _ _ _ E4 _ _ _
+| D4 _ _ _ _ _ _ _ | C4^ _ _ _ F4 _ _ _
+| D4 _ _ _ E4 _ _ _ | F4 _ _ _ G4 _ _ _
+| A4^ _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ _ _
+| C5 _ _ _ D5 _ _ _ | B4 _ _ _ _ _ _ _
+| A4^ _ _ _ D5 _ _ _ | C5 _ _ _ A4 _ _ _
+| C5 _ _ _ B4 _ _ _ | A4^ _ _ _ A4 _ _ _
+| C5 _ _ _ A4 _ _ _ | G4 _ _ _ F4 _ _ _
+| E4 _ _ _ _ _ _ _ | D4^ _ _ _ G4 _ _ _
+| G4 _ _ _ E4 _ _ _ | F4 _ _ _ D4 _ _ _
+| C4^ _ _ _ A4 _ _ _ | F4 _ _ _ G4 _ _ _
+| A4 _ _ _ B-4 _ _ _ | G4 _ _ _ _ _ _ _
+| F4^ _ _ _ G4 _ _ _ | A4 _ _ _ F4 _ _ _
+| G4 _ _ _ E4 _ _ _ | D4^ _ _ _
+
+# 049_Jeſu!_din_ſøde_Foreening
+Titel: Jesu! din søde Foreening
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+3/4 F:major
+[: F4 _ _ _ G4 _ _ _ A4 _ _ _ | A4 _ _ _ G4 _ _ _ C5 _ _ _ | D5 _ _ _ C5 _ _ _ D5 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4^ _ _ _ | G4 _ _ _ A4 _ _ _ B-4 _ _ _
+| A4 _ _ _ G4 _ _ _ C5 _ _ _ | C5 _ _ _ D5 _ _ _ B4 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ :] | G4 _ _ _ A4 _ _ _ B-4 _ _ _
+| B-4 _ _ _ A4 _ _ _ A4 _ _ _ | D5 _ _ _ C#5 _ _ _ D5 _ _ _
+| C#5 _ _ _ _ _ _ _ A4^ _ _ _ | A4 _ _ _ D5 _ _ _ E5 _ _ _
+| F5 _ _ _ E5 _ _ _ D5 _ _ _ | A4 _ _ _ D5 _ _ _ C#5 _ _ _
+| D5^ _ _ _ _ _ _ _ _ _ _ _ | C5 _ _ _ A4 _ _ _ B-4 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ | D5 _ _ _ C5 _ _ _ B-4 _ _ _
+| A4 _ _ _ _ _ _ _ G4^ _ _ _ | A4 _ _ _ G4 _ _ _ F4 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ | A4 _ _ _ B-4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _
+
+# 051_Jeſu!_dine_dybe_Vunder_Den_brugelige_Mel
+Titel: Jesu! dine dybe Vunder Den brugelige Mel.
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 G:dorian
+[: D5 _ _ _ A4 _ _ _ | A4 _ _ _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _
+| G4 _ _ _ _ _ _ _ | F#4^ _ _ _ _ _ _ _
+| A4 _ _ _ B-4 _ _ _ | C5 _ _ _ B-4 _ _ _
+| A4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ :]
+| D5 _ _ _ D5 _ _ _ | F5 _ _ _ B-4 _ _ _
+| D5 _ _ _ C5 _ _ _ | B-4^ _ _ _ _ _ _ _
+| A4 _ _ _ A4 _ _ _ | C5 _ _ _ F4 _ _ _
+| A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _
+| C5 _ _ _ C5 _ _ _ | D5 _ _ _ E5 _ _ _
+| F5 _ _ _ F5 _ _ _ | E5 _ _ _ _ _ _ _
+| D5^ _ _ _ _ _ _ _ | G4 _ _ _ G4 _ _ _
+| A4 _ _ _ B-4 _ _ _ | C5 _ _ _ B-4 _ _ _
+| A4 _ _ _ _ _ _ _ | G4^ _ _ _ _ _ _ _
+
+# 054_Jeſu!_ſøde_hukommelſe
+Titel: Jesu! søde hukommelse
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 A:dorian
+E4 _ _ _ | A4 _ _ _ G#4 _ _ _ | A4 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ | G#4^ _ _ _ B4 _ _ _
+| C5 _ _ _ D5 _ _ _ | E5 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ | C5^ _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ | G4 _ _ _ E4 _ _ _
+| G4 _ _ _ F#4 _ _ _ | E4^ _ _ _ C5 _ _ _
+| E5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _
+| A4 _ _ _ G#4 _ _ _ | A4^ _ _ _
+
+# 066_Med_Sorgen_og_Klagen_hold_Maade
+Titel: Med Sorgen og Klagen hold Maade
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 F:major
+F4 _ _ _ | B-4 _ _ _ G4 _ G4 _ | A4 _ _ _ G4 _ F4 _
+| G4 _ _ _ _ _ _ _ | F4^ _ _ _ F4 _ _ _
+| G4 _ _ _ A4 _ A4 _ | C5 _ _ _ B-4 _ A4 _
+| G4 _ _ _ _ _ _ _ | A4^ _ _ _ F4 _ _ _
+| A4 _ _ _ G4 _ G4 _ | F4 _ _ _ E4 _ C4 _
+| D4 _ _ _ _ _ _ _ | C4^ _ _ _ C5 _ _ _
+| D5 _ _ _ B-4 _ B-4 _ | C5 _ _ _ B-4 _ A4 _
+| G4 _ _ _ _ _ _ _ | F4^ _ _ _
+
+# 072_Naglet_til_et_Kors_paa_Jorden
+Titel: Naglet til et Kors paa Jorden
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 A:minor
+E5 _ _ _ F5 _ _ _ | D5 _ _ _ C5 _ _ _ | B4 _ _ _ _ _ D5 _
+| C5 B4 A4 _ A4^ _ _ _ | C5 _ _ _ B4 _ _ _
+| C#5 _ _ _ D5 _ _ _ | C5 _ B4 _ C5 _ _ _
+| C5 _ _ _ B4^ _ _ _ | D5 _ _ _ E5 _ _ _
+| F5 _ _ _ E5 _ _ _ | D5 _ C5 _ D5 _ _ _
+| C5^ _ _ _ _ _ _ _ | B-4 _ _ _ B-4 _ _ _
+| A4 _ _ _ G4 _ _ _ | C5 _ _ _ _ _ D5 _
+| B-4 _ _ _ A4^ _ _ _ | D5 _ _ _ C5 _ _ _
+| B4 _ _ _ _ _ A4 G#4 | A4 _ _ B4 C5 _ _ _
+| C5 _ _ _ B4^ _ _ _ | A4 _ _ _ F5 _ _ _
+| E5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 A4 B4 _
+| A4^ _ _ _ _ _ _ _
+
+# 085_Dm_Himmeriges_Rige_ſaa_ville_vi_tale
+Titel: Om Himmeriges Rige, saa ville vi tale
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 E:phrygian
+A4 _ _ _ | A4 _ _ _ A4 _ _ _ | C5 _ _ _ A4 _ _ _
+| G4 _ _ _ F4 _ _ _ | E4^ _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ | G4 _ _ _ E4 _ _ _
+| F4 _ _ _ D4 _ _ _ | C4^ _ _ _ C5 _ _ _
+| B4 _ _ _ C5 _ _ _ | D5 _ _ _ B4 _ _ _
+| A4 _ _ _ _ _ _ _ | G4^ _ _ _ G4 _ _ _
+| E4 _ _ _ E4 _ _ _ | G4 _ _ _ F4 _ _ _
+| E4 _ _ _ D4 _ _ _ | C4^ _ _ _ G4 _ _ _
+| G4 _ _ _ G4 _ _ _ | A4 _ _ _ B4 _ _ _
+| A4 _ _ _ G#4 _ _ _ | A4^ _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ | G4 _ _ _ A4 _ _ _
+| F4 _ _ _ _ _ _ _ | E4^ _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ | G4 _ _ _ E4 _ _ _
+| D4 _ _ _ _ _ _ _ | E4^ _ _ _
+
+# 089_Rind_nu_op_i_Jeſu_Ravn
+Titel: Rind nu op i Jesu Navn
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 C:minor
+C4 _ _ _ D4 _ _ _ | E-4 _ _ _ C4 _ _ _ | G4 _ _ _ C5 _ _ _
+| B4^ _ _ _ _ _ _ _ | E-5 _ _ _ D5 _ _ _
+| C5 _ _ _ C5 _ _ _ | B-4 _ _ _ G4 _ _ _
+| G#4 _ _ _ F4^ _ _ _ | B-4 _ _ _ F4 _ _ _
+| G4 _ _ _ G4 _ _ _ | F4 _ _ _ E-4 _ _ _
+| D4 _ _ _ D4^ _ _ _ | E-4 _ _ _ D4 _ _ _
+| C4 _ _ _ G4 _ _ _ | G4 _ _ _ F#4 _ _ _
+| G4^ _ _ _ _ _ _ _ | G4 _ _ _ G#4 _ _ _
+| B-4 _ _ _ B-4 _ _ _ | C5 _ _ _ D5 _ _ _
+| E-5 _ _ _ E-5^ _ _ _ | B-4 _ _ _ G#4 _ _ _
+| G4 _ _ _ G4 _ _ _ | F4 _ _ _ F4 _ _ _
+| E-4^ _ _ _ _ _ _ _ | B-4 _ _ _ G#4 _ _ _
+| G4 _ _ _ C5 _ _ _ | B4 _ _ _ C5 _ _ _
+| D5 _ _ _ D5^ _ _ _ | E-5 _ _ _ C5 _ _ _
+| B4 _ _ _ C5 _ _ _ | C5 _ _ _ B4 _ _ _
+| C5^ _ _ _ _ _ _ _
+
+# 093_Store_Prophete_med_himmelſke
+Titel: Store Prophete med himmelske
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+3/4 F:major
+[: F4 _ _ _ A4 _ _ _ C5 _ _ _ | A4 _ _ _ G4 _ _ _ F4 _ _ _ | G4 _ _ _ A4 _ _ _ B-4 _ _ _
+| A4 _ _ _ _ _ _ _ A4^ _ _ _ | A4 _ _ _ A4 _ _ _ G4 _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ | C5 _ _ _ D5 _ _ _ B4 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ :] | C5 _ _ _ C5 _ _ _ A4 _ _ _
+| D5 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ B-4 _ _ _ A4 _ _ _
+| G4 _ _ _ _ _ _ _ G4^ _ _ _ | B-4 _ _ _ B-4 _ _ _ C5 _ _ _
+| A4 _ _ _ G4 _ _ _ F4 _ _ _ | D4 _ _ _ G4 _ _ _ E4 _ _ _
+| F4 _ _ _ _ _ _ _ F4^ _ _ _
+
+# 095_Udi_din_ſtore_Vrede
+Titel: Udi din store Vrede
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 E:minor
+E4 _ _ _ | E4 _ _ _ E4 _ _ _ | E4 _ _ _ D4 _ _ _
+| A4 _ _ _ _ _ _ _ | G4^ _ _ _ G4 _ _ _
+| B4 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _
+| A4 _ _ _ _ _ _ _ | G4^ _ _ _ D4 _ _ _
+| E4 _ _ _ G4 _ _ _ | F#4 _ _ _ E4 _ _ _
+| B4^ _ _ _ B4 _ _ _ | D5 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ | G4 _ _ _ E4^ _ _ _
+| _ _ _ _ A4 _ _ _ | A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ E4 _ _ _ | F#4 _ _ _ D4^ _ _ _
+| _ _ _ _ B4 _ _ _ | B4 _ _ _ G4 _ _ _
+| A4 _ _ _ F#4 _ _ _ | E4^ _ _ _
+
+# 096_Vi_takke_dig_o_Gud!_vor_Fnder
+Titel: Vi takke dig o Gud! vor Fader
+Verfasser: Niels Schiørring, Choral-Bog, 1783
+
+2/4 G:minor
+G4 _ _ _ | G4 _ _ _ D5 _ _ _ | B-4 _ _ _ C5 _ _ _
+| A4 _ _ _ A4 _ _ _ | F#4 _ _ _ G4 _ _ _
+| B-4 _ _ _ _ _ _ _ | A4^ _ _ _ B-4 _ _ _
+| C5 _ _ _ D5 _ _ _ | D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ G4 _ _ _ | A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ _ _ _ _ | G4^ _ _ _ B-4 _ _ _
+| B-4 _ _ _ A4 _ _ _ | C5 _ _ _ D5 _ _ _
+| C5 _ _ _ C5 _ _ _ | D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ _ _ _ _ | A4^ _ _ _ B-4 _ _ _
+| C5 _ _ _ B-4 _ _ _ | A4 _ _ _ _ _ _ _
+| G4^ _ _ _

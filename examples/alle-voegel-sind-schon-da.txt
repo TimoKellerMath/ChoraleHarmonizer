@@ -1,0 +1,14 @@
+# Volkslied im Token-Format des Datensatzes (melody_input.py): ein Token je Sechzehntel.
+# Die Viertelpause nach „alle“ und „Schalle“ ist zum Schlusston geschlagen; dort steht die Fermate.
+#     python chorale_harmonizer.py examples/alle-voegel-sind-schon-da.txt --seed 0
+Titel: Alle Vögel sind schon da
+Verfasser: Volksweise, Text: August Heinrich Hoffmann von Fallersleben
+Text: Al- le Vö- gel sind schon _ da, al- le Vö- gel, al- le. Welch ein Sin- gen, Mu- si- _ ziern, Pfei- fen, Zwit- schern, Ti- ri- _ liern! Früh- ling will nun ein- mar- _ schiern, kommt mit Sang und Schal- le.
+
+4/4 D:major
+D4 _ _ _ _ _ F#4 _ A4 _ _ _ D5 _ _ _ | B4 _ _ _ D5 _ B4 _ A4^ _ _ _ _ _ _ _
+ | G4 _ _ _ _ _ A4 _ F#4 _ _ _ D4 _ _ _ | E4 _ _ _ _ _ _ _ D4^ _ _ _ _ _ _ _
+ | A4 _ _ _ A4 _ _ _ G4 _ _ _ G4 _ _ _ | F#4 _ _ _ A4 _ F#4 _ E4^ _ _ _ _ _ _ _
+ | A4 _ _ _ A4 _ _ _ G4 _ _ _ G4 _ _ _ | F#4 _ _ _ A4 _ F#4 _ E4^ _ _ _ _ _ _ _
+ | D4 _ _ _ _ _ F#4 _ A4 _ _ _ D5 _ _ _ | B4 _ _ _ D5 _ B4 _ A4^ _ _ _ _ _ _ _
+ | G4 _ _ _ _ _ A4 _ F#4 _ _ _ D4 _ _ _ | E4 _ _ _ _ _ _ _ D4^ _ _ _ _ _ _ _

@@ -1,0 +1,17 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Wie soll
+# ich dich empfangen“, Fassung 273003675; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor
+# geschlagen.
+#     python chorale_harmonizer.py hymns/songs/wie-soll-ich-dich-empfangen.txt --seed 0
+Titel: Wie soll ich dich empfangen
+Verfasser: Johann Crüger, 1653, Text: Paul Gerhardt, 1653
+Text: Wie soll ich dich emp- fan- gen und wie be- gegn ich dir, O Je- su, Je- su, set- _ ze mir selbst die Fa- ckel bei, da- mit, was dich er- göt- ze, mir kund und wis- send sei.
+Text: o al- ler Welt Ver- lan- gen, o mei- ner See- len Zier?
+
+4/4 D:major
+[: D4 _ _ _ | F#4 _ _ _ G4 _ _ _ A4 _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ F#4^ _ _ _ G4 _ _ _
+| F#4 _ _ _ D4 _ _ _ E4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _ :] A4 _ _ _
+| D5 _ _ _ _ _ _ _ C#5 _ _ _ _ _ _ _ | B4 _ _ _ A4 _ _ _ A4 _ _ _ G#4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ F#4 _ _ _ | A4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ F#4 _ _ _ | D4 _ _ _ D4 _ _ _ E4 _ _ _ F#4 _ _ _
+| G4 _ _ _ _ _ _ _ F#4^ _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4 _ _ _ E4 _ _ _
+| D4^ _ _ _ _ _ _ _ _ _ _ _

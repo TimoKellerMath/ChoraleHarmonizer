@@ -28,47 +28,47 @@ sopran = {
 
 alt = {
   \partial 16*4 e'4 |
-  fis'4 gis'4 a'4 h'4 |
-  a'8 gis'16 fis'16 gis'4 a'4 a'4 |
-  h'8 a'8 gis'4 e'8 fis'8 gis'8 fis'8 |
-  e'8 fis'16 e'16 fis'4 e'4 e'8 d'8 |
-  cis'4 fis'4 e'8 fis'8 gis'8 fis'8 |
-  e'2 r4 gis'4 |
+  fis'4 gis'8 fis'8 e'8 d'8 cis'4~ |
+  cis'8 a'8 h'4 a'4 a'4 |
+  gis'8 a'8 gis'8 a'8 h'8 a'8 gis'4 |
+  gis'4 fis'4 e'4 e'4 |
+  cis'4 fis'4 e'4 e'8 fis'8 |
+  e'2 r4 gis'4~ |
   gis'8 fis'8 e'4 e'8 fis'8 gis'8 ais'8 |
-  h'4 gis'4 e'4 a'4 |
-  h'8 a'8 gis'8 fis'8 gis'8 fis'8 e'4 |
-  cis'8 d'4 h8 h4 cis'4 |
-  cis'8 fis'8 e'8 d'8 cis'8 fis'8 e'4 |
-  e'8 fis'8 gis'4 e'4 \bar "|."
+  h'4. gis'8 a'4 a'4 |
+  a'4 gis'8 fis'8 e'4 e'4 |
+  fis'4. dis'8 e'4 e'8 d'8 |
+  cis'8 fis'8 e'4 e'4 e'4 |
+  e'4 e'8 d'8 cis'4 \bar "|."
 }
 
 tenor = {
   \partial 16*4 a4 |
-  a4 d'4 e'4 e'4 |
-  h2 a4 e'8 fis'8 |
-  h8 cis'8 d'8 cis'8 h8 d'8 cis'8 d'8 |
-  e'8 cis'8 a8 d'8 h4 a8 h8 |
-  a4. gis8 a4 gis8 a8 |
-  h2 r4 cis'4 |
-  cis'8 d'8 cis'8 h8 a4 gis4 |
-  a4 gis4 a4 e'8 fis'8 |
-  h8 cis'8 h8 a8 h4. gis8 |
-  a8 gis8 fis4 e4 gis4 |
-  a8 d'8 cis'8 h8 a4 h4 |
-  a4 h4 cis'4 \bar "|."
+  a4 d'4 cis'8 h8 a8 gis8 |
+  a4 e'4 e'4 e'4 |
+  e'4 d'8 cis'8 e'4 e'4 |
+  e'4 h4 h4 a8 h8 |
+  a8 gis8 fis8 gis8 a4 a4 |
+  gis2 r4 cis'4 |
+  cis'4 h4 a4 e'4 |
+  fis'2 e'4 e'4 |
+  e'4 h8 a8 h4 a8 gis8 |
+  a8 gis8 fis8 h8 h4 a8 h8 |
+  a4 e'4 a4 h4 |
+  a8 gis16 fis16 gis4 e4 \bar "|."
 }
 
 bass = {
   \partial 16*4 a,4 |
-  d8 cis8 h,4 a,4 gis,8 a,8 |
-  h,4 e4 a,4_\fermata a4 |
-  gis8 fis8 e8 fis8 gis8 fis8 e8 d8 |
-  cis8 a,8 d4 e4_\fermata cis4 |
-  fis8 e8 d4 cis8 d8 e8 fis8 |
-  gis2_\fermata r4 eis4 |
+  d8 cis8 h,4 a,8 h,8 cis4 |
+  fis4 gis4 a4_\fermata a8 h8 |
+  cis'4 h8 a8 gis8 fis8 e8 d8 |
+  cis4 dis4 e4_\fermata cis4 |
+  fis8 e8 d4 a,8 h,8 a,8 d8 |
+  e2_\fermata r4 eis4 |
   fis4 gis4 a4 cis4 |
-  h,4 e4 a,4_\fermata a4 |
-  gis4 e4 e8 d8 cis4 |
+  h,4 e4 a,4_\fermata a,8 h,8 |
+  cis8 d8 e8 fis8 gis4 a4 |
   fis8 e8 dis8 h,8 e4_\fermata cis4 |
   fis4 gis4 a4 gis4 |
   a4 e4 a,4_\fermata \bar "|."
@@ -76,17 +76,17 @@ bass = {
 
 akkorde = \chordmode {
   \partial 16*4 a4
-  d4 gis4:dim/h a4 e4/gis
-  h4:m7 e4:7 a4 s4
-  e4/gis e4:7 e4/gis cis4:m/e
-  a4/cis d4 e4 a4/cis
-  fis4:m h4:m7/d a4/cis cis4:m/e
-  e4/gis s4 s4 cis4/eis
-  d4/fis cis4:m7/gis a4 cis4:m
-  h4:m7 e4:7 a4 s4
-  e4/gis e4 s4 cis4:m7
-  fis4:m s4 e4 cis4:m
-  fis4:m cis4:m7/gis a4 e4/gis
+  d4 gis4:dim/h a4 a4/cis
+  d4:maj7/fis e4:7/gis a4 s4
+  cis4:m e4:7/h e4/gis cis4:m/e
+  a4:maj7/cis h4:7/dis e4 a4/cis
+  fis4:m h4:m/d a4 s4
+  e4 s4 s4 cis4/eis
+  fis4:m e4/gis a4 cis4:m
+  h4:m s4 a4 s4
+  a4/cis e4 e4/gis a4
+  fis4:m dis4:dim e4 a4/cis
+  fis4:m e4/gis a4 e4/gis
   a4 e4 a4
 }
 
@@ -96,30 +96,30 @@ textA = \lyricmode {
 
 stufen = \lyricmode {
   "I"4
-  "IV"4 \markup \concat { "vii" \super "°6" }4 "I"4 \markup \concat { "V" \super "6" }4
-  \markup \concat { "ii" \super "7" }4 \markup \concat { "V" \super "7" }4 "I"4 \skip 4
-  \markup \concat { "V" \super "6" }4 \markup \concat { "V" \super "7" }4 \markup \concat { "V" \super "6" }4 \markup \concat { "iii" \super "6" }4
-  \markup \concat { "I" \super "6" }4 "IV"4 "V"4 \markup \concat { "I" \super "6" }4
-  "vi"4 \markup \concat { "ii" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "6" "5" } }4 \markup \concat { "I" \super "6" }4 \markup \concat { "iii" \super "6" }4
-  \markup \concat { "V" \super "6" }4 \skip 4 \skip 4 \markup \concat { "III" \super "6" }4
-  \markup \concat { "IV" \super "6" }4 \markup \concat { "iii" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "4" "3" } }4 "I"4 "iii"4
-  \markup \concat { "ii" \super "7" }4 \markup \concat { "V" \super "7" }4 "I"4 \skip 4
-  \markup \concat { "V" \super "6" }4 "V"4 \skip 4 \markup \concat { "iii" \super "7" }4
-  "vi"4 \skip 4 "V"4 "iii"4
-  "vi"4 \markup \concat { "iii" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "4" "3" } }4 "I"4 \markup \concat { "V" \super "6" }4
+  "IV"4 \markup \concat { "vii" \super "°6" }4 "I"4 \markup \concat { "I" \super "6" }4
+  \markup \concat { "IV" \super "maj" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "6" "5" } }4 \markup \concat { "V" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "6" "5" } }4 "I"4 \skip 4
+  "iii"4 \markup \concat { "V" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "4" "3" } }4 \markup \concat { "V" \super "6" }4 \markup \concat { "iii" \super "6" }4
+  \markup \concat { "I" \super "maj" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "6" "5" } }4 \markup \concat { "II" \raise #1.7 \fontsize #-4 \override #'(baseline-skip . 1.5) \column { "6" "5" } }4 "V"4 \markup \concat { "I" \super "6" }4
+  "vi"4 \markup \concat { "ii" \super "6" }4 "I"4 \skip 4
+  "V"4 \skip 4 \skip 4 \markup \concat { "III" \super "6" }4
+  "vi"4 \markup \concat { "V" \super "6" }4 "I"4 "iii"4
+  "ii"4 \skip 4 "I"4 \skip 4
+  \markup \concat { "I" \super "6" }4 "V"4 \markup \concat { "V" \super "6" }4 "I"4
+  "vi"4 \markup \concat { \raise #0.6 \fontsize #-3 \sharp "iv" \super "°" }4 "V"4 \markup \concat { "I" \super "6" }4
+  "vi"4 \markup \concat { "V" \super "6" }4 "I"4 \markup \concat { "V" \super "6" }4
   "I"4 "V"4 "I"4
 }
 
 schluesse = \lyricmode {
   \skip 4
   \skip 4 \skip 4 \skip 4 \skip 4
-  \skip 4 \skip 4 \markup \italic "GS"4 \skip 4
+  \skip 4 \skip 4 \skip 4 \skip 4
   \skip 4 \skip 4 \skip 4 \skip 4
   \skip 4 \skip 4 \markup \italic "HS"4 \skip 4
   \skip 4 \skip 4 \skip 4 \skip 4
+  \markup \italic "HS"4 \skip 4 \skip 4 \skip 4
   \skip 4 \skip 4 \skip 4 \skip 4
   \skip 4 \skip 4 \skip 4 \skip 4
-  \skip 4 \skip 4 \markup \italic "GS"4 \skip 4
   \skip 4 \skip 4 \skip 4 \skip 4
   \skip 4 \skip 4 \markup \italic "HS"4 \skip 4
   \skip 4 \skip 4 \skip 4 \skip 4

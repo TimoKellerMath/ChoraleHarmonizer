@@ -22,6 +22,9 @@ Aufruf:
                                                         # config.py für diesen Lauf überschreiben (wie bei den
                                                         # Messwerkzeugen), hier: andere Gewichte der Suche. Was
                                                         # überschrieben ist, steht in saetze.json
+  python chorale_harmonizer.py --analysis               # die harmonische Analyse der Melodie entscheidet in der
+                                                        # Suche mit (implied_harmony.py)
+  python chorale_harmonizer.py --play-repeats           # ein wiederholter Teil klingt in MIDI und MP3 zweimal
   python chorale_harmonizer.py MELODIE.musicxml --presets konservativ,ausgewogen,kuehn --seed 0
                                                         # eigene Melodien setzen statt der Testchoräle: MusicXML aus
                                                         # MuseScore oder Token-Text, eine oder mehrere Dateien. Was
@@ -39,32 +42,23 @@ Vorher einmalig den Datensatz erzeugen: python bach_chorales.py
 Alle Stellschrauben: config.py und style_config.json
 """
 
+import time
+
+BEGUN = time.perf_counter()     # vor den großen Paketen: Auch sie zu laden gehört zur Zeit, die ein Lauf braucht
+
 import argparse
 import os
 import sys
-import warnings
 
 import torch
-from datasets import Dataset
-
-print("CUDA is available:", torch.cuda.is_available())
-
-warnings.filterwarnings("ignore", category=UserWarning, message=".*pin_memory.*")
-warnings.filterwarnings("ignore", category=FutureWarning, message=".*encoder-decoder.*")
-
-if "HF_TOKEN" not in os.environ:
-    os.environ["HF_TOKEN"] = ""
-
-torch.serialization.add_safe_globals([Dataset])
 
 import config as C
-from data_prep import (build_voice_token_sets, chorale_infos, chorale_label, chorale_pairs, extra_chorales,
-                       load_model_format, load_or_compute_dataset, related_chorales, split_chorales)
-from generation import ChoraleHarmonizer, write_test_outputs
+from data_prep import (chorale_infos, chorale_label, chorale_pairs, extra_chorales, has_final_model, related_chorales,
+                       split_chorales)
+from generation import load_harmonizer, write_test_outputs
 from melody_input import (MelodyError, add_melody_arguments, melody_options, model_knowledge, prepare_melodies,
                           print_reports, read_melody)
 from rules import load_search_weights
-from training import build_model, has_final_model, make_trainer, train_and_save
 
 
 def parse_args(argv=None):
@@ -90,11 +84,22 @@ def parse_args(argv=None):
                              "Preset): Sie fällt dann gleich aus, egal was vor ihr erzeugt wurde, und zwei "
                              "Ausgaben unterscheiden sich nur dort, wo sich an Modell oder Suche etwas "
                              "geändert hat. Ohne die Option läuft ein Zufallsstrom durch alle Fassungen")
+    parser.add_argument("--analysis", action='store_true',
+                        help="die harmonische Analyse der Melodie entscheidet in der Suche mit "
+                             "(config.ANALYSIS_DECIDES)")
+    parser.add_argument("--play-repeats", action='store_true',
+                        help="ein Teil mit Wiederholungszeichen klingt in MIDI und MP3 zweimal (config.PLAY_REPEATS)")
     parser.add_argument("--set", action='append', default=[], metavar='KEY=VALUE',
                         help="config.py für diesen Lauf überschreiben, etwa SEARCH_WEIGHTS_FILE=DATEI für andere "
                              "Gewichte der Suche; gilt nach dem, was das Modell mitbringt")
     add_melody_arguments(parser)
     return parser.parse_args(argv)
+
+
+def overrides_of(args):
+    """Was die Kommandozeile an config.py ändert: --set und die Schalter mit eigenem Namen."""
+    switches = {'ANALYSIS_DECIDES': args.analysis, 'PLAY_REPEATS': args.play_repeats}
+    return {**C.parse_overrides(args.set), **{key: True for key, given in switches.items() if given}}
 
 
 def own_melodies(args, raw_dataset, split, music_tokenizer):
@@ -116,7 +121,6 @@ def own_melodies(args, raw_dataset, split, music_tokenizer):
 
 def main(argv=None):
     args = parse_args(argv)
-    presets = [p.strip() for p in args.presets.split(',') if p.strip()] or None
     if args.model_dir:
         C.MODEL_DIR = args.model_dir
     if args.melodies:
@@ -129,36 +133,47 @@ def main(argv=None):
         except MelodyError as error:
             sys.exit(f"{path}: {error}")
 
-    # Ein fertiges Modell bringt seinen Split und seine Stimmreihenfolge mit
-    # (run_info.json); config.py gilt nur für ein neues Training.
+    overrides = overrides_of(args)
+    print("Grafikkarte:", torch.cuda.get_device_name() if torch.cuda.is_available() else "keine, es rechnet der Prozessor")
     if has_final_model(C.MODEL_DIR) and not C.FORCE_RETRAIN:
-        load_model_format(C.MODEL_DIR)
-    # Erst danach: Was der Aufruf nennt, geht dem vor, was das Modell mitbringt.
-    overrides = C.parse_overrides(args.set)
+        harmonizer, raw_dataset = load_harmonizer(C.MODEL_DIR, overrides)
+        print(f"Modell: {C.MODEL_DIR}")
+    else:
+        harmonizer, raw_dataset = trained_harmonizer(overrides)
+    harmonize(args, harmonizer, raw_dataset, overrides, BEGUN)
+
+
+def trained_harmonizer(overrides):
+    """Trainiert config.MODEL_DIR mit den Werten aus config.py -> wie generation.load_harmonizer."""
+    import warnings
+
+    from datasets import Dataset
+
+    from data_prep import build_voice_token_sets, load_or_compute_dataset
+    from generation import ChoraleHarmonizer
+    from training import build_model, make_trainer, train_and_save
+    warnings.filterwarnings("ignore", category=UserWarning, message=".*pin_memory.*")
+    warnings.filterwarnings("ignore", category=FutureWarning, message=".*encoder-decoder.*")
+    os.environ.setdefault("HF_TOKEN", "")
+    torch.serialization.add_safe_globals([Dataset])
     for key, value in overrides.items():
         setattr(C, key, value)
-
-    # ====== 1. DATEN ======
     tokenized_train, tokenized_val, raw_dataset, _, music_tokenizer = load_or_compute_dataset()
     print(f"Train: {len(tokenized_train)}, Val: {len(tokenized_val)}")
+    model, _ = build_model(music_tokenizer)
+    trainer = make_trainer(model, music_tokenizer, tokenized_train, tokenized_val)      # setzt es auch auf die Karte
+    train_and_save(trainer, music_tokenizer)
+    return ChoraleHarmonizer(model, music_tokenizer, build_voice_token_sets(raw_dataset, music_tokenizer)), raw_dataset
 
-    # ====== 2. MODELL / TRAINING ======
-    model, need_to_train = build_model(music_tokenizer)
-    # Trainer auch ohne Training bauen: er übernimmt die Geräteplatzierung
-    trainer = make_trainer(model, music_tokenizer, tokenized_train, tokenized_val)
-    if need_to_train:
-        train_and_save(trainer, music_tokenizer)
 
-    # ====== 3. GENERIERUNG ======
-    print("\n" + "=" * 80)
-    print("TESTE")
-    print("=" * 80)
-
+def harmonize(args, harmonizer, raw_dataset, overrides, begun):
+    """Setzt, was die Kommandozeile verlangt, und schreibt es (write_test_outputs). begun: time.perf_counter() vom Beginn."""
+    presets = [p.strip() for p in args.presets.split(',') if p.strip()] or None
     # Kandidaten-Pool in Originaltonart: erst Test-, dann Val-Choräle
     split = split_chorales(raw_dataset)
     if args.melodies:
         try:
-            pairs, infos, names = own_melodies(args, raw_dataset, split, music_tokenizer)
+            pairs, infos, names = own_melodies(args, raw_dataset, split, harmonizer.tokenizer)
         except MelodyError as error:
             sys.exit(str(error))
         args.output_dir = args.output_dir or os.path.join(C.OUTPUT_DIR, 'eigene-melodien')
@@ -171,7 +186,7 @@ def main(argv=None):
     if args.extra:
         # Was nicht in der Datendatei steht, hat das Modell nie gesehen; die
         # Melodie kann es trotzdem kennen, aus einem anderen Satz Bachs.
-        extras = extra_chorales(music_tokenizer)
+        extras = extra_chorales(harmonizer.tokenizer)
         unreadable = len(extra_chorales()) - len(extras)
         print(f"\nZusätzliche Melodien (nicht in {C.RAW_DATA_FILE}): {len(extras)}"
               + (f"; {unreadable} weitere enthalten Tokens, die das Modell nicht kennt" if unreadable else ""))
@@ -188,11 +203,10 @@ def main(argv=None):
         print("Nichts zu harmonisieren (--num-chorales 0 ohne --extra).")
         return
 
-    harmonizer = ChoraleHarmonizer(model, music_tokenizer, build_voice_token_sets(raw_dataset, music_tokenizer))
     weights_file = load_search_weights(C.MODEL_DIR)
     print(f"Gewichte der Suche: {weights_file or 'eingebaute Werte (rules.py)'}")
     write_test_outputs(harmonizer, pairs, output_dir=args.output_dir, presets=presets, infos=infos, names=names,
-                       seed=args.seed, overrides=overrides)
+                       seed=args.seed, overrides=overrides, begun=begun)
 
 
 if __name__ == "__main__":

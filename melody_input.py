@@ -22,7 +22,8 @@ Zwei Formate:
                           '_' hält den Ton, 'R' ist eine Pause, '|' ein
                           Taktstrich. '[:' und ':]' umschließen einen
                           wiederholten Teil ('[:' am Anfang darf fehlen).
-                          Zeilen 'Titel:', 'Verfasser:' und 'Text:' davor sind
+                          Zeilen 'Titel:', 'Verfasser:', 'Text:' und
+                          'Schlussklänge:' (wie --closes) davor sind
                           freiwillig; der Text hat ein Wort je Ton, '-' am
                           Ende, wenn das Wort weitergeht, '_' für einen Ton
                           ohne Silbe. Eine zweite Zeile 'Text:' gehört zum
@@ -43,13 +44,17 @@ Was gelesen wird und was die Kommandozeile überschreibt (MelodyOptions):
                         Tonart, wird sie aus der Melodie vorgeschlagen
                         (key_suggestion.py), und die Ausgabe sagt, wie oft
                         ein solcher Vorschlag trifft
+  Schlussklänge         worauf eine Zeile schließen soll, wenn es nicht das
+                        Modell entscheidet: --closes 2=G:major (Zeilen ab 1),
+                        ein Dreiklang, in dem ihr Schlusston vorkommt
   Wiederholungszeichen  --repeats 1-14 (Töne, gezählt ab 1) oder 'keine'
   Liedtext              der ersten Strophe, für das Notenbild (--text)
   Titel und Verfasser   für die Kopfzeile (--title, --author)
 
 Der Weg vom Notentext zum Raster ist der des Datensatzes (bach_chorales.py):
 Übergebundene Töne werden wie dort neu angeschlagen, und jeder Ton heißt mit
-einem der zwölf festen Namen.
+einem der zwölf festen Namen. Akkordsymbole über der Melodie bleiben unbeachtet:
+Die Harmonik setzt das Modell.
 
 Geprüft wird vor dem Setzen, und jede Meldung sagt, was zu tun ist
 (MelodyError): Notenwerte unter einem Sechzehntel, Triolen und
@@ -59,8 +64,8 @@ nicht kennt (mit der Transposition, mit der die Melodie passt: --transpose).
 
 Aufruf (liest und prüft die Dateien, ohne zu setzen; nennt Quelle, Tonart und Hinweise):
     python melody_input.py DATEI [DATEI ...] [--key G:dorian] [--meter 3/4] [--upbeat 1]
-        [--fermatas 7,14,21] [--repeats 1-14] [--text "..."] [--title "..."] [--author "..."]
-        [--part N] [--transpose N]
+        [--fermatas 7,14,21] [--closes 2=G:major] [--repeats 1-14] [--text "..."] [--title "..."]
+        [--author "..."] [--part N] [--transpose N]
 """
 
 import argparse
@@ -72,7 +77,8 @@ import zlib
 from pathlib import Path
 
 import config as C
-from harmony import MODES, key_name, key_token, name_to_midi, parse_mode
+from harmony import (MODES, THIRD_MODES, key_name, key_token, name_to_midi, parse_mode, triad, triad_name,
+                     triads_with)
 from key_suggestion import count_tables, hit_rate_text, suggest_key
 from token_format import model_source, source_steps, token_to_midi
 
@@ -87,6 +93,7 @@ PLACEHOLDERS = {'', 'title', 'titel', 'untitled', 'untitled score', 'unbenannt',
 INTERVAL_NAMES = ('', 'einen Halbton', 'einen Ganzton', 'eine kleine Terz', 'eine große Terz', 'eine Quarte',
                   'einen Tritonus', 'eine Quinte', 'eine kleine Sexte', 'eine große Sexte', 'eine kleine Septime',
                   'eine große Septime', 'eine Oktave')
+NOTHING = ('keine', 'none', '-', '')     # womit eine Option streicht, was in der Datei steht
 RARE_METER = 5   # eine Taktart aus weniger Trainingschorälen als so vielen kennt das Modell kaum
 
 
@@ -104,6 +111,8 @@ class Melody:
     key_origin: str = None      # 'Datei' oder 'Kommandozeile'
     text: list = dataclasses.field(default_factory=list)      # Textzeilen im Format des Verzeichnisses
     repeats: list = dataclasses.field(default_factory=list)   # [erster Ton, letzter Ton], Einsätze ab 0
+    closes: list = dataclasses.field(default_factory=list)    # gewählte Schlussklänge: [Zeile ab 0, Tonklasse des
+                                                              # Grundtons, Terz 'M' | 'm']
     title: str = None
     author: str = None
     notes: list = dataclasses.field(default_factory=list)     # Hinweise für die Ausgabe
@@ -120,12 +129,14 @@ class MelodyOptions:
     meter: str = None        # '3/4'
     upbeat: float = None     # Länge des Auftakts in Vierteln (0: Volltakt)
     fermatas: str = None     # Töne mit Fermate, gezählt ab 1: '7,14,21,28'
+    closes: str = None       # Schlussklänge je Zeile, gezählt ab 1: '2=G:major,4=E:minor'; 'keine'
     repeats: str = None      # wiederholte Teile als Töne von-bis, gezählt ab 1: '1-14'; 'keine'
     text: list = None        # Textzeilen
     title: str = None
     author: str = None
     part: str = None         # Stimme der Datei: Nummer ab 1 oder Name
     transpose: int = None    # Halbtöne, aufwärts positiv
+    one_line: bool = False   # ohne eine Fermate ist alles eine Zeile (der Anfang einer Melodie in compose.py)
 
 
 # ====== TONHÖHEN UND TONART ======
@@ -149,6 +160,27 @@ def read_key(text):
     return final, mode
 
 
+def read_closes(text):
+    """Gewählte Schlussklänge von Hand: '2=G:major, 4=e:moll' (Zeilen ab 1) -> [[1, 7, 'M'], [3, 4, 'm']]."""
+    thirds, closes = {mode: third for third, mode in THIRD_MODES.items()}, {}
+    for part in filter(None, (part.strip() for part in text.replace(';', ',').split(','))):
+        line, _, chord = part.partition('=')
+        try:
+            root, mode = read_key(chord)
+            closes[int(line) - 1] = root, thirds[mode]
+        except (ValueError, KeyError) as error:
+            raise MelodyError(f"--closes '{part}': Erwartet wird die Nummer der Zeile und ihr Klang, etwa 2=G:major oder "
+                              f"4=E:minor, mehrere durch Kommas getrennt.") from error
+        if int(line) < 1:
+            raise MelodyError(f"--closes '{part}': Die Zeilen sind ab 1 gezählt.")
+    return [[line, *closes[line]] for line in sorted(closes)]
+
+
+def closes_text(closes):
+    """Das Gegenstück zu read_closes."""
+    return ', '.join(f"{line + 1}={key_token(root, THIRD_MODES[third])}" for line, root, third in closes)
+
+
 def transposed(token, interval):
     """Ein Sopran-Token um interval Halbtöne versetzt ('_' und 'R' bleiben)."""
     if token in ('_', 'R'):
@@ -163,6 +195,14 @@ def interval_name(interval, sentence_start=False):
 
 
 # ====== MUSICXML ======
+
+def _drop_chord_symbols(score):
+    """Nimmt Akkordsymbole aus der Partitur. Für music21 sind sie Akkorde der
+    Dauer 0: Im Raster zählten sie als Mehrklang, Vorschlag und Pause."""
+    from music21 import harmony
+    for symbol in list(score.recurse().getElementsByClass(harmony.Harmony)):
+        symbol.activeSite.remove(symbol)
+
 
 def _part_label(part, number):
     return f"{number} {part.partName}" if part.partName else str(number)
@@ -277,6 +317,7 @@ def read_musicxml(path, part=None):
     parts = list(getattr(score, 'parts', []))
     if not parts:
         raise MelodyError("Die Datei enthält keine Stimme.")
+    _drop_chord_symbols(score)
     voice_part, part_note = choose_part(parts, part)
     problems = _grid_problems(voice_part)
     if problems:
@@ -358,17 +399,22 @@ def first_stanza(rows, repeats, notes=None):
 
 # ====== TOKEN-TEXT ======
 
-_HEADER = re.compile(r'^(Titel|Title|Verfasser|Author|Text)\s*:\s+(.*)$', re.IGNORECASE)
+_HEADER = re.compile(r'^(Titel|Title|Verfasser|Author|Text|Schlussklänge|Closes)\s*:\s+(.*)$', re.IGNORECASE)
 
 
 def read_token_text(path):
     """Liest eine Melodie im Token-Format (Modulkopf). Returns: Melody."""
     try:
-        lines = Path(path).read_text(encoding='utf-8').splitlines()
+        text = Path(path).read_text(encoding='utf-8')
     except (OSError, UnicodeDecodeError) as error:
         raise MelodyError(f"Die Datei lässt sich nicht als Text lesen: {error}") from error
+    return parse_token_text(text)
+
+
+def parse_token_text(text):
+    """Wie read_token_text, aus dem Inhalt der Datei."""
     melody, tokens = Melody(steps=[], bars=set()), []
-    for line in lines:
+    for line in text.splitlines():
         line = line.strip()
         if not line or line.startswith('#'):
             continue
@@ -379,6 +425,8 @@ def read_token_text(path):
                 melody.title = value
             elif field in ('verfasser', 'author'):
                 melody.author = value
+            elif field in ('schlussklänge', 'closes'):
+                melody.closes = read_closes(value)
             else:
                 melody.text.append(value)
         else:
@@ -484,7 +532,7 @@ def apply_options(melody, options):
             melody.steps[position] = melody.steps[position].rstrip('^') + ('^' if index in chosen else '')
     if options.repeats is not None:
         melody.repeats = []
-        if options.repeats.strip().lower() not in ('keine', 'none', '-', ''):
+        if options.repeats.strip().lower() not in NOTHING:
             for span in options.repeats.split(','):
                 first, _, last = span.partition('-')
                 ends = _numbers(f"{first},{last or first}", '--repeats', count)
@@ -492,6 +540,8 @@ def apply_options(melody, options):
                     raise MelodyError(f"--repeats '{span}': Ein wiederholter Teil reicht vom ersten bis zum letzten "
                                       f"seiner Töne, etwa 1-14.")
                 melody.repeats.append(ends)
+    if options.closes is not None:
+        melody.closes = [] if options.closes.strip().lower() in NOTHING else read_closes(options.closes)
     if options.text is not None:
         melody.text = [row for row in options.text if row.strip()]
     for row in melody.text:
@@ -508,11 +558,12 @@ def apply_options(melody, options):
         melody.steps = [transposed(token, options.transpose) for token in melody.steps]
         if melody.key:
             melody.key = ((melody.key[0] + options.transpose) % 12, melody.key[1])
+        melody.closes = [[line, (root + options.transpose) % 12, third] for line, root, third in melody.closes]
         melody.notes.append(f"Die Melodie ist {interval_name(options.transpose)} gesetzt (--transpose "
                             f"{options.transpose:+d}).")
 
     onsets = melody.onsets()
-    if not any(melody.steps[position].endswith('^') for position in onsets):
+    if not options.one_line and not any(melody.steps[position].endswith('^') for position in onsets):
         raise MelodyError(
             "Die Melodie hat keine Fermaten. An ihnen erkennen Modell und Suche die Zeilen des Chorals; ohne sie "
             "gibt es keine Zeilenschlüsse. Setz in MuseScore auf den letzten Ton jeder Zeile eine Fermate (Palette "
@@ -520,9 +571,23 @@ def apply_options(melody, options):
             f"Die Töne der Melodie: {numbered_notes(melody)}")
     if not melody.steps[onsets[-1]].endswith('^'):
         melody.steps[onsets[-1]] += '^'
-        melody.notes.append("Der letzte Ton bekommt eine Fermate: Mit ihm endet die letzte Zeile (so steht es bei "
-                            "365 von Bachs 366 Chorälen).")
+        if not options.one_line:
+            melody.notes.append("Der letzte Ton bekommt eine Fermate: Mit ihm endet die letzte Zeile (so steht es bei "
+                                "365 von Bachs 366 Chorälen).")
+    _check_closes(melody)
     return melody
+
+
+def _check_closes(melody):
+    """Passt jeder gewählte Schlussklang zu einer Zeile und ihrem Schlusston?"""
+    tones = [token_to_midi(token) % 12 for token in melody.steps if token.endswith('^')]
+    for line, root, third in melody.closes:
+        if line >= len(tones):
+            raise MelodyError(f"--closes nennt Zeile {line + 1}, die Melodie hat {len(tones)}.")
+        if tones[line] not in triad(root, third):
+            fitting = ', '.join(key_token(chord, THIRD_MODES[kind]) for chord, kind in triads_with(tones[line]))
+            raise MelodyError(f"--closes: Zeile {line + 1} endet auf {PITCH_NAMES[tones[line]]}, und der Ton kommt in "
+                              f"{triad_name(root, third)} nicht vor. Es passen {fitting}.")
 
 
 def _trim_rests(melody):
@@ -555,6 +620,44 @@ def melody_source(melody, key=None):
             tokens.append('|')
         tokens.append(token)
     return ' '.join(tokens)
+
+
+def melody_text(melody):
+    """Melody -> Text im Token-Format, wie read_token_text ihn liest.
+    Die Tonart steht nur darin, wenn sie genannt ist: Sonst schlägt das
+    Einlesen sie vor."""
+    lines = [f'{field}: {value}' for field, value in (('Titel', melody.title), ('Verfasser', melody.author)) if value]
+    lines += [f'Text: {row}' for row in melody.text]
+    if melody.closes:
+        lines.append(f'Schlussklänge: {closes_text(melody.closes)}')
+    if lines:
+        lines.append('')
+    lines.append(melody.meter + (f' {key_token(*melody.key)}' if melody.key else ''))
+    opening = {first for first, _ in melody.repeats}
+    closing = {last for _, last in melody.repeats}
+    tokens, onset, inside = [], -1, False
+    for position, token in enumerate(melody.steps):
+        starts = token not in ('_', 'R')
+        if inside and token != '_' and onset in closing:
+            tokens.append(':]')
+            inside = False
+        if position in melody.bars:
+            tokens.append('|')
+        if starts:
+            onset += 1
+            if onset in opening:
+                tokens.append('[:')
+                inside = True
+        tokens.append(token)
+    if inside:
+        tokens.append(':]')
+    row = []
+    for token in tokens:                 # eine Zeile je zwei Takte
+        if token == '|' and row.count('|') == 2:
+            lines.append(' '.join(row))
+            row = []
+        row.append(token)
+    return '\n'.join(lines + [' '.join(row)]) + '\n'
 
 
 # ====== GEGEN DAS MODELL PRÜFEN ======
@@ -697,6 +800,8 @@ def melody_entry(melody, name):
         entry['text'] = list(melody.text)
     if melody.repeats:
         entry['repeats'] = [list(span) for span in melody.repeats]
+    if melody.closes:
+        entry['closes'] = [list(close) for close in melody.closes]
     return entry
 
 
@@ -730,9 +835,9 @@ def prepare_melodies(paths, options, knowledge, tokenizer=None):
     Meldungen je Datei als [(Datei, [Hinweise])]). Eine Datei, die nicht
     passt, beendet das Einlesen mit MelodyError; die Meldung nennt die Datei."""
     if len(paths) > 1 and any(value is not None for value in (
-            options.fermatas, options.repeats, options.text, options.title, options.part)):
-        raise MelodyError("--fermatas, --repeats, --text, --title und --part gehören zu einer einzelnen Melodie: "
-                          "Ruf das Programm dafür je Datei einzeln auf.")
+            options.fermatas, options.closes, options.repeats, options.text, options.title, options.part)):
+        raise MelodyError("--fermatas, --closes, --repeats, --text, --title und --part gehören zu einer einzelnen "
+                          "Melodie: Ruf das Programm dafür je Datei einzeln auf.")
     entries, reports, names = [], [], set()
     for path in paths:
         try:
@@ -773,6 +878,9 @@ def add_melody_arguments(parser):
                        help="Länge des Auftakts in Vierteln (0: Volltakt); setzt die Taktstriche neu")
     group.add_argument('--fermatas', metavar='TÖNE',
                        help="Töne mit Fermate (Zeilenenden), gezählt ab 1 und durch Kommas getrennt: 7,14,21,28")
+    group.add_argument('--closes', metavar='ZEILE=KLANG',
+                       help="worauf Zeilen schließen sollen, gezählt ab 1 und durch Kommas getrennt: 2=G:major,4=E:minor "
+                            "(ein Dur- oder Molldreiklang, in dem der Schlusston vorkommt); 'keine' streicht die der Datei")
     group.add_argument('--repeats', metavar='VON-BIS',
                        help="wiederholter Teil als Töne von-bis, gezählt ab 1 (mehrere durch Kommas getrennt); "
                             "'keine' streicht die Wiederholungen der Datei")
@@ -788,8 +896,13 @@ def add_melody_arguments(parser):
 def melody_options(args):
     """MelodyOptions aus den Optionen von add_melody_arguments."""
     return MelodyOptions(key=args.key, meter=args.meter, upbeat=args.upbeat, fermatas=args.fermatas,
-                         repeats=args.repeats, text=args.text, title=args.title, author=args.author, part=args.part,
-                         transpose=args.transpose)
+                         closes=args.closes, repeats=args.repeats, text=args.text, title=args.title,
+                         author=args.author, part=args.part, transpose=args.transpose)
+
+
+def chosen_text(closes, signature=None):
+    """Gewählte Schlussklänge zum Lesen: 'Zeile 2 G-Dur, Zeile 4 e-Moll'."""
+    return ', '.join(f"Zeile {line + 1} {triad_name(root, third, signature)}" for line, root, third in closes)
 
 
 def print_reports(entries, reports):
@@ -800,6 +913,8 @@ def print_reports(entries, reports):
         print(f"{path}: {entry['title']}, {sum(1 for token in steps if token not in ('_', 'R'))} Töne in {lines} "
               f"Zeilen" + (f", {len(entry['repeats'])} Wiederholung(en)" if entry.get('repeats') else '')
               + (", mit Text" if entry.get('text') else ''))
+        if entry.get('closes'):
+            print(f"  Gewählte Schlussklänge: {chosen_text(entry['closes'])}")
         for note in notes:
             print(f"  {note}")
 

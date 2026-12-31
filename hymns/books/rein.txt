@@ -1,0 +1,748 @@
+# 54 Melodien; Herkunft, Lizenz und Bearbeitung: hymns/README.md
+
+# A-MCAU_RE1755-007_SID037
+Titel: Ach Gott! es hat mich ganz verderbt
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:minor
+[: G4 _ _ _ F4 _ _ _ E-4 _ _ _ | D4 _ _ _ G4 _ _ _ A4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ G4 _
+| F4 _ _ _ G4 _ A4 _ B-4 _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ F#4^ _ _ _ _ _ _ _
+| _ _ _ _ :] G4 _ _ _ F4 _ _ _ G4 _ _ _ | A4 _ _ _ B-4 _ _ _ B-4 _ _ _ A4 _ _ _
+| B-4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | C5 _ B-4 _ A4 _ _ _ B-4 _ _ _ A4 _ _ _
+| G4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ B-4 _ A4 _ _ _ _ _ _ _ | G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-008_SID096
+Titel: Ach Gott! ich dencke nun daran
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:phrygian
+[: E4 _ _ _ A4 _ _ _ A4 _ _ _ | G4 _ _ _ E4 _ F#4 _ G4 _ _ _ A4 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ A4 _
+| B4 _ _ _ C5 _ _ _ D5 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ A4 _ _ _ B4 _ _ _ _ _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _ | A4 _ _ _ G4 _ _ _ A4 _ _ _ E4 _ F4 _
+| G4 _ _ _ F4 _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ :] E5 _ _ _ E5 _ _ _ E5 _ _ _
+| D5 _ _ _ B4 _ C5 _ D5 _ _ _ C5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ C5 _ _ _ D5 _ _ _ G4 _ _ _ | A4 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ G4 _ _ _ | E4 _ _ _ G4 _ F4 _ E4 _ _ _ D4 _ _ _
+| C4^ _ _ _ _ _ _ _ _ _ _ _ C4 _ _ _ | G4 _ _ _ A4 _ B4 _ C5 _ _ _ G4 _ _ _
+| A4 _ G4 _ F4 _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ D4 _ _ _ E4 _ _ _ A4 _ _ _
+| G4 _ _ _ E4 _ F4 _ G4 _ _ _ F4 _ _ _ | E4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-018
+Titel: Ach hört doch und faßt guten Muth
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 D:minor
+D4 _ _ _ F4 _ _ _ G4 _ _ _ | A4 _ _ _ _ _ _ _ A4 _ _ _ | D5 _ _ _ _ _ _ _ D5 _ E5 _
+| C#5^ _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ G4 _ _ _ A4 _ _ _
+| F4 _ _ _ _ _ _ _ F4 _ _ _ | G4 _ _ _ _ _ G4 _ A4 _ _ _
+| B-4 _ _ _ G4 _ _ _ _ _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _
+| A4 _ _ _ G4 _ _ _ C5 _ _ _ | A4 _ _ _ _ _ A4 _ G4 _ _ _
+| A4 _ _ _ F4 _ _ _ G4 _ _ _ | E4^ _ _ _ _ _ _ _ _ _ _ _
+| C5 _ _ _ C5 _ _ _ B-4 _ _ _ | A4 _ _ _ _ _ _ _ C5 _ _ _
+| D5 _ _ _ _ _ D5 _ E5 _ _ _ | D5 _ C5 _ B4 _ _ _ _ _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ | A4 _ _ _ E4 _ _ _ F4 _ _ _
+| G4 _ _ _ _ _ A4 _ B-4 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ | G4 _ _ _ F4 _ _ _ G4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ | D5 _ _ _ F5 _ _ _ E5 _ _ _
+| D5^ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-020_SID087
+Titel: Ach Jesu, meiner Seelen Freude
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 E:minor
+B4 _ _ _ | G4 _ _ _ _ _ _ _ A4 _ _ _ | B4 _ _ _ _ _ _ _ C5 _ _ _
+| B4 _ _ _ _ _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _ G4 _ _ _ | A4 _ _ _ _ _ _ _ G4 _ _ _
+| A4 _ _ _ _ _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _ D5 _ C5 _
+| B4 _ _ _ _ _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ D5 _ _ _
+| G4 _ _ _ _ _ _ _ A4 _ _ _ | B4 _ _ _ _ _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ _ _ _ _ | G4^ _ _ _ _ _ _ _ B4 _ _ _
+| B4 _ _ _ _ _ _ _ A4 _ _ _ | G#4 _ _ _ _ _ _ _ E4 _ _ _
+| A4 _ _ _ _ _ _ _ B4 _ _ _ | C5 _ _ _ A4^ _ _ _ C5 _ _ _
+| C5 _ _ _ _ _ _ _ C5 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4 _ _ _ _ _ _ _ A4 _ _ _ | B4 _ _ _ _ _ _ _ B4^ _ _ _
+| B4 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| G4 _ _ _ F#4 _ _ _ _ _ _ _ | E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-025
+Titel: Ach Liebster! Zeuch mich von der Erden
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 D:major
+A4 _ _ _ | F#4 _ _ _ G4 _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ D4^ _ _ _ A4 _ _ _
+| D4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4 _ _ _ _ _ _ _ F#4 _ _ _
+| E4 _ _ _ _ _ _ _ D4 _ _ _ | E4 _ _ _ E4^ _ _ _ A4 _ _ _
+| F#4 _ _ _ G4 _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4^ _ _ _ _ _ _ _ A4 _ _ _
+| D4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4 _ _ _ _ _ _ _ F#4 _ _ _
+| E4 _ _ _ E4 _ _ _ _ _ _ _ | D4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-028
+Titel: Ach! möcht' ich meinen Jesum sehen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 C:major
+G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ G4 _ _ _ A4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ C5 _ _ _ D5 _ _ _ G4 _ _ _ | A4 _ _ _ C5 _ B4 _ A4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | B4 _ _ _ B4 _ _ _ A4 _ _ _ C5 _ _ _
+| G4 _ _ _ F4 _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ E5 _ _ _ D5 _ _ _ C5 _ B4 _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ A4 _ _ _ D5 _ _ _ E5 _ _ _
+| D5 _ _ _ _ _ _ _ C5^ _ _ _ _ _ _ _ | _ _ _ _ G4 _ _ _ E4 _ _ _ C4 _ _ _
+| A4 _ _ _ G4 _ F#4 _ G4 _ _ _ F#4 _ _ _ | E4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ G4^ _ _ _
+| _ _ _ _ G4 _ _ _ A4 _ _ _ C5 _ B-4 _ | A4 _ _ _ G4 _ F4 _ E4 _ _ _ D4 _ _ _
+| C4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-030
+Titel: Ach treib aus meiner Seel
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 E:minor
+B4 _ _ _ G4 _ _ _ E4 _ _ _ | C5 _ _ _ C5 _ _ _ B4^ _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _
+| G4 _ _ _ _ _ F#4 _ E4^ _ _ _ | B4 _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ C#5 _ _ _ B4^ _ _ _ | D5 _ _ _ D5 _ _ _ E5 _ _ _
+| D5 _ _ _ _ _ C5 _ B4^ _ _ _ | A4 _ _ _ A4 _ _ _ B4 _ A4 _
+| G4 _ _ _ G4 _ _ _ F#4^ _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ _ _ _ _ E4^ _ _ _
+
+# A-MCAU_RE1755-049
+Titel: Auf! auf! weil der Tag erschienen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 F:major
+C5 _ _ _ D5 _ _ _ C5 _ _ _ A4 _ _ _ | B-4 _ _ _ B-4 _ _ _ A4 _ _ _ A4^ _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ F4 _ E4 _
+| F4 _ _ _ E4 _ _ _ D4 _ _ _ D4^ _ _ _ | F4 _ _ _ F4 _ _ _ F4 _ _ _ F4 _ _ _
+| G4 _ _ _ G4 _ _ _ A4^ _ _ _ _ _ _ _ | C5 _ _ _ C5 _ _ _ D5 _ _ _ E5 _ _ _
+| D5 _ _ _ D5 _ _ _ C5^ _ _ _ _ _ _ _ | C5 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _
+| G4 _ _ _ _ _ F4 _ E4 _ _ _ E4^ _ _ _ | A4 _ _ _ B-4 _ _ _ C5 _ _ _ C5 _ _ _
+| D5 _ _ _ E5 _ _ _ F5 _ _ _ F5^ _ _ _ | D5 _ _ _ _ _ D5 _ C5 _ _ _ _ _ B-4 _
+| A4 _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-050
+Titel: Auf! hinauf zu deiner Freude
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 D:major
+[: F#4 _ _ _ D4 _ _ _ A4 _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _ D4^ _ _ _ | D5 _ _ _ C#5 _ _ _ B4 _ _ _ C#5 _ D5 _
+| C#5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ :] B4 _ _ _ D5 _ _ _ C#5 _ _ _
+| B4^ _ _ _ _ _ _ _ A4 _ _ _ A4 _ _ _ | B4 _ _ _ A4 _ _ _ B4 _ _ _ D5 _ _ _
+| C#5 _ _ _ C#5^ _ _ _ C#5 _ _ _ D5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| E4 _ _ _ E4^ _ _ _ _ _ _ _ D5 _ _ _ | D5 _ _ _ C#5 _ _ _ D5^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-057
+Titel: Auf! Zion, auf, umgürte deine
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 D:minor
+[: D4 _ _ _ F4 _ _ _ G4 _ _ _ | A4 _ _ _ A4 _ _ _ D5 _ _ _ C5 _ D5 _ | E5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _ | C5 _ _ _ A4 _ _ _ B-4 _ _ _ A4 _ G4 _
+| A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _ | _ _ _ _ :] F4 _ _ _ D4 _ _ _ G4 _ F4 _
+| E4 _ _ _ A4 _ _ _ A4 _ _ _ G#4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _ | A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _
+| _ _ _ _ G4 _ _ _ E4 _ _ _ F4 _ E4 _ | D4 _ _ _ A4 _ _ _ A4 _ _ _ G#4 _ _ _
+| A4 _ _ _ A4^ _ _ _ _ _ _ _ C5 _ _ _ | C5 _ _ _ A4 _ _ _ B-4 _ _ _ A4 _ G4 _
+| A4 _ _ _ G4 _ _ _ F4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-060
+Titel: Beklemmtes Hertz, was wilt du lange Sorgen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:minor
+G4 _ _ _ B-4 _ _ _ A4 _ G4 _ | F#4 _ _ _ G4 _ _ _ A4 _ B-4 _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | B-4 _ _ _ B-4 _ _ _ C5 _ _ _ D5 _ _ _
+| E-5 _ _ _ D5 _ C5 _ D5^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ C5 _ _ _ B-4 _ _ _
+| E-5 _ _ _ E-5 _ _ _ D5 _ _ _ B-4 _ _ _ | C5 _ D5 _ E-5 _ _ _ D5^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ B-4 _ _ _ C5 _ _ _ | D5 _ _ _ C5 _ _ _ E-5 _ _ _ E-5 _ _ _
+| D5 _ _ _ E-5 _ _ _ C5 _ _ _ _ _ _ _ | B-4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _
+| D5 _ _ _ A4 _ _ _ A4 _ _ _ B-4 _ A4 _ | G4 _ _ _ A4 _ G4 _ F#4^ _ _ _ _ _ _ _
+| _ _ _ _ D4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-061
+Titel: Beschwertes Hertz, leg ab die Sorgen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:major
+[: D4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ C5 _ _ _ | A4 _ _ _ _ _ _ _ G4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ A4 _ _ _ B4 _ A4 _ | G4 _ _ _ F#4 _ _ _ E4 _ _ _ E4 _ _ _
+| D4^ _ _ _ :] F#4 _ _ _ G4 _ _ _ A4 _ _ _ | B4 _ _ _ G4 _ _ _ C5 _ _ _ B4 _ _ _
+| A4 _ _ _ A4^ _ _ _ _ _ _ _ A4 _ _ _ | B4 _ _ _ A4 _ _ _ B4 _ C#5 _ D5 _ _ _
+| D5 _ _ _ C#5 _ _ _ D5^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _
+| G4 _ _ _ A4 _ G4 _ F#4 _ _ _ G4 _ _ _ | A4 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-073
+Titel: Das Jesulein kan keine Herberg finden
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 D:minor
+[: D5 _ _ _ C5 _ _ _ B-4 _ _ _ | A4 _ _ _ B4 _ _ _ C#5 _ _ _ D5 _ _ _ | D5 _ _ _ C#5 _ _ _ D5 _ _ _ D5^ _ _ _
+| _ _ _ _ D5 _ _ _ C5 _ _ _ D5 _ _ _ | C5 _ _ _ B-4 _ _ _ A4 _ _ _ B-4 _ _ _
+| A4 _ _ _ G4 _ _ _ F4^ _ _ _ _ _ _ _ | _ _ _ _ :] A4 _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ _ _ D5 _ C5 _ _ _ B-4 _ _ _ | A4 _ _ _ A4^ _ _ _ _ _ _ _ C5 _ _ _
+| C5 _ _ _ D5 _ _ _ B-4 _ _ _ _ _ C5 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ E5 _ _ _
+| D5 _ _ _ D5 _ _ _ D5 _ _ _ C#5 _ _ _ | D5 _ _ _ D5^ _ _ _
+
+# A-MCAU_RE1755-074
+Titel: Das ist ein theures Wort, daß Jesus
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:minor
+B4 _ _ _ C5 _ _ _ B4 _ A4 _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ B4 _ _ _ C5 _ _ _ C5 _ _ _
+| B4 _ _ _ B4 _ _ _ B4 _ _ _ _ _ A4 _ | B4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ G4 _ _ _ C5 _ _ _ C5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _
+| E5 _ _ _ D5 _ C5 _ B4 _ _ _ D5 _ _ _ | C5 _ _ _ C5 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ D4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _
+| G4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _ | _ _ _ _ B4 _ _ _ D5 _ _ _ A4 _ _ _
+| B4 _ _ _ D5 _ _ _ D5 _ _ _ C#5 _ _ _ | D5^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _
+| E5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _ F#4^ _ _ _
+| _ _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ F#4^ _ _ _ _ _ _ _ D4 _ _ _ | G4 _ _ _ G4 _ _ _ F#4 _ _ _ B-4 _ _ _
+| B4 _ _ _ E5 _ _ _ D5 _ _ _ C#5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| C5 _ _ _ B4 _ A4 _ G4 _ _ _ F#4 _ _ _ | E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-076_SID082
+Titel: Dein Mittler kommt, auf blöde
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:major
+[: A4 _ B4 _ C#5 _ _ _ C#5 _ _ _ | B4 _ _ _ E5 _ _ _ A4 _ _ _ D5 _ _ _ | C#5 _ _ _ _ _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ C#5 _ D5 _ E5 _ _ _ B4 _ _ _ | B4 _ _ _ C#5 _ _ _ A4 _ _ _ B4 _ A4 _
+| G#4^ _ _ _ :] B4 _ _ _ B4 _ _ _ E4 _ _ _ | E4 _ _ _ A4 _ _ _ A4 _ _ _ G#4 _ _ _
+| F#4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ E4 _ _ _ A4 _ _ _ A4 _ _ _
+| B4 _ _ _ C#5 _ _ _ D5 _ _ _ E5 _ D5 _ | C#5 _ _ _ C#5^ _ _ _ _ _ _ _ E5 _ _ _
+| D5 _ _ _ C#5 _ _ _ D5 _ C#5 _ B4 _ _ _ | C#5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ E4 _ _ _ E4 _ _ _ D4 _ _ _ | C#4 _ _ _ E4 _ _ _ A4 _ _ _ B4 _ A4 _
+| G#4 _ _ _ G#4^ _ _ _ _ _ _ _ B4 _ _ _ | B4 _ _ _ C#5 _ _ _ A4 _ _ _ D5 _ _ _
+| C#5 _ _ _ C#5 _ _ _ B4 _ _ _ B4^ _ _ _ | _ _ _ _ C#5 _ _ _ A4 _ _ _ F#4 _ _ _
+| D5 _ _ _ C#5 _ B4 _ C#5 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-078
+Titel: Der du bist A und O Anfang
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 D:major
+A4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ _ _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | B4 _ _ _ G#4 _ _ _ A4 _ _ _ B4 _ _ _
+| C#5 _ _ _ D5 _ _ _ C#5 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ C#5 _ _ _
+| D5 _ _ _ D5 _ _ _ C#5 _ _ _ B-4 _ _ _ | B4 _ _ _ E5 _ _ _ D5 _ _ _ C#5 _ _ _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | C#5 _ _ _ B4 _ _ _ C#5 _ _ _ G#4 _ _ _
+| A4 _ _ _ B4 _ _ _ C#5 _ _ _ D5 _ C#5 _ | B4 _ _ _ _ _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _ | B4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| B4 _ C#5 _ D5 _ _ _ C#5^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ D5 _ _ _ A4 _ _ _
+| B4 _ _ _ A4 _ _ _ B4 _ A4 _ G4 _ _ _ | F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-082_SID015
+Titel: Der Weg, den Christus selbst gegangen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:major
+[: D4 _ _ _ G4 _ _ _ A4 _ _ _ | B4 _ _ _ G4 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ G4^ _ _ _ _ _ _ _ B4 _ _ _
+| A4 _ _ _ D5 _ _ _ B4 _ _ _ E5 _ _ _ | D5 _ _ _ C#5 _ _ _ D5^ _ _ _ _ _ _ _
+| _ _ _ _ :] A4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ D4 _ _ _ G4 _ _ _ A4 _ _ _
+| B4 _ _ _ B4^ _ _ _ _ _ _ _ B4 _ _ _ | A4 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _ | _ _ _ _ D4 _ _ _ G4 _ _ _ A4 _ _ _
+| B4 _ _ _ G4 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ G4^ _ _ _ _ _ _ _ D5 _ _ _
+| G4 _ _ _ C5 _ _ _ F#4 _ _ _ G4 _ A4 _ | B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-084
+Titel: Die Macht ist vor der Thür
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 B:minor
+[: F#4 _ _ _ B4 _ _ _ B-4 _ _ _ | B4 _ _ _ C#5 _ B-4 _ B4^ _ _ _ _ _ _ _ | _ _ _ _ B4 _ C#5 _ D5 _ _ _ A4 _ _ _
+| F#4 _ _ _ G4 _ _ _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ :] D4 _ _ _ F#4 _ _ _ E4 _ _ _
+| F#4 _ _ _ G#4 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ B4 _ _ _ C#5 _ _ _ D5 _ _ _
+| C#5 _ _ _ _ _ B4 _ B4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-088
+Titel: Du bist ja, Jesu, meine Freude
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 F:major
+[: F4 _ _ _ C5 _ _ _ A4 _ _ _ | D5 _ _ _ _ _ _ _ C5 _ _ _ | B-4 _ _ _ _ _ _ _ A4 _ B-4 _
+| A4 _ _ _ G4 _ _ _ F4^ _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ _ _ _ _ E5 _ _ _ | D5 _ _ _ D5 _ _ _ _ _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ :] | A4 _ _ _ A4 _ _ _ F4 _ _ _
+| G4 _ _ _ _ _ _ _ B-4 _ _ _ | A4 _ _ _ _ _ _ _ E5 _ _ _
+| F5 _ _ _ E5 _ _ _ D5^ _ _ _ | C5 _ _ _ D5 _ _ _ E5 _ _ _
+| F5 _ _ _ _ _ _ _ C5 _ _ _ | D5 _ _ _ _ _ _ _ E-5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4^ _ _ _ | A4 _ _ _ B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ _ _ _ _ E5 _ _ _ | D5 _ _ _ _ _ _ _ C#5 _ _ _
+| D5^ _ _ _ _ _ _ _ C5 _ _ _ | D5 _ _ _ _ _ _ _ C5 _ _ _
+| B-4 _ _ _ _ _ _ _ A4 _ _ _ | G4 _ _ _ G4 _ _ _ _ _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-098
+Titel: Ein’s Christen Hertz sehnt sich
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 D:minor
+[: D4 _ _ _ F4 _ _ _ F4 _ G4 _ | E4 _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _ | D5 _ _ _ E5 _ D5 _ C#5 _ _ _ _ _ B4 _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ A4 _ G4 _
+| F4 _ _ _ G4 _ _ _ F4 _ _ _ E4 _ _ _ | D4^ _ _ _ :] D4 _ _ _ A4 _ _ _ A4 _ _ _
+| A4 _ _ _ A4 _ _ _ G4 _ _ _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ _ _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | D4 _ _ _ G4 _ _ _ E4 _ _ _ F4 _ _ _
+| G4 _ _ _ A4 _ G4 _ F4 _ _ _ G4 _ _ _ | F4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-103
+Titel: Erleuchte mich, Herr, mein Licht
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:major
+B4 _ _ _ B4 _ C5 _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ G4 _ _ _ A4 _ _ _
+| B4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| B4 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ C#5 _ D5 _ _ _ D5 _ _ _ C#5 _ _ _ | D5^ _ _ _ _ _ _ _ _ _ _ _ A4 _ B4 _
+| C5 _ _ _ C5 _ _ _ B4 _ _ _ C5 _ B4 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| B4 _ _ _ C5 _ _ _ C5 _ _ _ B4 _ _ _ | C5^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| D5 _ _ _ G4 _ _ _ B4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-105
+Titel: Erwach, o Mensch, erwache
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:dorian
+B4 _ _ _ B4 _ _ _ B4 _ _ _ | C#5 _ _ _ B4 _ _ _ A4 _ _ _ C#5 _ B4 _ | A4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ C#5 _ _ _ D5 _ _ _ C#5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| B4 _ _ _ B4 _ _ _ C#5 _ _ _ B4 _ _ _ | A4 _ _ _ C#5 _ B4 _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ A4 _ _ _ A4 _ _ _ | A4 _ _ _ B4 _ A4 _ G4 _ F#4 _ E4 _ _ _
+| D4^ _ _ _ _ _ _ _ _ _ _ _ F#4 _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _
+| D5 _ _ _ C#5 _ _ _ B4^ _ _ _ _ _ _ _ | _ _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _
+| A4 _ _ _ B4 _ A4 _ G4 _ _ _ F#4 _ _ _ | E4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| A4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ A4 _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ D5 _ _ _ C#5 _ _ _ | B4 _ _ _ G4 _ _ _ A4 _ G4 _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-108
+Titel: Fahre fort, fahre fort, Zion
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 C:major
+C4 _ D4 _ E4 _ F4 _ G4^ _ _ _ _ _ _ _ | A4 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _ | E5 _ _ _ D5 _ _ _ C5 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _ | G4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ D5 _ C5 _ B4 _ _ _ G4^ _ _ _ | D5 _ _ _ D5 _ _ _ E5 _ D5 _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _ | A4 _ _ _ A4 _ _ _ G4 _ _ _ G4 _ _ _
+| F4 _ _ _ G4 _ F4 _ E4 _ _ _ C4^ _ _ _ | D4 _ _ _ D4 _ _ _ C4 _ _ _ D4 _ _ _
+| E4 _ _ _ F4 _ _ _ G4 _ F4 _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ C4 _ D4 _ E4 _ F4 _
+| G4^ _ _ _ _ _ _ _ A4 _ _ _ B4 _ _ _ | C5^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-112
+Titel: Fröhlich soll mein Hertze springen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 F:major
+F4 _ _ _ G4 _ _ _ A4 _ B-4 _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ _ _ _ _ | F4^ _ _ _ _ _ _ _ B-4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ A4 _ _ _ B4 _ _ _ | C5^ _ _ _ _ _ _ _ B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ G4 _ _ _ A4 _ _ _ _ _ _ _ | G4^ _ _ _ _ _ _ _ C5 _ _ _ A4 _ _ _
+| B-4 _ _ _ C5 _ _ _ D5 _ _ _ D5 _ _ _ | D5 _ _ _ C#5 _ _ _ D5^ _ _ _ _ _ _ _
+| E5 _ _ _ E5 _ _ _ F5^ _ _ _ _ _ _ _ | C5 _ _ _ C5 _ B-4 _ A4^ _ _ _ _ _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4 _ _ _ _ _ _ _ F4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-115
+Titel: Gedencke mein, Jehovah
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:minor
+[: E4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ B4 _ C5 _ D5 _ _ _ A4 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ :] E4 _ _ _ G4 _ _ _ F#4 _ _ _ | G4 _ _ _ B4 _ _ _ B-4 _ _ _ B4 _ _ _
+| B4 _ _ _ B-4 _ _ _ B4^ _ _ _ _ _ _ _ | _ _ _ _ B4 _ _ _ E5 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | E5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _
+| D5 _ _ _ C5 _ _ _ B4 _ _ _ G4 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _ G4 _ A4 _
+| G4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-116
+Titel: Gelaßenheit, du angenehmer Gast
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:minor
+B4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ C5 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ C#5 _ _ _ B4 _ _ _ | B-4 _ _ _ B4 _ _ _ C#5 _ _ _ E5 _ _ _
+| D5 _ _ _ C#5 _ _ _ B4^ _ _ _ _ _ _ _ | _ _ _ _ C5 _ _ _ B4 _ _ _ F#4 _ _ _
+| G4 _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| G4 _ _ _ F#4 _ _ _ E4 _ _ _ C5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | F#4 _ _ _ G4 _ _ _ C5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | F#4 _ _ _ G4 _ _ _ C5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ A4 _ _ _ A4 _ _ _ | B4 _ _ _ D5 _ _ _ D5 _ _ _ C#5 _ _ _
+| D5^ _ _ _ _ _ _ _ D5 _ _ _ B4 _ _ _ | B-4 _ _ _ B4 _ _ _ B4 _ _ _ B-4 _ _ _
+| B4^ _ _ _ _ _ _ _ B4 _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4 _ _ _ E-4 _ _ _
+| E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-117
+Titel: Christen erwarten in allerley Fällen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 F:major
+[: C5 _ _ _ C5 _ _ _ B-4 _ _ _ | A4 _ _ _ G4 _ _ _ F4 _ _ _ | E4 _ _ _ F4 _ _ _ G4 _ _ _
+| A4 _ _ _ _ _ G4 _ F4^ _ _ _ | G4 _ _ _ G4 _ _ _ C5 _ _ _
+| D5 _ _ _ _ _ E5 _ C5 _ _ _ | C5 _ _ _ _ _ D5 _ B4 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ :] | G4 _ _ _ G4 _ _ _ F4 _ _ _
+| E4 _ _ _ G4 _ _ _ C5 _ _ _ | B-4 _ _ _ _ _ A4 _ B-4 _ _ _
+| A4 _ _ _ _ _ G4 _ F4^ _ _ _ | A4 _ _ _ G4 _ _ _ F4 _ _ _
+| E4 _ _ _ C4 _ _ _ F4 _ _ _ | F4 _ _ _ _ _ G4 _ E4 _ _ _
+| F4 _ _ _ _ _ _ _ F4^ _ _ _
+
+# A-MCAU_RE1755-121
+Titel: Gott! den ich als Liebe kenne
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:minor
+E4 _ _ _ E4 _ _ _ E4 _ _ _ E4 _ _ _ | A4 _ _ _ B4 _ A4 _ G#4 _ _ _ E4^ _ _ _ | A4 _ _ _ B4 _ _ _ C5 _ _ _ B4 _ _ _
+| C5 _ _ _ D5 _ _ _ E5^ _ _ _ _ _ _ _ | C5 _ _ _ C5 _ _ _ C5 _ _ _ C5 _ _ _
+| C5 _ D5 _ E5 _ _ _ D5^ _ _ _ _ _ _ _ | C5 _ _ _ E5 _ _ _ D5 _ C5 _ B4 _ _ _
+| A4 _ _ _ G#4 _ _ _ A4 _ _ _ A4^ _ _ _ | G4 _ _ _ G4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4 _ _ _ G4 _ F4 _ E4^ _ _ _ _ _ _ _ | G4 _ _ _ C5 _ _ _ A4 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ C5 _ _ _ C5^ _ _ _ | G4 _ _ _ C5 _ _ _ A4 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ C5 _ _ _ C5^ _ _ _ | E5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _
+| C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-124
+Titel: Gott kans nicht böse meynen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:minor
+A4 _ _ _ G#4 _ _ _ A4 _ B4 _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _ | G#4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ G4 _
+| F4 _ _ _ F4 _ _ _ E4 _ _ _ A4 _ B4 _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ B4 _ C5 _ _ _ B4 _ _ _ | C5 _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ E5 _ _ _ | D5 _ _ _ _ _ C5 _ B4 _ _ _ C5 _ _ _
+| B4 _ _ _ _ _ A4 _ G4 _ _ _ A4 _ _ _ | F#4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ B4 _ _ _ D5 _ C5 _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ C5 _ _ _ C5 _ _ _
+| B4 _ _ _ C5 _ B4 _ A4 _ _ _ _ _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| D5 _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _ | C5 _ _ _ C5 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _ | C5 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | C5 _ _ _ E5 _ _ _ D5 _ _ _ B4 _ _ _
+| C5 _ _ _ G4 _ _ _ A4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ G#4 _ _ _ A4 _ B4 _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G#4^ _ _ _ _ _ _ _ A4 _ _ _ E4 _ _ _ | F4 _ _ _ G4 _ _ _ F4 _ _ _ _ _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ B4 _ C5 _ _ _ C5 _ _ _
+| B4 _ _ _ _ _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-127
+Titel: Gott wills machen, daß die Sachen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:minor
+E5 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _ | G#4^ _ _ _ _ _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ B4 _ _ _ C5 _ _ _ D5 _ _ _ | E5^ _ _ _ _ _ _ _ B4 _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ _ _ B4 _ _ _ A4 _ _ _ | G#4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-129
+Titel: Der Glaube ist der Sieg
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:dorian
+A4 _ _ _ E5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | _ _ _ _ C5 _ _ _ B4 _ _ _ C5 _ _ _
+| F5 _ _ _ E5 _ _ _ D5 _ _ _ _ _ _ _ | C5^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| G4 _ _ _ F4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| G4 _ _ _ F4 _ _ _ E4 _ _ _ F#4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| C5 _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ C5^ _ _ _ _ _ _ _
+| _ _ _ _ E5 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ G4 _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _ | F#4 _ _ _ F#4 _ _ _ G4 _ _ _ A4 _ _ _
+| B4 _ _ _ C5 _ B4 _ A4 _ _ _ _ _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| F#4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ F4 _ _ _ | E4 _ _ _ G4 _ _ _ C5 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G#4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ E5 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-135
+Titel: Hüter, wird die Nacht der Sünden
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:dorian
+A4 _ _ _ B4 _ _ _ C5 _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ A4^ _ _ _ | G#4 _ _ _ A4 _ _ _ B4 _ _ _ B4^ _ _ _
+| E5 _ _ _ E5 _ _ _ D5 _ _ _ D5 _ _ _ | C5 _ _ _ _ _ C5 _ B4^ _ _ _ _ _ _ _
+| E4 _ _ _ E4 _ _ _ F#4 _ _ _ F#4 _ _ _ | G#4 _ _ _ G#4 _ _ _ A4 _ _ _ A4^ _ _ _
+| B4 _ _ _ E5 _ D5 _ C5 _ _ _ A4^ _ _ _ | B4 _ _ _ C5 _ _ _ D5 _ _ _ C5 _ B4 _
+| C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-137
+Titel: Ich Erde, was erkühn ich mich
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 D:dorian
+D4 _ _ _ | D4 _ _ _ _ _ _ _ D4 _ _ _ | A4 _ _ _ _ _ _ _ B4 _ _ _
+| C5 _ _ _ _ _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _
+| E4 _ _ _ F4 _ _ _ G4 _ _ _ | A4 _ _ _ _ _ _ _ D5 _ _ _
+| D5 _ _ _ _ _ _ _ C#5 _ _ _ | D5^ _ _ _ _ _ _ _ _ _ _ _
+| D5 _ _ _ E5 _ _ _ B4 _ _ _ | C5 _ _ _ _ _ _ _ A4 _ _ _
+| A4 _ _ _ _ _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _
+| A4 _ _ _ G4 _ _ _ B-4 _ _ _ | A4 _ _ _ _ _ _ _ G4 _ _ _
+| F4 _ _ _ _ _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-142
+Titel: Jesu, gieb mir deine Fülle
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:minor
+D5 _ _ _ B-4 _ A4 _ G4 _ _ _ B-4 _ A4 _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ G4^ _ _ _ | B-4 _ _ _ B-4 _ _ _ A4^ _ _ _ _ _ _ _
+| D5 _ _ _ D5 _ _ _ C5^ _ _ _ _ _ _ _ | G4 _ _ _ A4 _ _ _ B-4 _ _ _ A4 _ _ _
+| G4 _ _ _ F#4 _ G4 _ A4 _ _ _ A4^ _ _ _ | G4 _ _ _ A4 _ _ _ B-4 _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ B-4 _ A4 _ _ _ A4^ _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ G4^ _ _ _
+
+# A-MCAU_RE1755-143
+Titel: Jesu, laß mich mit Verlangen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 D:major
+F#4 _ _ _ D4 _ _ _ A4 _ _ _ A4 _ _ _ | B4 _ _ _ A4 _ G4 _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ D5 _ _ _ C#5 _ _ _
+| D5 _ _ _ D5^ _ _ _ E5 _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ B4 _ C#5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-145
+Titel: Jesu, wahres Lebens=Brod
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:major
+A4 _ _ _ A4 _ _ _ G#4 _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ B4^ _ _ _ _ _ _ _ | B4 _ _ _ C#5 _ _ _ A4 _ _ _ G#4 _ _ _
+| F#4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _ | C#5 _ _ _ C#5 _ _ _ B4 _ _ _ B4 _ _ _
+| A4 _ _ _ A4 _ _ _ G#4 _ _ _ _ _ _ _ | F#4^ _ _ _ _ _ _ _ A4 _ _ _ G#4 _ _ _
+| A4 _ _ _ B4 _ _ _ C#5 _ _ _ D5 _ _ _ | D5 _ _ _ C#5 _ _ _ D5^ _ _ _ _ _ _ _
+| C#5 _ _ _ C#5 _ _ _ B4 _ _ _ B4 _ _ _ | A4 _ _ _ A4 _ _ _ G#4^ _ _ _ _ _ _ _
+| A4 _ _ _ B4 _ _ _ C#5 _ _ _ A4 _ _ _ | A4 _ _ _ G#4 _ _ _ A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-148
+Titel: Jesu, wie sanft und wie so leichte
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 A:minor
+A4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ _ _ _ _ B4 _ _ _ | A4 _ _ _ _ _ _ _ B4 _ _ _
+| G#4 _ _ _ E4^ _ _ _ B4 _ _ _ | D5 _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ | G#4 _ _ _ _ _ _ _ A4 _ _ _
+| G#4^ _ _ _ _ _ _ _ E5 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _
+| D5 _ _ _ _ _ _ _ D5 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _
+| B4^ _ _ _ _ _ _ _ B4 _ _ _ | C#5 _ _ _ _ _ _ _ C#5 _ _ _
+| E-5 _ _ _ _ _ E-5 _ E5 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _ B4 _ _ _ | C5 _ _ _ _ _ _ _ B4 _ _ _
+| A4 _ _ _ B4 _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ A4 _ _ _
+| G#4^ _ _ _ _ _ _ _ E4 _ _ _ | A4 _ _ _ _ _ B4 _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G#4 _ _ _ | A4^ _ _ _ _ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-149
+Titel: Immanuel, des Güte nicht zu
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:minor
+[: B4 _ _ _ G4 _ _ _ _ _ F#4 _ | E4 _ _ _ B4 _ _ _ C5 _ _ _ _ _ D5 _ | B4 _ _ _ B4 _ _ _ B4 _ _ _ _ _ A4 _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ C5 _ | D5 _ _ _ _ _ C5 _ B4 _ _ _ C5 _ _ _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _ :] | B4 _ _ _ B4 _ _ _ B4 _ A4 _ A4 _ _ _
+| A4 _ _ _ B4 _ A4 _ G4 _ _ _ E4^ _ _ _ | E5 _ _ _ E5 _ _ _ E5 _ _ _ D5 _ C#5 _
+| D5 _ _ _ C#5 _ _ _ B4^ _ _ _ _ _ _ _ | G#4 _ _ _ G#4 _ _ _ A4 _ _ _ B4 _ C5 _
+| B4 _ _ _ E5 _ D5 _ C5 _ _ _ A4^ _ _ _ | B4 _ _ _ _ _ B4 _ C5 _ _ _ B4 _ A4 _
+| G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-152
+Titel: O süßes Wort, das Gott nach langen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 B:minor
+[: B4 _ _ _ D5 _ _ _ C#5 _ _ _ | B4 _ _ _ D5 _ _ _ C#5 _ _ _ D5 _ _ _ | B4 _ _ _ A4 _ _ _ G4 _ _ _ _ _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | B4 _ _ _ A4 _ G4 _ F#4 _ _ _ A4 _ _ _
+| B4 _ _ _ D5 _ _ _ D5 _ _ _ C#5 _ _ _ | D5^ _ _ _ :] A4 _ _ _ D5 _ _ _ C5 _ _ _
+| B4 _ _ _ B4 _ _ _ E5 _ _ _ D5 _ _ _ | C#5^ _ _ _ _ _ _ _ _ _ _ _ C#5 _ _ _
+| D5 _ _ _ C#5 _ B4 _ B-4 _ _ _ F#4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _ C#5 _ _ _
+| B4 _ _ _ B-4 _ _ _ B4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-154
+Titel: Mein Jesu, hier sind seine Brüder
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:minor
+[: D5 _ _ _ E-5 _ _ _ D5 _ C5 _ | B-4 _ _ _ G4 _ _ _ G4 _ _ _ F#4 _ _ _ | G4 _ _ _ G4^ _ _ _ _ _ _ _ B-4 _ _ _
+| C5 _ _ _ E-5 _ _ _ D5 _ _ _ E-5 _ _ _ | D5 _ _ _ C5 _ _ _ B-4^ _ _ _ _ _ _ _
+| _ _ _ _ :] D5 _ _ _ C5 _ _ _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ A4 _ G4 _
+| F#4 _ _ _ D4^ _ _ _ _ _ _ _ D4 _ _ _ | G4 _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ A4 _
+| B-4 _ _ _ A4 _ _ _ G4 _ _ _ G4^ _ _ _
+
+# A-MCAU_RE1755-156
+Titel: Mein Abba! deßen treu
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:major
+[: B4 _ _ _ A4 _ _ _ D5 _ _ _ | B4 _ _ _ A4 _ G4 _ F#4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ C5 _ _ _ B4 _ _ _
+| A4 _ _ _ G4 _ A4 _ B4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| E4 _ _ _ A4 _ _ _ D4 _ _ _ E4 _ _ _ | F#4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ D5 _ _ _ D5 _ _ _ C#5 _ _ _ | D5^ _ _ _ :] A4 _ _ _ F#4 _ _ _ A4 _ _ _
+| B4 _ _ _ E5 _ D5 _ C#5^ _ _ _ _ _ _ _ | _ _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ G4 _ _ _ F#4 _ _ _ E4 _ _ _ | D4^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4^ _ _ _ _ _ _ _ _ _ _ _ D4 _ _ _
+| G4 _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-160_SID049
+Titel: Mein Heiland, nimmt die Sünder an
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 C:major
+[: G4 _ _ _ C5 _ _ _ B4 _ A4 _ | G4 _ _ _ A4 _ _ _ G4 _ _ _ F4 _ _ _ | E4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| C5 _ _ _ G4 _ _ _ F#4 _ _ _ G4 _ A4 _ | B4 _ _ _ C5 _ B4 _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ :] C5 _ D5 _ E5 _ _ _ C5 _ _ _ | A4 _ _ _ B4 _ C5 _ B4 _ _ _ A4 _ _ _
+| G#4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ C5 _ | D5 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ C5 _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _ | _ _ _ _ A4 _ _ _ G4 _ _ _ C5 _ _ _
+| B4 _ _ _ G4 _ _ _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ G4 _ _ _ C5 _ _ _ | B4 _ _ _ G4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ F4 _ _ _ E4 _ _ _ C4 _ _ _
+| G4 _ _ _ G4 _ _ _ C5 _ _ _ C5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ G4 _ _ _
+| C5 _ _ _ B4 _ A4 _ G4 _ _ _ F4 _ _ _ | E4 _ _ _ D4 _ _ _ C4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-161
+Titel: Mein Vater zeuge mich
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:minor
+E4 _ _ _ | E4 _ _ _ A4 _ _ _ G#4 _ _ _ A4 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| G4 _ _ _ E4 _ _ _ A4 _ G4 _ F4 _ _ _ | E4 _ _ _ D4 _ _ _ C4^ _ _ _ _ _ _ _
+| _ _ _ _ E5 _ _ _ D5 _ _ _ D5 _ _ _ | C5 _ _ _ C5 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ A4 _ _ _ G4 _ _ _ A4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+| _ _ _ _ E4 _ _ _ E4 _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ C5 _ _ _ D5 _ _ _ E5 _ _ _ | A4 _ _ _ C5 _ _ _ C5 _ _ _ B4 _ _ _
+| C5^ _ _ _ _ _ _ _ _ _ _ _ E5 _ _ _ | D5 _ _ _ D5 _ _ _ C5 _ _ _ C5 _ _ _
+| B4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ _ _ A4 _ _ _ G#4 _ _ _
+| A4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-176
+Titel: Sieh hier bin ich Ehren-König
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:major
+[: B4 _ _ _ G4 _ _ _ A4 _ _ _ D5 _ _ _ | G4 _ _ _ A4 _ G4 _ F#4 _ E4 _ D4^ _ _ _ | E4 _ _ _ F#4 _ _ _ G4 _ _ _ G4 _ _ _
+| A4 _ B4 _ C5 _ _ _ B4^ _ _ _ _ _ _ _ :] | B4 _ _ _ G4 _ _ _ A4 _ _ _ D5 _ _ _
+| D5 _ _ _ C#5 _ _ _ D5 _ _ _ D5^ _ _ _ | E5 _ _ _ D5 _ C5 _ B4 _ _ _ D5 _ C5 _
+| B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-177
+Titel: Wach auf, wach auf, du sichre Welt
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:major
+[: G#4 _ _ _ B4 _ _ _ A4 _ _ _ | G#4 _ _ _ A4 _ _ _ G#4 _ _ _ F#4 _ _ _ | E4^ _ _ _ _ _ _ _ _ _ _ _ F#4 _ _ _
+| G#4 _ _ _ B-4 _ _ _ B4 _ _ _ C#5 _ _ _ | E-5 _ _ _ C#5 _ _ _ B4 _ _ _ B-4 _ _ _
+| B4^ _ _ _ :] F#4 _ _ _ F#4 _ _ _ G#4 _ _ _ | A4 _ _ _ A4 _ _ _ G#4 _ _ _ _ _ G#4 _
+| F#4 _ _ _ F#4^ _ _ _ _ _ _ _ B4 _ _ _ | G#4 _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _
+| G#4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _ | _ _ _ _ F#4 _ _ _ G#4 _ _ _ B-4 _ _ _
+| B4 _ _ _ E-5 _ _ _ C#5 _ _ _ C#5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _
+| C#5 _ _ _ B4 _ A4 _ G#4 _ _ _ A4 _ _ _ | B4 _ _ _ A4 _ _ _ G#4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-180
+Titel: Wen seh’ ich dort an jenem Berge liegen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:dorian
+[: E4 _ _ _ G4 _ _ _ A4 _ _ _ | B4 _ _ _ B4 _ _ _ C#5 _ _ _ E-5 _ _ _ | E5 _ _ _ F#5 _ E5 _ E-5 _ _ _ B4^ _ _ _
+| _ _ _ _ E5 _ _ _ E5 _ _ _ E-5 _ _ _ | D5 _ _ _ C#5 _ B4 _ B-4 _ _ _ B4 _ _ _
+| B4 _ _ _ B-4 _ _ _ B4^ _ _ _ _ _ _ _ | _ _ _ _ :] F#4 _ _ _ F#4 _ _ _ A4 _ _ _
+| G4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _ | _ _ _ _ B-4 _ _ _ B4 _ _ _ D5 _ _ _
+| C#5 _ _ _ C#5 _ _ _ B4^ _ _ _ _ _ _ _ | _ _ _ _ E5 _ _ _ D5 _ _ _ C5 _ _ _
+| B4 _ _ _ D5 _ _ _ C5 _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4 _ _ _ _ _ _ _
+| E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-181
+Titel: Seligstes Weesen, unendliche Wonne
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 G:minor
+[: G4 _ _ _ _ _ A4 _ B-4 _ _ _ | A4 _ _ _ A4 _ _ _ D5 _ _ _ | B-4 _ _ _ _ _ A4 _ G4 _ _ _
+| F#4 _ _ _ D4^ _ _ _ _ _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4 _ G4 _ A4 _ _ _ D5 _ _ _ | D5 _ _ _ C#5 _ B4 _ C#5 _ _ _
+| D5^ _ _ _ _ _ _ _ _ _ _ _ :] | C5 _ _ _ A4 _ _ _ C5 _ _ _
+| D5 _ _ _ B-4^ _ _ _ _ _ _ _ | F5 _ _ _ C5 _ _ _ E-5 _ _ _
+| D5 _ _ _ B-4^ _ _ _ _ _ _ _ | E-5 _ _ _ _ _ F5 _ D5 _ _ _
+| C5 _ _ _ _ _ D5 _ B-4 _ _ _ | A4 _ _ _ _ _ B-4 _ G4 _ _ _
+| F#4 _ _ _ D4^ _ _ _ _ _ _ _ | D5 _ _ _ _ _ C5 _ B-4 _ _ _
+| E-5 _ _ _ _ _ D5 _ C5 _ _ _ | B-4 _ _ _ _ _ C5 _ A4 _ _ _
+| G4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-184
+Titel: Ich armes Menschen-Kind
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:minor
+D5 _ _ _ G4 _ _ _ B-4 _ _ _ | A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _ | _ _ _ _ D4 _ _ _ G4 _ _ _ F4 _ _ _
+| E4 _ _ _ E4 _ _ _ D4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ C5 _ _ _ B-4 _ _ _
+| A4 _ _ _ G4 _ _ _ F#4 _ _ _ F#4^ _ _ _ | _ _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4 _ _ _ E-4 _ _ _ D4 _ _ _ D4^ _ _ _ | _ _ _ _ F4 _ _ _ G4 _ _ _ B-4 _ _ _
+| B-4 _ _ _ A4 _ _ _ B-4^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ C5 _ _ _ B-4 _ _ _
+| A4 _ _ _ G4 _ _ _ F#4 _ _ _ F#4^ _ _ _ | _ _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4 _ _ _ E-4 _ _ _ D4 _ _ _ D4^ _ _ _ | _ _ _ _ E4 _ _ _ F#4 _ _ _ G4 _ _ _
+| G4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-186
+Titel: Liebster Jesu, du wirst kommen
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:major
+G4 _ _ _ A4 _ _ _ B4 _ _ _ B4 _ _ _ | A4 _ _ _ A4 _ _ _ G4 _ _ _ G4^ _ _ _ | D5 _ _ _ B4 _ _ _ E5 _ _ _ D5 _ _ _
+| C5 _ _ _ C5 _ _ _ B4 _ _ _ B4^ _ _ _ | G4 _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _
+| A4 _ _ _ G4 _ _ _ F#4^ _ _ _ _ _ _ _ | G4 _ _ _ F4 _ _ _ E4^ _ _ _ _ _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ C5 _ _ _ | B4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-190
+Titel: Den die Engel droben
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 G:major
+G4 _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _ | D5 _ _ _ _ _ _ _ D5^ _ _ _ _ _ _ _ | D5 _ _ _ C5 _ _ _ B4 _ _ _ B4 _ _ _
+| A4 _ _ _ _ _ _ _ G4^ _ _ _ _ _ _ _ | G#4 _ _ _ G#4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ B4 _ _ _
+| A4 _ _ _ _ _ _ _ G4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-192
+Titel: Verborgener Gott! du wohnst in einem Lichte
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 E:minor
+[: F#4 _ _ _ G4 _ _ _ G4 _ _ _ | F#4 _ _ _ G4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ :] A4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ C5 _ _ _ B4 _ _ _ E5 _ _ _
+| D5 _ _ _ D5 _ _ _ C5^ _ _ _ _ _ _ _ | _ _ _ _ D5 _ _ _ E5 _ _ _ D5 _ _ _
+| C5 _ _ _ B4 _ _ _ A4 _ _ _ B4 _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | A4 _ _ _ B4 _ _ _ G4 _ _ _ G4 _ _ _
+| F#4 _ _ _ B-4 _ _ _ B4 _ _ _ C#5 _ _ _ | B4 _ _ _ B-4 _ _ _ B4^ _ _ _ _ _ _ _
+| _ _ _ _ C5 _ _ _ B4 _ _ _ B4 _ _ _ | A4 _ _ _ A4 _ _ _ G4 _ _ _ G4 _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ B4 _ _ _ | G4 _ _ _ F#4 _ _ _ E4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-194
+Titel: Lobe, o Seele, den mächtigen Herrn
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+3/4 E-:major
+[: E-4 _ _ _ E-4 _ _ _ F4 _ _ _ | G4 _ _ _ G#4 _ _ _ B-4 _ _ _ | G#4 _ _ _ _ _ G#4 _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _ | B-4 _ _ _ A4 _ _ _ B-4 _ _ _
+| E-5 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ _ _ C5 _ A4 _ _ _
+| B-4^ _ _ _ _ _ _ _ _ _ _ _ :] | B-4 _ _ _ C5 _ _ _ C#5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ | C5 _ _ _ _ _ D5 _ E-5 _ _ _
+| D5 _ _ _ _ _ _ _ B-4^ _ _ _ | C5 _ _ _ B-4 _ _ _ G#4 _ _ _
+| G4 _ _ _ F4 _ _ _ E-4 _ _ _ | E-4 _ _ _ _ _ F4 _ D4 _ _ _
+| E-4 _ _ _ _ _ _ _ E-4^ _ _ _
+
+# A-MCAU_RE1755-195
+Titel: Treuer Vater! deine Liebe
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 F:major
+F4 _ _ _ A4 _ _ _ G4 _ _ _ C5 _ _ _ | A4 _ _ _ B-4 _ _ _ G4 _ _ _ _ _ _ _ | F4^ _ _ _ _ _ _ _ A4 _ _ _ D5 _ _ _
+| B4 _ _ _ C5 _ _ _ D5 _ _ _ E5 _ _ _ | D5 _ _ _ _ _ _ _ C5^ _ _ _ _ _ _ _
+| C5 _ _ _ E-5 _ _ _ D5 _ _ _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _ G4^ _ _ _ _ _ _ _
+| A4 _ _ _ G4 _ _ _ F4 _ _ _ A4 _ _ _ | G4 _ _ _ F4 _ _ _ E4 _ _ _ E4^ _ _ _
+| F4 _ _ _ G4 _ _ _ A4 _ _ _ A4 _ _ _ | G4 _ _ _ F4 _ _ _ E4 _ _ _ _ _ _ _
+| D4^ _ _ _ _ _ _ _ F4 _ _ _ G4 _ _ _ | A4 _ _ _ B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _
+
+# A-MCAU_RE1755-196
+Titel: Auf! ihr Christen, Christi-Glieder
+Verfasser: Johann Balthasar Rein, Vierstimmig Choralbuch, 1755
+
+4/4 A:major
+[: A4 _ _ _ A4 _ _ _ B4 _ _ _ C#5 _ _ _ | D5 _ _ _ C#5 _ _ _ B4 _ _ _ _ _ _ _ | A4^ _ _ _ _ _ _ _ B4 _ _ _ B4 _ _ _
+| C#5 _ E-5 _ E5 _ _ _ E5 _ _ _ E-5 _ _ _ | E5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ :]
+| B4 _ _ _ D5 _ _ _ C#5^ _ _ _ _ _ _ _ | C#5 _ _ _ E-5 _ _ _ E5^ _ _ _ _ _ _ _
+| E5 _ _ _ D5 _ _ _ C#5 _ _ _ D5 _ _ _ | C#5 _ _ _ B4 _ _ _ A4^ _ _ _ _ _ _ _

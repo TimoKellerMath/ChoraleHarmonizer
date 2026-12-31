@@ -1,0 +1,18 @@
+# Mozarts Lied im Token-Format des Datensatzes (melody_input.py): ein Token je Sechzehntel.
+# Eingerichtet als Choral: Aus dem 6/8-Takt sind je zwei 3/4-Takte geworden (jedes Achtel ein Viertel),
+# weil in den Daten des Modells kein 6/8-Takt vorkommt. Die Pausen nach den Zeilen vertritt die Fermate, der Vorschlag
+# vor „spazieren“ entfällt, und der übergebundene Ton auf „mache“ und „Bache“ wird neu angeschlagen.
+#     python chorale_harmonizer.py examples/komm-lieber-mai.txt --seed 0
+Titel: Komm, lieber Mai, und mache
+Verfasser: Wolfgang Amadeus Mozart (KV 596), Text: Christian Adolph Overbeck
+Text: Komm, lie- ber Mai, und ma- _ che die Bäu- me wie- _ der grün, und lass mir an dem Ba- _ che die klei- nen Veil- _ chen blühn! Wie möcht ich doch _ so ger- _ ne ein Veil- _ chen wie- _ der sehn, ach, lie- ber Mai, wie ger- _ _ ne ein- mal _ spa- zie- _ ren gehn!
+
+3/4 F:major
+F4 _ _ _ | F4 _ _ _ _ _ _ _ A4 _ _ _ | C5 _ _ _ _ _ _ _ F5 _ _ _ | C5 _ _ _ _ _ _ _ _ _ _ _
+ | C5 _ _ _ A4 _ _ _ F4 _ _ _ | B-4 _ _ _ _ _ _ _ B-4 _ _ _ | B-4 _ _ _ C5 _ _ _ B-4 _ _ _ | A4^ _ _ _ _ _ _ _ F4 _ _ _
+ | F4 _ _ _ _ _ _ _ A4 _ _ _ | C5 _ _ _ _ _ _ _ F5 _ _ _ | C5 _ _ _ _ _ _ _ _ _ _ _
+ | C5 _ _ _ A4 _ _ _ F4 _ _ _ | G4 _ _ _ _ _ _ _ G4 _ _ _ | G4 _ _ _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _ A4 _ _ _
+ | B-4 _ _ _ _ _ _ _ F#4 _ _ _ | G4 _ _ _ A4 _ _ _ B-4 _ _ _ | C5 _ _ _ _ _ _ _ A4 _ _ _ | F5 _ _ _ _ _ _ _ F5 _ _ _
+ | F5 _ _ _ E5 _ _ _ D5 _ _ _ | D5 _ _ _ C5 _ _ _ B4 _ _ _ | C5^ _ _ _ _ _ _ _ F4 _ _ _
+ | F4 _ _ _ _ _ _ _ A4 _ _ _ | C5 _ _ _ _ _ _ _ F5 _ _ _ | F5 _ _ _ D5 _ _ _ B-4 _ _ _ | G4 _ _ _ _ _ _ _ D5 _ _ _
+ | C5 _ _ _ A4 _ _ _ C5 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _

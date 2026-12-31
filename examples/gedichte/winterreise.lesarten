@@ -1,0 +1,163 @@
+# Lesarten zu winterreise.txt: wie man die Gedichte liest, wenn man sie vertonen will. Ein Vorschlag von Claude,
+# keine Regel; ändern kann man alles. Fehlt eine Zeile oder das ganze Gedicht, geht es ohne.
+#
+#   Titel             wie in der Datei mit den Gedichten
+#   Lage              worum es geht und in welchem Ton; nur für den Leser
+#   Tonart            Dur, Moll, Dorisch, Phrygisch oder Mixolydisch; gilt, wenn --key fehlt
+#   Schlüsselwörter   Wort (Nummer des Verses): Es soll den höchsten oder den längsten Ton seiner Zeile tragen oder auf
+#                     der Eins stehen. Bei Doppelstrophen zählen die Verse der zweiten Strophe weiter
+#   Bögen             welche Verse zusammengehören; „steigend bis …“: Das Wort trägt den höchsten Ton des Bogens. Alles
+#                     andere daran ist nur für den Leser
+#   Betonung          ein Vers mit der Schreibweise von Hand (syllables.py), der an die Stelle des geschriebenen tritt
+
+Titel: Gute Nacht
+Lage: Einer verlässt nachts das Haus, in dem er geliebt hat, und erzählt es im Gehen, gefasst.
+Tonart: Moll
+Schlüsselwörter: Fremd (1, 2), Mai (3), Liebe (5), Eh’ (6), Schnee (8)
+Bögen: 1-2, 3-4, 5-6 steigend bis „Eh’“, 7-8 zurück
+# Der Sinn will „Fremd“, das Versmaß „bin“. „*Fremd ~bin ich“ steht hier trotzdem nicht: So beginnt keine Choralzeile, die
+# zum Rest der Strophe passt, und vier andere Betonungen lägen verkehrt. „Fremd“ bleibt im Auftakt und soll dort der
+# höchste Ton sein.
+
+Titel: Die Wetterfahne
+Lage: Die Fahne auf dem Dach der Geliebten scheint ihn auszupfeifen; höhnisch, unruhig wie der Wind.
+Tonart: Moll
+Schlüsselwörter: Wind (1), Haus (2), Wahne (3), pfiff’ (4), Flüchtling (4)
+Bögen: 1-2, 3-4 steigend bis „pfiff’“
+Betonung: Der *Wind ~spielt mit der *Wet|ter|fah|ne
+
+Titel: Gefrorene Thränen
+Lage: Erst an den gefrorenen Tropfen merkt er, dass er geweint hat; leise, erstaunt über sich selbst.
+Tonart: Moll
+Schlüsselwörter: Tropfen (1), Wangen (2), entgangen (3), geweinet (4)
+Bögen: 1-2 fallend, 3-4 steigend bis „geweinet“
+
+Titel: Erstarrung
+Lage: Er sucht unter dem Schnee die Spur der gemeinsamen Wege; rastlos, verzweifelt.
+Tonart: Moll
+Schlüsselwörter: Schnee (1), Spur (2), Hier (3), Selbander (4)
+Bögen: 1-2, 3-4
+Betonung: Selb|*an|der durch die *Flur.
+
+Titel: Der Lindenbaum
+Lage: Er erinnert sich an den Baum, unter dem er glücklich war und der ihn jetzt zur Ruhe ruft; innig, schlicht.
+Tonart: Dur
+Schlüsselwörter: Thore (1), Lindenbaum (2), träumt’ (3), Traum (4), Rinde (5), Wort (6), Freud’ (7), fort (8)
+Bögen: 1-2, 3-4, 5-6, 7-8 steigend bis „Freud’“
+
+Titel: Wasserfluth
+Lage: Seine Tränen fallen in den Schnee; mit ihm sollen sie im Frühling an ihrem Haus vorbeifließen. Schwer, mit einer
+    Hoffnung darunter.
+Tonart: Moll
+Schlüsselwörter: Thrän’ (1), Schnee (2), kalten (3), heiße (4), Weh (4), Gräser (5), Wind (6), Eis (7), zerrinnt (8)
+Bögen: 1-2, 3-4 steigend bis „heiße“, 5-6, 7-8 zurück
+Betonung: *Dur|stig *ein das *hei|ße *Weh.
+
+Titel: Auf dem Flusse
+Lage: Der Fluss, der einmal rauschte, liegt unter Eis, und er spricht zu ihm wie zum eigenen Herzen; verhalten.
+Tonart: Moll
+Schlüsselwörter: lustig (1), wilder (2), still (3), Scheidegruß (4)
+Bögen: 1-2 steigend bis „wilder“, 3-4 zurück
+Betonung: ~Giebst *kei|nen *Schei|de|gruß.
+
+Titel: Rückblick
+Lage: Er flieht aus der Stadt, atemlos, und möchte doch noch einmal zurücksehen.
+Tonart: Moll
+Schlüsselwörter: brennt (1), Eis (2), Athem (3), Thürme (4)
+Bögen: 1-2, 3-4 steigend bis „Thürme“
+
+Titel: Der greise Kopf
+Lage: Reif im Haar lässt ihn für einen Augenblick alt aussehen, und er freut sich darüber; lebensmüde, ohne Pathos.
+Tonart: Moll
+Schlüsselwörter: Reif (1), Haar (2), Greis (3), gefreuet (4)
+Bögen: 1-2, 3-4 steigend bis „Greis“
+Betonung: Der *Reif ~hatt’ *ei|nen *wei|ßen *Schein
+
+Titel: Die Krähe
+Lage: Eine Krähe begleitet ihn und wartet wohl auf seinen Tod; kreisend, auf unheimliche Art vertraut.
+Tonart: Moll
+Schlüsselwörter: Krähe (1), Stadt (2), heute (3), Haupt (4)
+Bögen: 1-2, 3-4
+
+Titel: Letzte Hoffnung
+Lage: An ein letztes Blatt hängt er seine Hoffnung; zögernd, den Fall schon erwartend.
+Tonart: Moll
+Schlüsselwörter: Hier (1), Blatt (2), bleibe (3), Gedanken (4)
+Bögen: 1-2 steigend bis „Blatt“, 3-4 zurück
+Betonung: *Hier und *da ist an den *Bäu|men
+
+Titel: Der stürmische Morgen
+Lage: In einem Wintersturm erkennt er sein eigenes Herz; wild, fast froh.
+Tonart: Moll
+Schlüsselwörter: Sturm (1), Himmels (2), Wolkenfetzen (3), Streit (4)
+Bögen: 1-2 steigend bis „Himmels“, 3-4 zurück
+
+Titel: Täuschung
+Lage: Ein Licht tanzt vor ihm her, und er folgt ihm, obwohl er weiß, dass es trügt; wiegend, mit einem Lächeln.
+Tonart: Dur
+Schlüsselwörter: Licht (1), folg’ (2, 3), verlockt (4), elend (5), List (6), Eis (7), Haus (8), Seele (9), Täuschung (10)
+Bögen: 1-2, 3-4, 5-6, 7-8 steigend bis „helles“, 9-10 zurück
+Betonung: Ein *Licht ~tanzt *freund|lich vor mir *her;
+Betonung: Ich *folg’ ~ihm *nach die *Kreuz und *Quer;
+Betonung: Ich *folg’ ~ihm *gern, und *seh’s ~ihm *an,
+Betonung: ~Giebt *gern sich *hin der *bun|ten *List,
+Betonung: ~Ihm *weist ein *hel|les, *war|mes *Haus,
+
+Titel: Der Wegweiser
+Lage: Er fragt sich, warum er die Menschen meidet, und kennt am Ende die Straße, von der keiner zurückkam; ruhig
+    schreitend, immer ernster.
+Tonart: Moll
+Schlüsselwörter: Wege (1), andren (2), versteckte (3), Felsenhöhn (4), nichts (5), Menschen (6), Verlangen (7),
+    Wüstenein (8)
+Bögen: 1-2, 3-4, 5-6, 7-8 steigend bis „Verlangen“
+
+Titel: Das Wirthshaus
+Lage: Ein Friedhof erscheint ihm als Gasthaus, in dem er ausruhen darf; feierlich, müde, fast getröstet.
+Tonart: Dur
+Schlüsselwörter: Todtenacker (1), Weg (2), Allhier (3), gedacht (4), Todtenkränze (5), Zeichen (6), müde (7),
+    Wirthshaus (8)
+Bögen: 1-2, 3-4, 5-6, 7-8
+Betonung: Auf *ei|nen *Tod|ten|a|cker
+Betonung: All|*hier will ich ein|*keh|ren:
+Betonung: ~Hab’ ich bei mir ge|*dacht.
+
+Titel: Das Irrlicht
+Lage: Ein Irrlicht hat ihn in die Schlucht geführt, und es kümmert ihn nicht; gleichmütig, etwas unheimlich.
+Tonart: Moll
+Schlüsselwörter: tiefsten (1), Irrlicht (2), Ausgang (3), schwer (4)
+Bögen: 1-2, 3-4
+
+Titel: Rast
+Lage: Erst beim Ausruhen spürt er, wie müde und wund er ist; schwer, mit einem Stich am Ende.
+Tonart: Moll
+Schlüsselwörter: müd’ (1), Ruh’ (2), Wandern (3), unwirthbarem (4), Füße (5), kalt (6), Rücken (7), Sturm (8)
+Bögen: 1-2, 3-4, 5-6, 7-8 steigend bis „Sturm“
+
+Titel: Die Nebensonnen
+Lage: Drei Sonnen stehen am Himmel, und zwei davon waren ihre Augen; starr, feierlich, am Ende wünscht er sich das
+    Dunkel.
+Tonart: Dur
+Schlüsselwörter: Sonnen (1, 5), lang’ (2), stier (3), weg (4), Andren (6), drei (7), hinab (8), dritt’ (9), Dunkel (10)
+Bögen: 1-4, 5-6 steigend bis „Sonnen“, 7-8, 9-10 zurück
+Betonung: ~Hab’ *lang’ und *fest sie *an|ge|sehn;
+Betonung: ~Schaut *An|dren doch in’s *An|ge|sicht!
+Betonung: Ja, *neu|lich *hatt’ ich auch ~wohl *drei:
+Betonung: ~Ging’ nur die *dritt’ ~erst *hin|ter|*drein!
+
+Titel: Einsamkeit
+Lage: Allein durch einen hellen Tag, wie eine trübe Wolke; langsam und matt, denn die Stille ist schlimmer als der Sturm.
+Tonart: Moll
+Schlüsselwörter: Wolke (1), heitre (2), Wipfel (3), mattes (4)
+Bögen: 1-2, 3-4 steigend bis „Wipfel“
+
+Titel: Muth!
+Lage: Er trotzt dem Wetter und der Klage; laut, im Marschschritt, ein wenig zu fröhlich.
+Tonart: Dorisch
+Schlüsselwörter: Schnee (1), Schüttl’ (2), Herz (3), hell (4)
+Bögen: 1-2, 3-4 steigend bis „hell“
+
+Titel: Der Leiermann
+Lage: Ein alter Mann dreht barfuß im Eis seine Leier, und niemand hört zu; leer, gleichförmig, ohne Steigerung.
+Tonart: Moll
+Schlüsselwörter: Drüben (1), Leiermann (2), starren (3), Dreht (4)
+Bögen: 1-2, 3-4

@@ -1,0 +1,14 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Unser
+# lieben Frauen Traum“, Fassung 271205374; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor
+# geschlagen.
+#     python chorale_harmonizer.py hymns/songs/und-unser-lieben-frauen.txt --seed 0
+Titel: Und unser lieben Frauen
+Verfasser: vor 1602, Text: vor 1602
+Text: Und un- ser lie- ben Frau- en, der trau- me- te ein Traum, wie un- ter ih- rem Her- _ zen ge- wach- sen wär _ ein _ Baum. Ky- rie e- lei- son.
+
+4/4 E:minor
+G4 _ _ _ | G4 _ _ _ A4 _ _ _ G4 _ _ _ F#4 _ _ _ | E4 _ _ _ _ _ _ _ D4^ _ _ _ D4 _ _ _
+| G4 _ _ _ G4 _ _ _ A4 _ _ _ C5 _ _ _ | B4^ _ _ _ _ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ B4 _ _ _ D5 _ _ _ C5 _ _ _ | B4 _ _ _ D5 _ _ _ C5^ _ _ _ B4 _ _ _
+| A4 _ _ _ G4 _ _ _ B4 _ _ _ G4 _ _ _ | E4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _
+| D4 _ _ _ E4 _ E4 _ F#4 _ _ _ _ _ _ _ | E4^ _ _ _ _ _ _ _ _ _ _ _

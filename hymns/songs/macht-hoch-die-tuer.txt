@@ -1,0 +1,24 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Macht
+# hoch die Tür“, Fassung 273383015; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/macht-hoch-die-tuer.txt --seed 0
+Titel: Macht hoch die Tür
+Verfasser: Halle 1704, Text: Georg Weissel, 1623
+Text: Macht hoch die Tür, die Tor _ macht weit! Es kommt der Herr der Herr- _ lich- keit, ein Kö- nig al- _ ler Kö- _ nig- reich, ein Hei- land al- _ ler Welt _ zu- gleich, der Heil und Le- ben mit _ sich bringt, der- hal- ben jauchzt, mit Freu- _ den singt: ge- lo- bet sei mein Gott, mein Schöp- fer, reich _ von Rat!
+
+3/4 G:major
+B4 _ _ _ | D5 _ _ _ _ _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ A4 _ _ _
+| G4 _ _ _ A4 _ _ _ B4 _ _ _ | A4^ _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ _ _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ B4 _ _ _
+| A4 _ _ _ G4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ B4 _ _ _
+| A4 _ _ _ _ _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _
+| D5 _ _ _ E5 _ _ _ C#5 _ _ _ | D5^ _ _ _ _ _ _ _ A4 _ _ _
+| B4 _ _ _ _ _ _ _ A4 _ _ _ | B4 _ _ _ C#5 _ _ _ D5 _ _ _
+| D5 _ _ _ E5 _ _ _ C#5 _ _ _ | D5^ _ _ _ _ _ _ _ D5 _ _ _
+| E5 _ _ _ _ _ _ _ D5 _ _ _ | E5 _ _ _ _ _ _ _ D5 _ _ _
+| E5 _ _ _ D5 _ _ _ C5 _ _ _ | B4^ _ _ _ _ _ _ _ D5 _ _ _
+| E5 _ _ _ _ _ _ _ D5 _ _ _ | E5 _ _ _ _ _ _ _ D5 _ _ _
+| E5 _ _ _ D5 _ _ _ C5 _ _ _ | B4^ _ _ _ _ _ _ _ D5 _ _ _
+| G4 _ _ _ _ _ _ _ G4 _ _ _ | C5 _ _ _ _ _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ | _ _ _ _ _ _ _ _ D5 _ _ _
+| C5 _ _ _ _ _ _ _ B4 _ _ _ | A4 _ _ _ G4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ | _ _ _ _ _ _ _ _

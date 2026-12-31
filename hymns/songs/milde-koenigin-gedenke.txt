@@ -1,0 +1,17 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Milde
+# Königin, gedenke“, Fassung 268279929; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor geschlagen.
+#     python chorale_harmonizer.py hymns/songs/milde-koenigin-gedenke.txt --seed 0
+Titel: Milde Königin, gedenke
+Verfasser: 19. Jahrhundert, Text: Marienlied, 19. Jahrhundert
+Text: Mil- de Kö- ni- gin, ge- den- ke, wie’s auf Er- den un- er- hört, dass zu dir ein Pil- ger len- ke, der ver- lass- en wie- der- kehrt. Nein, o Mut- ter, weit und breit schallt’s durch dei- ner Kin- der Mit- te: Dass Ma- ri- a ei- ne Bit- te nicht ge- währt, ist un- er- hört, un- er- hört in E- wig- keit.
+
+3/4 E-:major
+G4 _ F4 _ | E-4 _ _ _ B-3 _ _ _ G4 _ G#4 _ | B-4 _ _ _ G4^ _ _ _ G4 _ G#4 _
+| B-4 _ _ _ _ _ G4 _ F4 _ G4 _ | E-4^ _ _ _ _ _ _ _ G4 _ F4 _
+| F4 _ _ _ _ _ F4 _ G4 _ A4 _ | B-4 _ _ _ F4^ _ _ _ B-4 _ C5 _
+| D5 _ _ _ _ _ E-5 _ C5 _ D5 _ | B-4^ _ _ _ _ _ _ _ G4 _ G#4 _
+| G4 _ _ _ F4 _ _ _ G#4 _ C5 _ | B-4^ _ _ _ _ _ _ _ B-4 _ B-4 _
+| C5 _ _ _ _ _ B-4 _ F4 _ B-4 _ | G#4 _ _ _ G4^ _ _ _ G4 _ G#4 _
+| G4 _ _ _ F4 _ _ _ B-4 _ G#4 _ | G4 _ _ _ E-4^ _ _ _ B-4 _ G#4 _
+| G4 _ _ _ _ _ G4 _ G#4 _ B-4 _ | C5^ _ _ _ _ _ _ _ E-5 _ C5 _
+| B-4 _ _ _ _ _ G4 _ F4 _ G4 _ | E-4^ _ _ _ _ _ _ _

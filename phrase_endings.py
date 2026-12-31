@@ -11,8 +11,10 @@ Weg, den Bach in weniger als 2 % der Schlüsse dieser Art geht
 (rules.RARE_ROUTE). zeilenschluss_weg_selten zählt ihn im Inneren des
 Chorals, teilschluss_weg_selten an den Stellen, die einen Teil beschließen
 (letzte Zeile, Zeile vor einem Wiederholungszeichen): Dort geht Bach fast nie
-einen ungewohnten Weg. Es sind keine Verbote: Was Bach selten tut, wird
-selten, nicht unmöglich.
+einen ungewohnten Weg. Ein drittes zählt die Zeilen vor der letzten, die auf
+einem Septakkord enden (zeilenschluss_septakkord); ein Klang heißt sonst nur
+nach Stufe und Terz. Es sind keine Verbote: Was Bach selten tut, wird selten,
+nicht unmöglich.
 
 Der Kontext eines Zeilenschlusses stammt allein aus der Melodie und ihrem
 Tonart-Token (ending_steps):
@@ -176,7 +178,9 @@ class EndingTable:
                als sie erwartet (rare_route_factor; 1, solange niemand
                nachgemessen hat)
     closing_rare_factor: dasselbe für die Zeilen, die einen Teil des Chorals
-               beschließen (rules.CLOSING_PLACES)"""
+               beschließen (rules.CLOSING_PLACES)
+    sevenths:  [Zeilen vor der letzten, die auf einem Septakkord enden, alle
+               Zeilen vor der letzten]"""
 
     def __init__(self, alpha=ALPHA, route_alpha=ROUTE_ALPHA, chord_levels=CHORD_LEVELS, route_levels=ROUTE_LEVELS,
                  chord_floor=CHORD_FLOOR, route_floor=ROUTE_FLOOR):
@@ -195,17 +199,22 @@ class EndingTable:
         self.repeated = {'major': [0.0, 0.0], 'minor': [0.0, 0.0]}
         self.rare_factor = 1.0
         self.closing_rare_factor = 1.0
+        self.sevenths = [0, 0]
         self.positions = {True: collections.Counter(), False: collections.Counter()}
         self._chords = {}
         self._routes = {}
         self._positions = {}
         self._moves = {}
 
-    def add(self, context, chord, route, position=None, origin_position=None, moved=None):
+    def add(self, context, chord, route, position=None, origin_position=None, moved=None, seventh=False):
         """Zählt einen Zeilenschluss: seinen Klang und, wenn es einen gibt,
         den Weg dorthin; dazu die Stellung des Schlussklangs und die des
         Klangs davor, soweit bekannt. moved: Der Klang hat unter dem
-        Fermatenton gewechselt (None: Dort beginnt kein weiterer Schlag)."""
+        Fermatenton gewechselt (None: Dort beginnt kein weiterer Schlag).
+        seventh: Er ist ein Septakkord."""
+        if context[3] != 'letzte':
+            self.sevenths[0] += seventh
+            self.sevenths[1] += 1
         if position is not None:
             self.positions[True][position] += 1
         if origin_position is not None:
@@ -326,6 +335,13 @@ class EndingTable:
         factor = self.closing_rare_factor if context[3] in CLOSING_PLACES else self.rare_factor
         return factor * self.rare_route_share(context)
 
+    def seventh_share(self, context):
+        """Wie oft Bach einen Schluss wie diesen auf einem Septakkord enden
+        lässt: ein Anteil für alle Zeilen vor der letzten. In den
+        Trainingschorälen der Voreinstellung sind es 13 von 1619, zu
+        wenige für eine feinere Teilung."""
+        return self.sevenths[0] / max(1, self.sevenths[1]) if context[3] != 'letzte' else 0.0
+
     def repeat_factor(self, reading):
         """Um wie viel häufiger Bach in einem Satz ein weiteres Mal auf der
         III. Stufe schließt, als es unabhängige Zeilenschlüsse täten (gezählt
@@ -350,10 +366,10 @@ def beats_under(source):
 
 def observed_endings(source, target, repeats=None):
     """Die Zeilenschlüsse eines Satzes: [(Kontext, Klang, Weg, Stellung,
-    Stellung des Klangs davor, gewechselt)] in der Reihenfolge der Fermaten,
-    wie die Regelmaschine sie sieht (rules.Ending). gewechselt: Der Klang hat
-    unter dem Fermatenton gewechselt; None, wenn dort kein weiterer Schlag
-    beginnt."""
+    Stellung des Klangs davor, gewechselt, Septakkord?)] in der Reihenfolge
+    der Fermaten, wie die Regelmaschine sie sieht (rules.Ending). gewechselt:
+    Der Klang hat unter dem Fermatenton gewechselt; None, wenn dort kein
+    weiterer Schlag beginnt."""
     contexts = ending_steps(source, repeats)
     if not contexts:
         return []
@@ -361,8 +377,8 @@ def observed_endings(source, target, repeats=None):
     endings = {step: Ending(context, key[0]) for step, context in contexts.items()}
     later = beats_under(source)
     open_ = {id(ending) for step, ending in endings.items() if later.get(step)}
-    return [(ending.context, *rest, moved if id(ending) in open_ else None)
-            for ending, *rest, moved in closed_endings(target.split(), key, final, endings)]
+    return [(ending.context, *rest, moved if id(ending) in open_ else None, seventh)
+            for ending, *rest, moved, seventh in closed_endings(target.split(), key, final, endings)]
 
 
 def independent_repeats(shares):
@@ -487,16 +503,19 @@ def training_table():
     return _TABLES[key]
 
 
-def ending_context(source, repeats=None, table=None):
+def ending_context(source, repeats=None, table=None, closes=None):
     """Die Zeilenschlüsse einer Melodie für die Regelmaschine: {Schritt des
     Fermatentons: rules.Ending mit Bachs Tabelle}. table: Standard ist die
-    Tabelle aus den Trainingschorälen des geltenden Splits."""
+    Tabelle aus den Trainingschorälen des geltenden Splits. closes: die
+    vorgegebenen Schlussklänge [(Zeile ab 0, Tonklasse des Grundtons,
+    Terz 'M' | 'm'), ...] (melody_input.read_closes) oder None."""
     contexts = ending_steps(source, repeats)
     if not contexts:
         return {}
     table = training_table() if table is None else table
     tonic = parse_key(source)[0]
-    return {step: Ending(context, tonic, table) for step, context in contexts.items()}
+    wishes = {line: ((root - tonic) % 12, third) for line, root, third in closes or ()}
+    return {step: Ending(context, tonic, table, wishes.get(line)) for line, (step, context) in enumerate(contexts.items())}
 
 
 # ====== WAS DIE TABELLE FÜR EINE MELODIE ERWARTEN LÄSST ======
@@ -521,6 +540,8 @@ def expected_features(source, repeats=None, table=None):
           Teil beschließen: der Anteil nach der Tabelle mal dem Faktor, um
           den Bach bei einer Melodie, die sie nicht kennt, an Stellen dieser
           Art davon abweicht (EndingTable.rare_route_target)
+      zeilenschluss_septakkord:  Zahl der Zeilen vor der letzten mal dem
+          Anteil, den Bach auf einem Septakkord enden lässt
 
     Bezug ist die Melodie und nicht Bachs Satz zu ihr: So lassen sich die
     Gewichte auf Chorälen einstellen, deren Satz die Suche nicht kennen darf."""
@@ -538,6 +559,7 @@ def expected_features(source, repeats=None, table=None):
         shares.append(share)
         rare = 'teilschluss_weg_selten' if context[3] in CLOSING_PLACES else 'zeilenschluss_weg_selten'
         out[rare] += table.rare_route_target(context)
+        out['zeilenschluss_septakkord'] += table.seventh_share(context)
     if shares:
         out['zeilenschluss_III_wiederholt'] = table.repeat_factor(reading) * independent_repeats(shares)
     return out

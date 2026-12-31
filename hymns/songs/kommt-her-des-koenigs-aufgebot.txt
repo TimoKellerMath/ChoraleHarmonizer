@@ -1,0 +1,23 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Kommt
+# her, des Königs Aufgebot“, Fassung 261859390; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/kommt-her-des-koenigs-aufgebot.txt --seed 0
+Titel: Kommt her, des Königs Aufgebot
+Verfasser: Heinrich Schütz, 1628, Text: Friedrich Spitta, 1898
+Text: Kommt her, des Kö- _ _ nigs Auf- ge- bot, _ _ die sei- ne Fah- _ _ ne fas- sen, Er hat uns sei- _ _ ner Wahr- heit Schatz zu wah- ren an- _ _ ver- trau- et. Für ihn wir tre- _ _ ten auf den Platz, und wo’s den Her- _ _ zen grau- et, zum Kö- nig auf- _ _ ge- schau- et.
+Text: dass freu- dig wir _ _ in Drang und Not _ _ sein Lob er- schal- _ _ len las- sen.
+
+3/4 D:dorian
+[: D5 _ _ _ D5 _ _ _ F5 _ _ _ | E5 _ _ _ _ _ D5 _ C5 _ _ _ | D5 _ _ _ B4 _ _ _ B4 _ _ _
+| C5 _ _ _ _ _ B4 _ A4^ _ _ _ | G4 _ _ _ G4 _ _ _ A4 _ _ _
+| F4 _ _ _ _ _ E4 _ D4 _ _ _ | G4 _ _ _ E4 _ _ _ _ _ _ _
+| D4^ _ _ _ _ _ _ _ _ _ _ _ :] | D4 _ _ _ A4 _ _ _ B4 _ _ _
+| C5 _ _ _ _ _ B-4 _ A4 _ _ _ | B-4 _ _ _ A4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _ | E4 _ _ _ F4 _ _ _ G4 _ _ _
+| A4 _ _ _ _ _ B4 _ C5 _ _ _ | D5 _ _ _ B4 _ _ _ _ _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ | C5 _ _ _ A4 _ _ _ B-4 _ _ _
+| G4 _ _ _ _ _ F4 _ E4 _ _ _ | A4 _ _ _ F4 _ _ _ G4 _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ | E4 _ _ _ E4 _ _ _ E4 _ _ _
+| F4 _ _ _ _ _ G4 _ A4 _ _ _ | A4 _ _ _ G#4 _ _ _ _ _ _ _
+| A4^ _ _ _ _ _ _ _ C5 _ _ _ | A4 _ _ _ _ _ _ _ C5 _ _ _
+| B4 _ _ _ _ _ C5 _ D5 _ _ _ | F5 _ _ _ E5 _ _ _ _ _ _ _
+| D5^ _ _ _ _ _ _ _ _ _ _ _

@@ -1,0 +1,753 @@
+# Strophen zu deutschen Volksliedern, nach der deutschsprachigen Wikipedia; Herkunft und Lizenz: README.md. Die Melodien
+# stehen in den .abc-Dateien daneben, die von „Alle Vögel sind schon da“ in examples/.
+# Je Lied eine Zeile „Titel:“, ein Vers je Zeile, Leerzeilen zwischen den Strophen.
+
+# August Heinrich Hoffmann von Fallersleben, 1837; Artikel „Abend wird es wieder“, Fassung 258328461
+Titel: Abend wird es wieder
+
+Abend wird es wieder:
+über Wald und Feld
+säuselt Frieden nieder,
+und es ruht die Welt.
+
+Nur der Bach ergießet
+sich am Felsen dort,
+und er braust und fließet
+immer, immer fort.
+
+Und kein Abend bringet
+Frieden ihm und Ruh,
+keine Glocke klinget
+ihm ein Rastlied zu.
+
+So in deinem Streben
+bist, mein Herz, auch du:
+Gott nur kann dir geben
+wahre Abendruh.
+
+# Volkslied nach Helmina von Chézy, 1817; Artikel „Ach, wie ist’s möglich dann“, Fassung 268022456
+Titel: Ach, wie ist’s möglich dann
+
+Ach, wie ist’s möglich dann,
+dass ich dich lassen kann,
+hab’ dich von Herzen lieb,
+das glaube mir!
+Du hast das Herze mein
+so ganz genommen ein,
+dass ich kein and’re lieb’
+als dich allein.
+
+Blau ist ein Blümelein,
+das heißt Vergißnichtmein;
+dies Blümlein leg ans Herz
+und denk an mich!
+Stirbt Blüm’ und Hoffnung gleich,
+wir sind an Liebe reich,
+denn die stirbt nie bei mir,
+das glaube mir!
+
+Wär ich ein Vögelein,
+wollt ich bald bei dir sein,
+scheut Falk und Habicht nicht,
+flög schnell zu dir;
+schöss mich ein Jäger tot,
+fiel ich in deinen Schoß;
+sähst du mich traurig an,
+gern stürb ich dann.
+
+# Volkslied, 1843 gedruckt, die dritte Strophe von Eduard Mörike; Artikel „Ade zur guten Nacht“, Fassung 271919184
+Titel: Ade zur guten Nacht
+
+Ade zur guten Nacht!
+Jetzt wird der Schluß gemacht,
+Daß ich muß scheiden.
+Im Sommer da wächst der Klee,
+Im Winter, da schneit’s den Schnee,
+Da komm ich wieder.
+
+Es trauern Berg und Tal,
+Wo ich viel tausendmal
+Bin drüber gangen;
+Das hat deine Schönheit gemacht,
+die hat mich zum Lieben gebracht
+mit großem Verlangen.
+
+Das Brünnlein rinnt und rauscht
+Wohl dort am Holderstrauch,
+Wo wir gesessen,
+Wie manchen Glockenschlag,
+da Herz bei Herzen lag,
+das hast du vergessen.
+
+Die Mädchen in der Welt
+Sind falscher als das Geld
+Mit ihrem Lieben.
+Ade zur guten Nacht,
+jetzt wird der Schluß gemacht,
+daß ich muß scheiden.
+
+# Lochamer-Liederbuch, um 1450; Artikel „All mein Gedanken, die ich hab“, Fassung 255972104; die Strophe unter den Noten, ihre beiden langen Verse sind geteilt
+Titel: All mein Gedanken, die ich hab
+
+All mein Gedanken, die ich hab,
+die sind bei dir!
+Du auserwählter einz'ger Trost
+bleib stet bei mir!
+Du, du, du sollst an mich gedenken;
+hätt ich aller Wünsch Gewalt,
+von dir wollt ich nicht wenken.
+
+# August Heinrich Hoffmann von Fallersleben, 1835; Artikel „Alle Vögel sind schon da“, Fassung 268278777
+Titel: Alle Vögel sind schon da
+
+Alle Vögel sind schon da,
+alle Vögel, alle.
+Welch ein Singen, Musiziern,
+Pfeifen, Zwitschern, Tiriliern!
+Frühling will nun einmarschiern,
+kommt mit Sang und Schalle.
+
+Wie sie alle lustig sind,
+flink und froh sich regen!
+Amsel, Drossel, Fink und Star
+und die ganze Vogelschar
+wünschen dir ein frohes Jahr,
+lauter Heil und Segen.
+
+Was sie uns verkünden nun,
+nehmen wir zu Herzen:
+Wir auch wollen lustig sein,
+lustig wie die Vögelein,
+hier und dort, feldaus, feldein,
+singen, springen, scherzen.
+
+# Johann Gaudenz von Salis-Seewis, 1782; Artikel „Bunt sind schon die Wälder“, Fassung 273235527
+Titel: Bunt sind schon die Wälder
+
+Bunt sind schon die Wälder,
+gelb die Stoppelfelder,
+und der Herbst beginnt.
+Rote Blätter fallen,
+graue Nebel wallen,
+kühler weht der Wind.
+
+Wie die volle Traube
+aus dem Rebenlaube
+purpurfarbig strahlt!
+Am Geländer reifen
+Pfirsiche, mit Streifen
+rot und weiß bemalt.
+
+Flinke Träger springen,
+und die Mädchen singen,
+alles jubelt froh!
+Bunte Bänder schweben
+zwischen hohen Reben
+auf dem Hut von Stroh.
+
+Geige tönt und Flöte
+bei der Abendröte
+und im Mondesglanz;
+junge Winzerinnen
+winken und beginnen
+frohen Erntetanz.
+
+# Franz Magnus Böhme nach niederländischen Quellen, Ende des 19. Jahrhunderts; Artikel „Der Winter ist vergangen“, Fassung 270505614
+Titel: Der Winter ist vergangen
+
+Der Winter ist vergangen,
+ich seh des Maien Schein,
+ich seh die Blümlein prangen,
+des ist mein Herz erfreut.
+So fern in jenem Tale,
+da ist gar lustig sein,
+da singt die Nachtigale
+und manch Waldvögelein.
+
+Ich geh, ein Mai zu hauen,
+hin durch das grüne Gras,
+schenk meinem Buhl die Treue,
+die mir die liebste was.
+Und bitt, daß sie mag kommen,
+all vor dem Fenster stahn,
+empfangen den Mai mit Blumen,
+er ist gar wohl getan.
+
+Und als die Säuberliche
+Sein Rede hätt gehört,
+Da stand sie traurigliche,
+Indes sprach sie die Wort:
+„Ich hab den Mai empfangen
+mit großer Würdigkeit!“
+Er küßt sie an die Wangen,
+war das nicht Ehrbarkeit?
+
+Er nahm sie sonder Trauern
+in seine Arme blank,
+der Wächter auf der Mauern
+hub an ein Lied und sang:
+„Ist jemand noch darinnen,
+der mag bald heimwärts gahn.
+Ich seh den Tag herdringen
+schon durch die Wolken klar.“
+
+„Ach Wächter auf der Mauern,
+wie quälst du mich so hart!
+Ich lieg in schweren Trauern,
+mein Herze leidet Schmerz.
+Das macht die Allerliebste,
+von der ich scheiden muß;
+das klag ich Gott dem Herren,
+daß ich sie lassen muß“.
+
+Ade, mein Allerliebste,
+ade, schöns Blümlein fein,
+ade, schön Rosenblume,
+es muß geschieden sein!
+Bis daß ich wieder komme,
+bleibst du die Liebste mein;
+das Herz in meinem Leibe
+gehört ja allzeit dein.
+
+# Volkslied, um 1800; Artikel „Die Gedanken sind frei“, Fassung 272175430; die heute verbreitete Fassung nach August Heinrich Hoffmann von Fallersleben, 1842
+Titel: Die Gedanken sind frei
+
+Die Gedanken sind frei,
+wer kann sie erraten,
+sie fliehen vorbei
+wie nächtliche Schatten.
+Kein Mensch kann sie wissen,
+kein Jäger erschießen,
+es bleibet dabei:
+die Gedanken sind frei.
+
+Ich denke, was ich will,
+und was mich beglücket,
+doch alles in der Still,
+und wie es sich schicket.
+Mein Wunsch und Begehren
+kann niemand verwehren,
+es bleibet dabei:
+die Gedanken sind frei.
+
+Ich liebe den Wein,
+mein Mädchen vor allen,
+sie tut mir allein
+am besten gefallen.
+Ich bin nicht alleine
+bei meinem Glas Weine,
+mein Mädchen dabei:
+die Gedanken sind frei.
+
+Und sperrt man mich ein
+im finsteren Kerker,
+das alles sind rein
+vergebliche Werke;
+denn meine Gedanken
+zerreißen die Schranken
+und Mauern entzwei:
+die Gedanken sind frei.
+
+Drum will ich auf immer
+den Sorgen entsagen
+und will mich auch nimmer
+mit Grillen mehr plagen.
+Man kann ja im Herzen
+stets lachen und scherzen
+und denken dabei:
+die Gedanken sind frei.
+
+# Volkslied, 1646 aufgezeichnet; Artikel „Dunkle Wolken“, Fassung 272362714; die erste Strophe unter den Noten, die zweite von Hans Breuer, 1908, die dritte aus einem Wanderlied
+Titel: Es geht ein dunkle Wolk herein
+
+Es geht ein dunkle Wolk herein,
+mich deucht, es wird ein Regen sein,
+ein Regen aus den Wolken,
+wohl in das grüne Gras.
+
+Und kommst du, liebe Sonn, nit bald,
+so weset alls im grünen Wald,
+und all die müden Blumen,
+die haben müden Tod.
+
+Es geht eine dunkle Wolk herein;
+Es soll und muss geschieden sein.
+Ade, feins Lieb, dein Scheiden
+Macht mir das Herze schwer.
+
+# Volkslied, 1467 aufgezeichnet; Artikel „Es ist ein Schnee gefallen“, Fassung 266251622; die Übertragung ins Neuhochdeutsche aus dem Artikel
+Titel: Es ist ein Schnee gefallen
+
+Es ist ein Schnee gefallen
+und es ist doch nicht Zeit,
+man wirft mich mit den Ballen,
+der Weg ist mir verschneit.
+
+Mein Haus hat keinen Giebel,
+es ist mir worden alt,
+zerbrochen sind die Riegel,
+mein Stüblein ist mir kalt.
+
+Ach Lieb, laß dich’s erbarmen
+daß ich so elend bin,
+und schließ mich in dein’ Arme
+so fährt der Winter hin.
+
+# Volkslied, 1638 gedruckt, nach Des Knaben Wunderhorn; Artikel „Es ist ein Schnitter“, Fassung 272580818
+Titel: Es ist ein Schnitter, heißt der Tod
+
+Es ist ein Schnitter, der heißt Tod,
+Hat Gewalt vom höchsten Gott,
+Heut wetzt er das Messer,
+Es schneidt schon viel besser
+Bald wird er drein schneiden,
+Wir müssens nur leiden.
+Hüte dich schöns Blümelein!
+
+Was heut noch grün und frisch da steht,
+wird morgen schon hinweggemäht:
+Die edlen Narzissen,
+Die Zierden der Wiesen,
+Die schön’ Hyazinthen,
+Die türkischen Binden.
+Hüte dich schöns Blümelein!
+
+Viel hundert tausend ungezählt,
+Was nur unter die Sichel fällt:
+Ihr Rosen, ihr Liljen,
+Euch wird er austilgen
+Auch die Kaiser-Kronen,
+Wird er nicht verschonen.
+Hüte dich schöns Blümelein!
+
+Das himmelfarbe Ehrenpreis,
+Die Tulipanen gelb und weiß,
+Die silbernen Glocken,
+Die goldenen Flocken,
+Senkt alles zur Erden,
+Was wird daraus werden?
+Hüte dich schöns Blümelein!
+
+Ihr hübsch Lavendel, Rosmarein,
+Ihr vielfärbige Röselein,
+Ihr stolze Schwertliljen,
+Ihr krause Basiljen,
+Ihr zarte Violen,
+Man wird euch bald holen.
+Hüte dich schöns Blümelein!
+
+Trotz! Tod, komm her, ich fürcht dich nicht,
+Trotz, eil daher in einem Schnitt.
+Werd ich nur verletzet,
+So werd ich versetzet
+In den himmlischen Garten,
+Auf den alle wir warten.
+Freu dich du schöns Blümelein.
+
+# Volksballade; Artikel „Es waren zwei Königskinder“, Fassung 269783694
+Titel: Es waren zwei Königskinder
+
+Es waren zwei Königskinder,
+die hatten einander so lieb,
+sie konnten beisammen nicht kommen,
+das Wasser war viel zu tief.
+
+Ach Liebster, könntest du schwimmen,
+so schwimm doch herüber zu mir!
+Drei Kerzen will ich anzünden,
+und die soll’n leuchten zu dir.
+
+Das hört ein falsches Nönnchen
+die tat, als wenn sie schlief;
+sie tät die Kerzlein auslöschen,
+der Jüngling ertrank so tief.
+
+Es war an ein’m Sonntagmorgen,
+die Leut waren alle so froh,
+nicht so die Königstochter,
+ihr Augen saßen ihr zu.
+
+Ach Mutter, herzliebste Mutter,
+der Kopf tut mir so weh;
+ich möcht so gern spazieren
+wohl an die grüne See.
+
+Ach Tochter, herzliebste Tochter,
+allein sollst du nicht gehn,
+weck auf deine jüngste Schwester,
+und die soll mit dir gehn.
+
+Ach Mutter, herzliebste Mutter,
+meine Schwester ist noch ein Kind;
+sie pflückt ja all die Blümlein,
+die auf Grünheide sind.
+
+Ach Tochter, herzliebste Tochter,
+allein sollst du nicht gehn;
+weck auf deinen jüngsten Bruder,
+und der soll mit dir gehn.
+
+Ach Mutter, herzliebste Mutter,
+mein Bruder ist noch ein Kind;
+er schießt mir alle Vöglein,
+die auf Grünheide sind.
+
+Die Mutter ging nach der Kirche,
+die Tochter hielt ihren Gang;
+sie ging so lang spazieren,
+bis sie den Fischer fand.
+
+Ach Fischer, liebster Fischer,
+willst du verdienen groß Lohn,
+so wirf dein Netz ins Wasser
+und fisch mir den Königssohn.
+
+Er warf das Netz ins Wasser,
+es ging bis auf den Grund;
+der erste Fisch, den er fischet,
+das war sich des Königs Sohn.
+
+Sie fasst ihn in ihre Arme
+und küsst seinen toten Mund:
+Ach Mündlein, könntest du sprechen,
+so wär mein jung Herz gesund.
+
+Was nahm sie von ihrem Haupte,
+eine güldene Königskron:
+Sieh da, wohledler Fischer,
+hast dein’ verdienten Lohn.
+
+Was zog sie ab vom Finger,
+ein Ringlein von Gold so rot:
+Sieh da, wohledler Fischer,
+kauf deinen Kindern Brot.
+
+Sie schwang um sich ihren Mantel
+und sprang wohl in die See:
+Gut Nacht, mein Vater und Mutter,
+ihr seht mich nimmermehr.
+
+Da hört man Glöcklein läuten,
+da hört man Jammer und Not;
+hier liegen zwei Königskinder,
+die sind alle beide tot.
+
+# vermutlich August Zarnack, 1820; Artikel „Ich hab die Nacht geträumet“, Fassung 262874313
+Titel: Ich hab die Nacht geträumet
+
+Ich hab die Nacht geträumet
+wohl einen schweren Traum,
+es wuchs in meinem Garten
+ein Rosmarienbaum.
+
+Ein Kirchhof war der Garten,
+ein Blumenbeet das Grab
+und von dem grünen Baume
+fiel Kron und Blüte ab.
+
+Die Blüten tät ich sammeln
+in einen goldnen Krug,
+der fiel mir aus den Händen,
+daß er in Stücken schlug.
+
+Draus sah ich Perlen rinnen
+und Tröpflein rosenrot,
+was mag der Traum bedeuten,
+ach Liebster, bist du tot?
+
+# Heinrich Heine, 1824; Artikel „Die Lore-Ley“, Fassung 271379156
+Titel: Ich weiß nicht, was soll es bedeuten
+
+Ich weiß nicht, was soll es bedeuten,
+Daß ich so traurig bin;
+Ein Mährchen aus alten Zeiten,
+Das kommt mir nicht aus dem Sinn.
+
+Die Luft ist kühl und es dunkelt,
+Und ruhig fließt der Rhein;
+Der Gipfel des Berges funkelt
+Im Abendsonnenschein.
+
+Die schönste Jungfrau sitzet
+Dort oben wunderbar;
+Ihr gold’nes Geschmeide blitzet,
+Sie kämmt ihr gold’nes Haar.
+
+Sie kämmt es mit gold’nem Kamme,
+Und singt ein Lied dabei;
+Das hat eine wundersame,
+Gewaltige Melodei.
+
+Den Schiffer im kleinen Schiffe
+Ergreift es mit wildem Weh;
+Er schaut nicht die Felsenriffe,
+Er schaut nur hinauf in die Höh’.
+
+Ich glaube, die Wellen verschlingen
+Am Ende Schiffer und Kahn;
+Und das hat mit ihrem Singen
+Die Lore-Ley gethan.
+
+# Wilhelm Ganzhorn, 1851; Artikel „Im schönsten Wiesengrunde“, Fassung 233414216; die erste und die letzte von 13 Strophen
+Titel: Im schönsten Wiesengrunde
+
+Im schönsten Wiesengrunde
+Ist meiner Heimath Haus;
+Ich zog zur Morgenstunde
+Ins Thal hinaus.
+Dich mein stilles Thal
+Grüß ich tausendmal!
+Ich zog zur Morgenstunde
+Ins Thal hinaus.
+
+Sterb ich, in Thales Grunde
+Will ich begraben sein;
+Singt mir zur letzten Stunde
+Beim Abendschein:
+Dir mein stilles Thal,
+Gruß zum letzten Mal!
+Singt mir zur letzten Stunde
+Beim Abendschein.
+
+# Joseph von Eichendorff, 1813; Artikel „In einem kühlen Grunde“, Fassung 271845196
+Titel: In einem kühlen Grunde
+
+In einem kühlen Grunde
+Da geht ein Mühlenrad
+Mein’ Liebste ist verschwunden,
+Die dort gewohnet hat.
+
+Sie hat mir Treu versprochen,
+Gab mir ein’n Ring dabei,
+Sie hat die Treu’ gebrochen,
+Mein Ringlein sprang entzwei.
+
+Ich möcht’ als Spielmann reisen
+Weit in die Welt hinaus,
+Und singen meine Weisen,
+Und geh’n von Haus zu Haus.
+
+Ich möcht’ als Reiter fliegen
+Wohl in die blut’ge Schlacht,
+Um stille Feuer liegen
+Im Feld bei dunkler Nacht.
+
+Hör’ ich das Mühlrad gehen:
+Ich weiß nicht, was ich will,
+Ich möcht’ am liebsten sterben,
+Da wär’s auf einmal still!
+
+# Anton Wilhelm von Zuccalmaglio, 1840; Artikel „Kein schöner Land in dieser Zeit“, Fassung 272980974; die Strophe unter den Noten
+Titel: Kein schöner Land in dieser Zeit
+
+Kein schöner Land in dieser Zeit,
+als hier das unsre weit und breit,
+Wo wir uns finden
+wohl unter Linden
+zur Abendzeit!
+
+# nach Christian Adolph Overbeck, 1776; Artikel „Komm, lieber Mai, und mache“, Fassung 273111297; die von Mozart vertonte Fassung
+Titel: Komm, lieber Mai, und mache
+
+Komm, lieber Mai, und mache
+die Bäume wieder grün,
+und lass mir an dem Bache
+die kleinen Veilchen blüh’n!
+Wie möcht’ ich doch so gerne
+ein Veilchen wieder seh’n!
+Ach, lieber Mai, wie gerne
+einmal spazieren geh’n!
+
+Zwar Wintertage haben
+wohl auch der Freuden viel;
+man kann im Schnee eins traben
+und treibt manch’ Abendspiel;
+baut Häuserchen von Karten,
+spielt Blindekuh und Pfand,
+auch gibt’s wohl Schlittenfahrten
+aufs liebe freie Land.
+
+Doch wenn die Vögel singen,
+und wir dann froh und flink
+auf grünem Rasen springen,
+das ist ein ander Ding!
+Jetzt muss mein Steckenpferdchen
+dort in dem Winkel stehen,
+denn draußen in dem Gärtchen
+kann man vor Kot nicht geh’n.
+
+Am meisten aber dauert
+mich Lottchens Herzeleid.
+Das arme Mädchen lauert
+recht auf die Blumenzeit.
+Umsonst hol’ ich ihr Spielchen
+zum Zeitvertreib herbei:
+Sie sitzt in ihrem Stühlchen
+wie’s Hühnchen auf dem Ei.
+
+Ach, wenn’s doch erst gelinder
+und grüner draußen wär’!
+Komm, lieber Mai, wir Kinder,
+wir bitten gar zu sehr!
+O komm und bring’ vor allem
+uns viele Veilchen mit!
+Bring’ auch viel Nachtigallen
+und schöne Kuckucks mit!
+
+# Johann Wolfgang Goethe, 1789; Artikel „Heidenröslein“, Fassung 268254302
+Titel: Sah ein Knab’ ein Röslein stehn
+
+Sah ein Knab’ ein Röslein stehn,
+Röslein auf der Heiden,
+War so jung und morgenschön,
+Lief er schnell es nah zu sehn,
+Sah’s mit vielen Freuden.
+Röslein, Röslein, Röslein roth,
+Röslein auf der Heiden.
+
+Knabe sprach: ich breche dich,
+Röslein auf der Heiden!
+Röslein sprach: ich steche dich,
+Daß du ewig denkst an mich,
+Und ich will’s nicht leiden.
+Röslein, Röslein, Röslein roth,
+Röslein auf der Heiden.
+
+Und der wilde Knabe brach
+’s Röslein auf der Heiden;
+Röslein wehrte sich und stach,
+Half ihm doch kein Weh und Ach,
+Mußt’ es eben leiden.
+Röslein, Röslein, Röslein roth,
+Röslein auf der Heiden.
+
+# Des Knaben Wunderhorn, 1808; Artikel „Schlaf, Kindlein, schlaf“, Fassung 253778190
+Titel: Schlaf, Kindlein, schlaf
+
+Schlaf, Kindlein, schlaf,
+Der Vater hüt die Schaaf,
+Die Mutter schüttelts Bäumelein,
+Da fällt herab ein Träumelein,
+Schlaf, Kindlein, schlaf.
+
+Schlaf, Kindlein, schlaf,
+Am Himmel ziehn die Schaaf,
+Die Sternlein sind die Lämmerlein,
+Der Mond der ist das Schäferlein,
+Schlaf, Kindlein, schlaf.
+
+Schlaf, Kindlein, schlaf,
+Christkindlein hat ein Schaaf,
+Ist selbst das liebe Gotteslamm,
+Das um uns all zu Tode kam,
+Schlaf, Kindlein, schlaf!
+
+Schlaf, Kindlein, schlaf,
+So schenk ich dir ein Schaaf,
+Mit einer goldnen Schelle fein,
+Das soll dein Spielgeselle seyn,
+Schlaf, Kindlein, schlaf!
+
+Schlaf, Kindlein, schlaf,
+Und blöck nicht wie ein Schaaf,
+Sonst kömmt des Schäfers Hündelein,
+Und beißt mein böses Kindelein,
+Schlaf, Kindlein, schlaf.
+
+Schlaf, Kindlein, schlaf,
+Geh fort und hüt die Schaaf,
+Geh fort du schwarzes Hündelein,
+Und weck mir nicht mein Kindelein,
+Schlaf, Kindlein, schlaf.
+
+# schlesisches Volkslied, 1842 gedruckt; Artikel „Und in dem Schneegebirge“, Fassung 256020477
+Titel: Und in dem Schneegebirge
+
+Und in dem Schneegebirge
+Da fließt ein Brünnlein kalt,
+Und wer daraus thut trinken,
+Der wird ja nimmer alt.
+
+Ich hab’ daraus getrunken
+Gar manchen frischen Trunk;
+Ich bin nicht alt geworden,
+Ich bin noch immer jung.
+
+Das Brünnlein was da drüben fließt,
+Draus soll man immer trink’n;
+Wer eine Feinsherzliebste hat,
+Der soll man immer wink’n.
+
+Ich winkte dir mit den Augen,
+Ich trat dich auf den Fuß,
+Ach, wie ein schweres Roden,
+Wenn einer scheiden muß.
+
+Ade, mein Schatz, ich scheide,
+Ade, mein Schätzelein!
+Wann kommst du denn doch wieder,
+Herzallerliebster mein?
+
+Wenn es wird schneien Rosen
+und regnen kühlen Wein,
+Ade, mein Schatz, ich scheide,
+Ade, mein Schätzelein!
+
+Es schneit ja keine Rosen
+Und regn’t auch keinen Wein:
+Da kommst du denn nicht wieder,
+Herzallerliebster mein!
+
+# Volkslied, 18. Jahrhundert; Artikel „Wahre Freundschaft soll nicht wanken“, Fassung 268289175
+Titel: Wahre Freundschaft soll nicht wanken
+
+Wahre Freundschaft soll nicht wanken,
+wenn man gleich entfernet ist,
+lebet fort noch in Gedanken
+und der Treue nicht vergißt.
+
+Keine Ader soll mir schlagen
+wo ich nicht an dich gedacht;
+für dich werd ich Liebe tragen
+bis in tiefe Todesnacht.
+
+Wenn der Mühlstein traget Reben,
+und daraus fließt süßer Wein,
+wenn der Tod mir nimmt das Leben,
+hör ich auf dein Freund zu sein.
+
+Jetzo schlägt die Trennungsstunde,
+reißt gewaltsam mich von dir;
+es schlägt zu früh die Scheidestunde,
+ach, ich fand mein Glück in dir!
+
+So nimm denn hin vom blassen Munde
+den Abschiedskuß, der weinend spricht,
+und denk an diese Trennungsstunde,
+oh einz'ger Freund, vergiß mein nicht!
+
+Im Stillen werd ich Tränen weinen
+und träumend dir zur Seite stehn,
+und seh ich Gottes Sonne scheinen
+werd ich für dich um Segen flehn.
+
+# Johann Gottfried Herder, 1778; Artikel „Wenn ich ein Vöglein wär“, Fassung 247987153
+Titel: Wenn ich ein Vöglein wär
+
+Wenn ich ein Vöglein wär
+und auch zwei Flüglein hätt,
+flög ich zu dir.
+Weil’s aber nicht kann sein,
+bleib ich allhier.
+
+Bin ich gleich weit von dir,
+bin ich doch im Schlaf bei dir
+und red mit dir.
+Wenn ich erwachen tu,
+bin ich allein.
+
+Es vergeht kein Stund in der Nacht,
+da nicht mein Herz erwacht
+und an dich denkt,
+dass du mir tausendmal
+dein Herz geschenkt.

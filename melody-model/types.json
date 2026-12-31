@@ -1,0 +1,568 @@
+{
+ "eingaengig": {
+  "valid_for": {
+   "extremes": true,
+   "rarities": true,
+   "balanced_ends": true,
+   "own_keys": true,
+   "modal_tones": true,
+   "index": [
+    [
+     "gesungene Zeile mit einer gleichen",
+     1
+    ],
+    [
+     "gesungenes Motiv kehrt wieder",
+     1
+    ],
+    [
+     "Bits je Ton",
+     -1
+    ]
+   ],
+   "strictness": 1.0,
+   "free": [
+    "Motiv aus vier Tönen kehrt wieder"
+   ],
+   "pull": 3.0,
+   "reach": 0.0,
+   "model.json": "318fd1fea70ede572bb956da6724be233fde78d89e6fc445e54bb6156f0dd95d"
+  },
+  "index": {
+   "parts": [
+    [
+     "gesungene Zeile mit einer gleichen",
+     1,
+     37.086966,
+     32.178269
+    ],
+    [
+     "gesungenes Motiv kehrt wieder",
+     1,
+     59.133547,
+     24.741509
+    ],
+    [
+     "Bits je Ton",
+     -1,
+     1.426375,
+     0.383835
+    ]
+   ],
+   "spread": 2.39225
+  },
+  "selection": {
+   "Umfang in Halbtönen": [
+    -0.209473,
+    11.987004,
+    2.688073
+   ],
+   "Umfang einer Zeile": [
+    0.070708,
+    6.627656,
+    1.331195
+   ],
+   "Terzen": [
+    0.630796,
+    7.515906,
+    6.040198
+   ],
+   "Sprünge ab einer Quarte": [
+    0.562289,
+    5.987313,
+    5.090657
+   ],
+   "Sprünge ab einer Quarte an Achteln": [
+    0.081064,
+    1.14523,
+    4.48033
+   ],
+   "Tritonus, Septime, über die Oktave": [
+    0.072444,
+    0.054318,
+    0.403544
+   ],
+   "Zeilen mit vier Tönen in Tonleiterschritten": [
+    -0.148981,
+    53.795309,
+    25.724739
+   ],
+   "Zeilen mit einem Lauf über einen Tritonus": [
+    -0.285327,
+    7.681934,
+    12.978816
+   ],
+   "Terz oder Sprung in den Schlusston": [
+    -0.181604,
+    10.35986,
+    15.658958
+   ],
+   "seltener Schritt in den Schlusston": [
+    -0.392577,
+    7.696308,
+    13.032068
+   ],
+   "seltene Tonwiederholung": [
+    -0.505386,
+    0.72124,
+    1.582701
+   ],
+   "seltene Schrittfolge": [
+    -0.716957,
+    3.063033,
+    3.182151
+   ],
+   "seltene Rückkehr zum vorletzten Ton": [
+    -0.777942,
+    0.447442,
+    1.371722
+   ],
+   "Töne außerhalb der Leiter": [
+    0.597458,
+    2.670808,
+    3.668751
+   ],
+   "fremder Ton ohne Halbtonschritt danach": [
+    -1.274117,
+    0.664107,
+    1.856584
+   ],
+   "große Sexte in Moll fällt um einen Ganzton": [
+    -0.520535,
+    0.469008,
+    1.416885
+   ],
+   "chromatischer Halbton": [
+    -0.249989,
+    0.167396,
+    0.782407
+   ],
+   "Zeilen ab sieben Tönen mit höchstens drei Höhen": [
+    -0.459681,
+    9.660461,
+    16.665472
+   ],
+   "höchster Ton nur in einer Zeile": [
+    -0.066905,
+    49.851888,
+    49.999781
+   ],
+   "höchster Ton schon in der ersten Zeile": [
+    -0.413108,
+    32.067871,
+    46.673748
+   ],
+   "tiefster Ton in der letzten Zeile": [
+    0.677144,
+    39.831543,
+    48.955107
+   ],
+   "Gipfel oder Tiefpunkt wie in der Zeile davor": [
+    -0.427342,
+    42.662348,
+    27.537092
+   ],
+   "Motiv aus vier Tönen kehrt wieder": [
+    1.12945,
+    35.703647,
+    21.637189
+   ],
+   "Tonwiederholungen": [
+    0.103324,
+    14.484782,
+    9.424094
+   ],
+   "Index": [
+    2.294533,
+    0.744712,
+    0.730113
+   ]
+  }
+ },
+ "schlicht": {
+  "valid_for": {
+   "extremes": true,
+   "rarities": true,
+   "balanced_ends": true,
+   "own_keys": true,
+   "modal_tones": true,
+   "index": [
+    [
+     "Umfang in Halbtönen",
+     -1
+    ],
+    [
+     "Umfang einer Zeile",
+     -1
+    ],
+    [
+     "mittlere Schrittgröße",
+     -1
+    ],
+    [
+     "Halbtöne unter den Sekunden",
+     -1
+    ]
+   ],
+   "strictness": 1.0,
+   "free": [
+    "Terzen",
+    "Sprünge ab einer Quarte",
+    "Sprünge ab einer Quarte an Achteln",
+    "Terz oder Sprung in den Schlusston"
+   ],
+   "pull": 0.0,
+   "reach": -0.3333333333333333,
+   "model.json": "318fd1fea70ede572bb956da6724be233fde78d89e6fc445e54bb6156f0dd95d"
+  },
+  "index": {
+   "parts": [
+    [
+     "Umfang in Halbtönen",
+     -1,
+     11.731343,
+     2.385166
+    ],
+    [
+     "Umfang einer Zeile",
+     -1,
+     6.636574,
+     1.444607
+    ],
+    [
+     "mittlere Schrittgröße",
+     -1,
+     1.7339,
+     0.319721
+    ],
+    [
+     "Halbtöne unter den Sekunden",
+     -1,
+     35.047343,
+     10.187887
+    ]
+   ],
+   "spread": 2.521654
+  },
+  "selection": {
+   "Umfang in Halbtönen": [
+    -0.422994,
+    11.987004,
+    2.688073
+   ],
+   "Umfang einer Zeile": [
+    0.155474,
+    6.627656,
+    1.331195
+   ],
+   "Terzen": [
+    0.205674,
+    7.515906,
+    6.040198
+   ],
+   "Sprünge ab einer Quarte": [
+    0.176817,
+    5.987313,
+    5.090657
+   ],
+   "Sprünge ab einer Quarte an Achteln": [
+    0.03481,
+    1.14523,
+    4.48033
+   ],
+   "Tritonus, Septime, über die Oktave": [
+    0.072444,
+    0.054318,
+    0.403544
+   ],
+   "Zeilen mit vier Tönen in Tonleiterschritten": [
+    -0.068359,
+    53.795309,
+    25.724739
+   ],
+   "Zeilen mit einem Lauf über einen Tritonus": [
+    -0.285327,
+    7.681934,
+    12.978816
+   ],
+   "Terz oder Sprung in den Schlusston": [
+    -0.131896,
+    10.35986,
+    15.658958
+   ],
+   "seltener Schritt in den Schlusston": [
+    -0.392577,
+    7.696308,
+    13.032068
+   ],
+   "seltene Tonwiederholung": [
+    -0.505386,
+    0.72124,
+    1.582701
+   ],
+   "seltene Schrittfolge": [
+    -0.716957,
+    3.063033,
+    3.182151
+   ],
+   "seltene Rückkehr zum vorletzten Ton": [
+    -0.777942,
+    0.447442,
+    1.371722
+   ],
+   "Töne außerhalb der Leiter": [
+    0.362506,
+    2.670808,
+    3.668751
+   ],
+   "fremder Ton ohne Halbtonschritt danach": [
+    -1.274117,
+    0.664107,
+    1.856584
+   ],
+   "große Sexte in Moll fällt um einen Ganzton": [
+    -0.29727,
+    0.469008,
+    1.416885
+   ],
+   "chromatischer Halbton": [
+    -0.249989,
+    0.167396,
+    0.782407
+   ],
+   "Zeilen ab sieben Tönen mit höchstens drei Höhen": [
+    -1.020073,
+    9.660461,
+    16.665472
+   ],
+   "höchster Ton nur in einer Zeile": [
+    0.060943,
+    49.851888,
+    49.999781
+   ],
+   "höchster Ton schon in der ersten Zeile": [
+    -0.467217,
+    32.067871,
+    46.673748
+   ],
+   "tiefster Ton in der letzten Zeile": [
+    0.633964,
+    39.831543,
+    48.955107
+   ],
+   "Gipfel oder Tiefpunkt wie in der Zeile davor": [
+    -0.559485,
+    42.662348,
+    27.537092
+   ],
+   "Motiv aus vier Tönen kehrt wieder": [
+    0.639929,
+    35.703647,
+    21.637189
+   ],
+   "Tonwiederholungen": [
+    -0.887859,
+    14.618155,
+    9.188341
+   ],
+   "Index": [
+    2.310706,
+    0.460385,
+    0.840409
+   ]
+  }
+ },
+ "ausdrucksvoll": {
+  "valid_for": {
+   "extremes": true,
+   "rarities": false,
+   "balanced_ends": true,
+   "own_keys": true,
+   "modal_tones": true,
+   "index": [
+    [
+     "Umfang in Halbtönen",
+     1
+    ],
+    [
+     "Umfang einer Zeile",
+     1
+    ],
+    [
+     "mittlere Schrittgröße",
+     1
+    ],
+    [
+     "Halbtöne unter den Sekunden",
+     1
+    ]
+   ],
+   "strictness": 1.0,
+   "free": [
+    "Terzen",
+    "Sprünge ab einer Quarte",
+    "Sprünge ab einer Quarte an Achteln",
+    "Terz oder Sprung in den Schlusston"
+   ],
+   "pull": 0.0,
+   "reach": 0.3333333333333333,
+   "model.json": "318fd1fea70ede572bb956da6724be233fde78d89e6fc445e54bb6156f0dd95d"
+  },
+  "index": {
+   "parts": [
+    [
+     "Umfang in Halbtönen",
+     1,
+     11.731343,
+     2.385166
+    ],
+    [
+     "Umfang einer Zeile",
+     1,
+     6.636574,
+     1.444607
+    ],
+    [
+     "mittlere Schrittgröße",
+     1,
+     1.7339,
+     0.319721
+    ],
+    [
+     "Halbtöne unter den Sekunden",
+     1,
+     35.047343,
+     10.187887
+    ]
+   ],
+   "spread": 2.521654
+  },
+  "selection": {
+   "Umfang in Halbtönen": [
+    -0.422994,
+    11.987004,
+    2.688073
+   ],
+   "Umfang einer Zeile": [
+    0.155474,
+    6.627656,
+    1.331195
+   ],
+   "Terzen": [
+    0.205674,
+    7.515906,
+    6.040198
+   ],
+   "Sprünge ab einer Quarte": [
+    0.176817,
+    5.987313,
+    5.090657
+   ],
+   "Sprünge ab einer Quarte an Achteln": [
+    0.03481,
+    1.14523,
+    4.48033
+   ],
+   "Tritonus, Septime, über die Oktave": [
+    -0.029144,
+    0.054318,
+    0.403544
+   ],
+   "Zeilen mit vier Tönen in Tonleiterschritten": [
+    0.379065,
+    53.795309,
+    25.724739
+   ],
+   "Zeilen mit einem Lauf über einen Tritonus": [
+    -0.366313,
+    7.681934,
+    12.978816
+   ],
+   "Terz oder Sprung in den Schlusston": [
+    -0.131896,
+    10.35986,
+    15.658958
+   ],
+   "seltener Schritt in den Schlusston": [
+    -0.462053,
+    7.696308,
+    13.032068
+   ],
+   "seltene Tonwiederholung": [
+    -0.505946,
+    0.72124,
+    1.582701
+   ],
+   "seltene Schrittfolge": [
+    -0.994691,
+    3.063033,
+    3.182151
+   ],
+   "seltene Rückkehr zum vorletzten Ton": [
+    -0.759515,
+    0.447442,
+    1.371722
+   ],
+   "Töne außerhalb der Leiter": [
+    0.239027,
+    2.670808,
+    3.668751
+   ],
+   "fremder Ton ohne Halbtonschritt danach": [
+    -1.243922,
+    0.664107,
+    1.856584
+   ],
+   "große Sexte in Moll fällt um einen Ganzton": [
+    -0.36018,
+    0.469008,
+    1.416885
+   ],
+   "chromatischer Halbton": [
+    -0.266919,
+    0.167396,
+    0.782407
+   ],
+   "Zeilen ab sieben Tönen mit höchstens drei Höhen": [
+    -0.082828,
+    9.660461,
+    16.665472
+   ],
+   "höchster Ton nur in einer Zeile": [
+    -0.14168,
+    49.851888,
+    49.999781
+   ],
+   "höchster Ton schon in der ersten Zeile": [
+    -0.274233,
+    32.067871,
+    46.673748
+   ],
+   "tiefster Ton in der letzten Zeile": [
+    0.652783,
+    39.831543,
+    48.955107
+   ],
+   "Gipfel oder Tiefpunkt wie in der Zeile davor": [
+    -0.394575,
+    42.662348,
+    27.537092
+   ],
+   "Motiv aus vier Tönen kehrt wieder": [
+    1.623603,
+    35.703647,
+    21.637189
+   ],
+   "Tonwiederholungen": [
+    0.733839,
+    13.52703,
+    8.902938
+   ],
+   "Index": [
+    1.823037,
+    0.346889,
+    0.917559
+   ]
+  }
+ }
+}

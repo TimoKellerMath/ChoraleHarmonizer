@@ -1,0 +1,15 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Zu
+# Bethlehem geboren“, Fassung 252973153; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor
+# geschlagen.
+#     python chorale_harmonizer.py hymns/songs/zu-bethlehem-geboren.txt --seed 0
+Titel: Zu Bethlehem geboren
+Verfasser: Paris 1599, Köln 1638, Text: Friedrich Spee, 1637
+Text: Zu Beth- le- hem ge- bo- ren ist uns ein _ Kin- de- lein. Das hab ich aus- er- ko- ren, sein ei- gen will ich _ sein. Ei- a, ei- a, sein _ ei- gen _ will ich sein.
+
+4/4 F:major
+C4 _ _ _ | F4 _ _ _ _ _ G4 _ A4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _ E4^ _ _ _ F4 _ _ _
+| G4 _ _ _ F4 _ G4 _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _ C5 _ _ _
+| C5 _ _ _ A4 _ _ _ B-4 _ _ _ C5 _ _ _ | D5 _ _ _ _ _ _ _ B-4^ _ _ _ B-4 _ _ _
+| A4 _ _ _ B-4 _ _ _ C5 _ _ _ B-4 _ A4 _ | G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+| C5 _ _ _ _ _ _ _ G4 _ _ _ _ _ _ _ | A4 _ _ _ _ _ _ _ G4^ _ _ _ A4 _ B-4 _
+| C5 _ _ _ F4 _ G4 _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _

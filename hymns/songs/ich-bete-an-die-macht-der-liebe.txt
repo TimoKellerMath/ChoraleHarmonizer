@@ -1,0 +1,21 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Ich bete
+# an die Macht der Liebe“, Fassung 270221890; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/ich-bete-an-die-macht-der-liebe.txt --seed 0
+Titel: Ich bete an die Macht der Liebe
+Verfasser: Dmitri Bortnjanski, 1822, Text: Gerhard Tersteegen, 1757
+Text: Ich be- te an die Macht _ der Lie- be, die sich in Je- sus of- _ fen- bart; ich geb mich hin dem frei- _ en Trie- be, wo- durch ich Wurm ge- lie- _ bet _ ward; ich will, an- statt an mich _ zu den- ken, ins Meer der Lie- be mich _ ver- sen- _ ken.
+
+3/4 B-:major
+F4 _ _ _ | D4 _ _ _ _ _ _ _ E-4 _ _ _ | F4 _ _ _ _ _ _ _ B-4 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ | B-4 _ _ _ _ _ _ _ F4^ _ _ _
+| G4 _ _ _ B-4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _ D4 _ _ _
+| F4 _ _ _ E-4 _ _ _ D4 _ _ _ | C4^ _ _ _ _ _ _ _ F4 _ _ _
+| D4 _ _ _ _ _ _ _ E-4 _ _ _ | F4 _ _ _ _ _ _ _ B-4 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ | B-4 _ _ _ _ _ _ _ F4^ _ _ _
+| G4 _ _ _ B-4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _ D4 _ _ _
+| G4 _ _ _ _ _ F4 _ E-4 _ D4 _ | C4^ _ _ _ _ _ _ _ F4 _ _ _
+| A4 _ _ _ _ _ _ _ F4 _ _ _ | B-4 _ _ _ _ _ _ _ F4 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ | B-4 _ _ _ _ _ _ _ A4^ _ _ _
+| B-4 _ _ _ A4 _ _ _ G4 _ _ _ | F4 _ _ _ _ _ _ _ D4 _ _ _
+| G4 _ _ _ F4 _ _ _ E-4 _ _ _ | D4 _ _ _ _ _ _ _ _ _ _ _
+| C4 _ _ _ _ _ _ _ _ _ _ _ | B-3^ _ _ _ _ _ _ _

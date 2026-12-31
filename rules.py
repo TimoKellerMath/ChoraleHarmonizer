@@ -21,8 +21,8 @@ import math
 import os
 
 import config as C
-from harmony import (DISSONANT, classify_pcs, is_augmented_second, is_dissonant, key_signature,
-                     parse_key, parse_mode, third_quality)
+from harmony import (DISSONANT, SEVENTH_CHORDS, classify_pcs, is_augmented_second, is_dissonant, key_signature,
+                     parse_key, parse_mode, third_quality, triad)
 from token_format import parse_grid, token_to_midi
 
 
@@ -68,6 +68,13 @@ RULE_WEIGHTS = {
     'terzverdopplung_dur':            0.14,  # Bach 1.70 / roh 1.51 / Suche 1.54
     'schluss_mollterz':               0.14,  # Bach 3.50 % / roh 4.17 % / Suche 0.00 %
     'parallelen':                     0.13,  # Bach 0.18 / roh 0.21 / Suche 0.17
+    # Ohne Gewicht: Diese drei sagen, wo sich ein fertiger Satz nachbessern lässt (revision.py,
+    # config.REVISION_RULES). Bach 0.01, 0.01 und 0.00 / roh 0.06, 0.05 und 0.05 (Modell der
+    # Voreinstellung). Ein Gewicht gegen Parallelen der Außenstimmen (1.86) ist gemessen und verworfen: Die Suche weicht ihnen aus, indem sie eine andere Kadenz wählt, und der Grundton
+    # stimmt um 0.6 Punkte seltener mit Bachs Satz überein.
+    'parallelen_aussenstimmen':       0.00,
+    'parallelen_tenor_bass':          0.00,
+    'umfang':                         0.00,
     'dissonanz_angesprungen':         0.07,  # Bach 1.06 / roh 1.10 / Suche 1.07
     'kreuzung':                       0.00,  # Bach 0.80 / roh 0.54 / Suche 0.45
     'ueberschneidung_gross':          0.00,  # Bach 0.91 / roh 0.83 / Suche 0.66
@@ -102,10 +109,24 @@ RULE_WEIGHTS = {
 #                     ersten bzw. fünften Stufe ein. Der Konsens der Partikel
 #                     bevorzugt die häufigsten Akkorde; ohne Gegengewicht stehen
 #                     in Dur 34 % Tonika und 24 % Dominante statt 27 und 20 %.
-# Nicht dabei, weil gemessen und verworfen: ein Merkmal für Septakkorde auf dem
-# Schlag. Sein Gewicht hebt ihre Rate auf Bachs Wert (14 statt 11 % der
-# Schlagklänge), aber der Bass stimmt dann seltener mit Bachs Satz überein:
-# Die Suche weiß nicht, wo Bach sie setzt.
+#   einsatz_achtel_zeile1: die Einsätze auf der zweiten Achtel in der ersten
+#                     Zeile des Chorals, noch einmal für sich. Bach beginnt
+#                     ruhiger, als er weitergeht: Bewegt sind bei ihm 47 % der
+#                     Schläge der ersten Zeile und 53 bis 56 % ab der dritten.
+#                     Das Gewicht von einsatz_achtel gilt für den ganzen
+#                     Choral; wo es Bewegung belohnt, wird der Anfang zu
+#                     unruhig (Voreinstellung: Rohproben 48, Suche 55 %,
+#                     mit diesem Merkmal 49 %).
+# Nicht dabei, weil gemessen und verworfen:
+#   Septakkorde auf dem Schlag. Ein Gewicht hebt ihre Rate auf Bachs Wert (14
+#                     statt 11 % der Schlagklänge), aber der Bass stimmt dann
+#                     seltener mit Bachs Satz überein: Die Suche weiß nicht,
+#                     wo Bach sie setzt.
+#   leiterfremde Töne auf dem Schlag, an denen man Zwischendominanten erkennt.
+#                     Auch hier trifft ein Gewicht Bachs Rate (13 statt 10 %
+#                     der Schläge), aber in Dur enden dann mehr Zeilen auf der
+#                     dritten Stufe (in C-Dur mit E-Dur), selbst wenn das
+#                     Merkmal unter Fermaten nicht zählt.
 # Kalibriert werden sie wie die Regelgewichte von measure_rule_weights.py:
 # so lange nachgestellt, bis die fertigen Sätze Bachs Raten treffen.
 #
@@ -140,6 +161,11 @@ RULE_WEIGHTS = {
 #                     keinem von 152 (phrase_endings.rare_route_factor). Ein
 #                     gemeinsames Ziel wäre an diesen Stellen zu nachsichtig
 #                     und im Inneren zu streng.
+#   zeilenschluss_septakkord: eine Zeile vor der letzten endet auf
+#                     einem Septakkord, auch einem unvollständigen. Die anderen
+#                     Merkmale kennen einen Klang nur als Stufe und Terz und
+#                     halten V7 für V. Den Schlussklang des Chorals prüft
+#                     schluss_unvollstaendig.
 # Ein Modell, das sie nicht kalibriert hat, trägt sie mit Gewicht 0: Die
 # Suche kennt die Zeilenschlüsse dann nicht.
 # Keines dieser Gewichte wird negativ (measure_rule_weights.NEVER_REWARDED).
@@ -160,6 +186,7 @@ TEXTURE_WEIGHTS = {
     'bass_sprung':             0.18,  # Bach 9.33 / roh 8.82 / Suche 9.63
     'klang_tonika':            0.31,  # Bach 5.73 / roh 6.22 / Suche 5.75
     'klang_dominante':         0.07,  # Bach 4.02 / roh 4.07 / Suche 4.09
+    'einsatz_achtel_zeile1':   0.00,  # für dieses Modell nicht kalibriert
     'zeilenschluss_stufe':     0.00,
     'zeilenschluss_weg':       0.00,
     'zeilenschluss_III_dur':   0.00,
@@ -167,6 +194,7 @@ TEXTURE_WEIGHTS = {
     'zeilenschluss_III_wiederholt': 0.00,
     'zeilenschluss_weg_selten': 0.00,
     'teilschluss_weg_selten':  0.00,
+    'zeilenschluss_septakkord': 0.00,
 }
 TEXTURE_NAMES = tuple(TEXTURE_WEIGHTS)
 # Merkmale der Zeilenschlüsse: Sie zählen den Klang, mit dem die Zeile am Ende schließt.
@@ -175,7 +203,7 @@ TEXTURE_NAMES = tuple(TEXTURE_WEIGHTS)
 # Die ersten beiden summieren Nats, die übrigen zählen Zeilenschlüsse.
 ENDING_FEATURES = ('zeilenschluss_stufe', 'zeilenschluss_weg', 'zeilenschluss_III_dur',
                    'zeilenschluss_III_moll', 'zeilenschluss_III_wiederholt', 'zeilenschluss_weg_selten',
-                   'teilschluss_weg_selten')
+                   'teilschluss_weg_selten', 'zeilenschluss_septakkord')
 # Stellen, an denen ein Teil des Chorals schließt (die Stelle im Kontext eines Zeilenschlusses,
 # phrase_endings.PLACES): Ein seltener Weg zählt dort als teilschluss_weg_selten.
 CLOSING_PLACES = ('letzte', 'wiederholung')
@@ -184,8 +212,15 @@ CLOSING_PLACES = ('letzte', 'wiederholung')
 _ENDING_NAMES = {(minor, closing): ('zeilenschluss_stufe', 'zeilenschluss_weg',
                                     'zeilenschluss_III_moll' if minor else 'zeilenschluss_III_dur',
                                     'zeilenschluss_III_wiederholt',
-                                    'teilschluss_weg_selten' if closing else 'zeilenschluss_weg_selten')
+                                    'teilschluss_weg_selten' if closing else 'zeilenschluss_weg_selten',
+                                    'zeilenschluss_septakkord')
                  for minor in (False, True) for closing in (False, True)}
+# Ist der Schlussklang einer Zeile vorgegeben (Ending.wish), zählt statt der Nats seiner Stufe dieses Merkmal: nichts für
+# den gewählten Klang, MISSED_WISH für jeden anderen. Das ist eine Vorgabe und keine Gewohnheit Bachs, deshalb steht es
+# nicht unter den kalibrierten Merkmalen und wiegt immer 1.
+WISHED = 'zeilenschluss_gewaehlt'
+MISSED_WISH = 40.0
+WISHED_ROUTE = 1.0          # so viel wiegt dort der Weg in den Klang, wenn die Suche den Schlag davor vorschlägt
 # Ein Weg in den Schlussklang heißt selten, wenn Bachs Tabelle ihm unter den Schlüssen dieser Art
 # auf diesen Klang weniger als diesen Anteil gibt (zeilenschluss_weg_selten, teilschluss_weg_selten).
 RARE_ROUTE = 0.02
@@ -230,9 +265,8 @@ def calibration_switches(path):
     """Stellt die Schalter der Suche für eine Kalibrierung ein. path: die
     Datei der Startgewichte oder None. Mit einer Datei gelten ihre Schalter;
     eine Datei ohne den Abschnitt 'search' ist ohne sie kalibriert und bleibt
-    es, damit --only an einem älteren Modell nicht nebenbei die Suche
-    wechselt. Ohne Datei beginnt die Kalibrierung mit der Suche des heutigen
-    Stands (CALIBRATION_OPTIONS). Ein Wert in config geht in beiden Fällen vor
+    es, damit --only an einem solchen Modell nicht nebenbei die Suche
+    wechselt. Ohne Datei beginnt die Kalibrierung mit CALIBRATION_OPTIONS. Ein Wert in config geht in beiden Fällen vor
     (search_option)."""
     if path is None:
         SEARCH_OPTIONS.update({name: name in CALIBRATION_OPTIONS for name in SEARCH_OPTIONS})
@@ -283,6 +317,10 @@ PAIR_IDIOMS = {
 RULE_NAMES = (
     # Onset-zu-Onset
     'parallelen',             # Quint-/Oktavparallelen (inkl. Antiparallelen)
+    'parallelen_aussenstimmen',  # davon die zwischen Sopran und Bass innerhalb
+                              # einer Zeile, noch einmal für sich
+                              # (LINE_PARALLELS)
+    'parallelen_tenor_bass',  # dasselbe für Tenor und Bass
     'verdeckte',              # verdeckte Quinten/Oktaven der Außenstimmen
     'kreuzung',               # Stimmkreuzung bei Onset
     'ueberschneidung_klein',  # Overlap <= Ganzton über/unter dem Nachbarton
@@ -291,6 +329,8 @@ RULE_NAMES = (
     'unisono_tb',             # Tenor und Bass im Einklang (bei Bach üblich)
     'unisono_hoch',           # S-A oder A-T im Einklang
     'alle_gleiche_richtung',  # alle vier Stimmen gleichgerichtet
+    'umfang',                 # eine Unterstimme setzt außerhalb von Bachs Umfang ein
+                              # (VOICE_RANGES)
     # Melodik der Unterstimmen
     'uebermaessige_sekunde',  # z.B. F-G# in Moll
     'tritonus_aufgeloest',    # Tritonus-Sprung mit Schritt-Auflösung danach
@@ -336,6 +376,19 @@ RULE_NAMES = (
 )
 
 
+# Stimmpaare, deren Parallelen innerhalb einer Zeile noch einmal für sich zählen. Über alle Paare treffen die
+# Sätze Bachs Rate, diese beiden setzen sie aber viel öfter parallel als er: Sopran und Bass in 15 % der Sätze des
+# Modells der Voreinstellung gegen 1,6 % seiner Choräle, Tenor und Bass in 9 gegen 2,2 % (die übrigen vier Paare seltener
+# oder so oft wie er). Der Schritt vom Fermatenton in die nächste Zeile zählt nicht: Dort stehen 25 von Bachs 43.
+LINE_PARALLELS = {(0, 3): 'parallelen_aussenstimmen', (2, 3): 'parallelen_tenor_bass'}
+
+# Umfang der Unterstimmen als MIDI-Töne: Alt f bis d'', Tenor c bis a', Bass C bis e'. So weit gehen sie in den 366
+# Chorälen, und ebenso weit schon in den Trainingschorälen allein, auf beiden Messmengen (docs/results.md). Ein Modell
+# lernt jeden Choral in zwölf Tonarten und kennt diese Grenzen deshalb nicht: Ohne Nachbessern geht in 6,5 und 8,1 % der
+# Sätze eine Unterstimme darüber hinaus, meist Tenor oder Alt um einen Halb- oder Ganzton.
+VOICE_RANGES = {1: (53, 74), 2: (48, 69), 3: (36, 64)}
+
+
 class Ending:
     """Ein Zeilenschluss, wie die Melodie ihn vorgibt, und was Bachs Tabelle
     (phrase_endings.EndingTable) dazu sagt. RuleState bekommt ihn mit der
@@ -370,20 +423,45 @@ class Ending:
     Kandidaten als (Grundton, Terz) (RuleState.heard).
 
     Eine Stellung ist der Abstand des Basstons über dem Grundton in Halbtönen
-    (0: Grundstellung, 3 oder 4: Sextakkord, 7: Quartsextakkord)."""
+    (0: Grundstellung, 3 oder 4: Sextakkord, 7: Quartsextakkord).
 
-    __slots__ = ('context', 'tonic', 'table', 'chords', 'move', 'closing', '_routes', '_ahead')
+    wish: der Klang, auf dem die Zeile schließen soll, oder None. Dann gilt
+    nicht mehr, wie oft Bach hier welchen Klang setzt: Der gewählte kostet
+    nichts, jeder andere MISSED_WISH, auch derselbe mit einer Septime oder
+    einem anderen Ton als dem Grundton im Bass (Bach schließt 98 % seiner
+    Zeilen in Grundstellung), und das vom ersten Schlag unter der Fermate an."""
 
-    def __init__(self, context=None, tonic=None, table=None):
+    __slots__ = ('context', 'tonic', 'table', 'chords', 'move', 'closing', 'inner', 'wish', '_routes', '_ahead')
+
+    def __init__(self, context=None, tonic=None, table=None, wish=None):
         self.context = context
         self.closing = context is not None and context[3] in CLOSING_PLACES   # die Zeile beschließt einen Teil
+        self.inner = context is not None and context[3] != 'letzte'           # es folgt noch eine
         self.tonic = tonic
         self.table = table
+        self.wish = wish
         self.chords = table.chord_costs(context) if table is not None else None
         # Anteil der Zeilen dieser Art, in denen Bach den Klang unter dem Fermatenton noch wechselt
         self.move = table.move_share(context) if table is not None else 0.0
+        if wish is not None:
+            self.chords = {chord: 0.0 if chord == wish else MISSED_WISH for chord in self.chords}
+            self.move = 0.0
         self._routes = {}
         self._ahead = {}
+
+    def names(self, minor):
+        """Unter welchen Merkmalen zählt, was dieser Schluss kostet, in der Folge von RuleState.ending_values."""
+        names = _ENDING_NAMES[minor, self.closing]
+        return names if self.wish is None else (WISHED, *names[1:])
+
+    def final(self, usual):
+        """Der Grundton, auf dem der Satz schließen soll, wenn das hier seine letzte Zeile ist: der des gewählten Klangs,
+        sonst der übliche."""
+        return usual if self.wish is None else (self.tonic + self.wish[0]) % 12
+
+    def missed(self, chord, position, seventh):
+        """Verfehlt ein Schlussklang in dieser Stellung den gewählten?"""
+        return self.wish is not None and (chord != self.wish or bool(position) or bool(seventh))
 
     def route_costs(self, chord):
         """Kosten jedes Wegs in diesen Schlussklang: dict Weg -> Nats."""
@@ -447,6 +525,18 @@ class Ending:
         return -math.log(max((1.0 - self.move) * math.exp(-stay)
                              + self.move * math.exp(-self.ahead(sound, before, weights)), 1e-300))
 
+    def tone_price(self, pc, others, left, bass=False):
+        """Was eine Tonklasse einer Stimme unter der Fermate kostet, wenn der
+        Klang dort gewählt ist: nichts in einem Satz, der aus Tönen des
+        Dreiklangs besteht, Grundton und Terz enthält und den Grundton im Bass
+        hat; sonst MISSED_WISH, auch für eine zweite Terz im Durklang (Bach
+        hat sie dort in 27 von 1.570 Schlüssen). others: die Tonklassen der
+        Stimmen, die schon stehen, left: so viele kommen noch."""
+        tones = root, third, _ = triad(self.tonic + self.wish[0], self.wish[1])
+        fits = (pc in tones and len({root, third} - {pc, *others}) <= left and (pc == root or not bass)
+                and not (self.wish[1] == 'M' and pc == third and third in others))
+        return 0.0 if fits else MISSED_WISH
+
     # Der Bass wird vor Alt und Tenor gezogen. Was ein Basston am Zeilenschluss kostet, schätzen
     # die folgenden drei über die Stellungen, in denen Bach solche Klänge setzt (-log des
     # Erwartungswerts von exp(-Kosten)); mit einer Terz im Bass steht das Tongeschlecht fest.
@@ -489,6 +579,16 @@ class Ending:
             return self.bass_final(pc, origin, before, weights)
         return -math.log(max((1.0 - self.move) * math.exp(-self.bass_final(pc, origin, before, weights))
                              + self.move * math.exp(-self.bass_ahead(pc, origin, before, weights)), 1e-300))
+
+
+def ending_weight(name, weights=TEXTURE_WEIGHTS):
+    """Das Gewicht eines Merkmals der Zeilenschlüsse."""
+    return 1.0 if name == WISHED else weights[name]
+
+
+def ending_cost(amounts, weights=TEXTURE_WEIGHTS):
+    """Beträge an den Merkmalen der Zeilenschlüsse ((Merkmal, Betrag), ...), gewichtet."""
+    return sum(ending_weight(name, weights) * amount for name, amount in amounts)
 
 
 # Terz eines Klangs, wenn der Bass eine kleine oder große Terz über dem Grundton liegt
@@ -553,7 +653,7 @@ class RuleState:
                  'last_root', 'cadence_open', 'cadence_from', 'tonic', 'final', 'suspended',
                  'sound_dissonant', 'diss_run', 'minor', 'heard', 'heard_before', 'heard_position',
                  'heard_before_position', 'beat_open', 'ending', 'ending_values', 'closed', 'amounts',
-                 'third_endings')
+                 'third_endings', 'line_over', 'first_line')
 
     def __init__(self, key=None, final=None):
         tonic, mode = key if key else (None, None)
@@ -590,13 +690,17 @@ class RuleState:
         self.ending = None                          # Zeilenschluss, dessen Fermatenton noch liegt (Ending)
         self.ending_values = None                   # was für ihn gerade gezählt ist: (Nats des Klangs, Nats
                                                     # des Wegs, auf III?, weiterer Schluss auf III?, über
-                                                    # einen seltenen Weg?) oder None
+                                                    # einen seltenen Weg?, Septakkord vor der letzten
+                                                    # Zeile?) oder None
         self.closed = ()                            # Zeilenschlüsse, deren Schlussklang die letzte Gruppe
                                                     # gesetzt oder abgelöst hat: ((Ending, Klang, Weg,
-                                                    # Stellung, Stellung des Klangs davor), ...)
+                                                    # Stellung, Stellung des Klangs davor, Septakkord?), ...)
         self.amounts = ()                           # was die letzte Gruppe an den Merkmalen der
                                                     # Zeilenschlüsse ändert: ((Merkmal, Betrag), ...)
         self.third_endings = 0                      # abgeschlossene Zeilen, die auf der III. Stufe enden
+        self.line_over = False                      # der letzte Sopranton trägt eine Fermate: Der nächste
+                                                    # beginnt eine neue Zeile
+        self.first_line = True                      # noch in der ersten Zeile des Chorals
         self.sound_dissonant = False                # der gerade liegende Klang ist nicht terzgeschichtet
         self.diss_run = 0                           # so viele Achtel-Positionen in Folge ohne Terzklang
 
@@ -632,6 +736,8 @@ class RuleState:
         new.closed = self.closed
         new.amounts = self.amounts
         new.third_endings = self.third_endings
+        new.line_over = self.line_over
+        new.first_line = self.first_line
         new.sound_dissonant = self.sound_dissonant
         new.diss_run = self.diss_run
         return new
@@ -687,10 +793,14 @@ class RuleState:
 
         # Textur-Merkmale: Einsätze der Unterstimmen, dissonante Klänge
         tex = []
+        if onset[0] and self.line_over:
+            self.first_line = False
         notes = sum(1 for v in (1, 2, 3) if onset[v] and new[v] is not None)
         if notes:
             tex += ['einsatz_schlag' if is_beat else 'einsatz_achtel' if eighth
                     else 'einsatz_sechzehntel'] * notes
+            if eighth and self.first_line:
+                tex += ['einsatz_achtel_zeile1'] * notes
         sound = classify_pcs({p % 12 for p in new}) if None not in new else (None, None)
         if (is_beat or (eighth and any_onset)) and sound[0] == DISSONANT:
             tex.append('klang_dissonant_schlag' if is_beat else 'klang_dissonant_achtel')
@@ -735,7 +845,8 @@ class RuleState:
                 mask |= 1 << p % 12
             chord, position = beat_sound(mask, min(new))
             if self.ending is not None:
-                self._set_ending(chord, position)   # vor dem Eintragen: heard ist noch der Klang davor
+                # vor dem Eintragen: heard ist noch der Klang davor
+                self._set_ending(chord, position, sound[0] in SEVENTH_CHORDS)
             if chord != self.heard:
                 self.heard_before, self.heard_before_position = self.heard, self.heard_position
                 self.heard = chord
@@ -771,6 +882,8 @@ class RuleState:
                     if ((cur[i] - cur[j]) % 12 == (new[i] - new[j]) % 12
                             and (new[i] - new[j]) % 12 in (0, 7)):
                         events.append('parallelen')
+                        if (i, j) in LINE_PARALLELS and not (self.line_over and onset[0]):
+                            events.append(LINE_PARALLELS[i, j])
 
             # Verdeckte Quinten/Oktaven in den Außenstimmen: gleiche Richtung in
             # eine reine Quinte/Oktave hinein, Sopran springt (>1 Ganzton).
@@ -812,6 +925,11 @@ class RuleState:
                 if new[hi] is not None and new[lo] is not None \
                         and (moved[hi] or moved[lo]) and new[hi] - new[lo] > 12:
                     events.append('abstand')
+
+            # Umfang der Unterstimmen
+            for v, (lowest, highest) in VOICE_RANGES.items():
+                if onset[v] and new[v] is not None and not lowest <= new[v] <= highest:
+                    events.append('umfang')
 
             # Alle vier Stimmen in derselben Richtung
             if all(moved) and None not in cur and None not in new:
@@ -982,16 +1100,18 @@ class RuleState:
                 if onset[v]:
                     self.intermediate_onset[v] = True
 
+        if onset[0]:
+            self.line_over = has_fermata
         self.cur = new
         self.cur_letter = new_letter
         return events
 
-    def _set_ending(self, sound, position):
+    def _set_ending(self, sound, position, seventh=False):
         """Unter dem Fermatenton steht dieser Schlagklang ((Grundton, Terz);
-        None: keiner) in dieser Stellung: Er gilt als Schlussklang der Zeile,
-        bis ein anderer ihn ablöst. Trägt in self.amounts ein, was sich
-        dadurch an den Merkmalen der Zeilenschlüsse ändert, und meldet den
-        Klang in self.closed."""
+        None: keiner) in dieser Stellung, seventh: ein Septakkord. Er gilt als
+        Schlussklang der Zeile, bis ein anderer ihn ablöst. Trägt in
+        self.amounts ein, was sich dadurch an den Merkmalen der
+        Zeilenschlüsse ändert, und meldet den Klang in self.closed."""
         ending = self.ending
         chord = route = origin_position = None
         if sound is not None:
@@ -1003,12 +1123,15 @@ class RuleState:
             route = None if origin is None else ((origin[0] - sound[0]) % 12, origin[1])
         third = int(chord is not None and chord[0] == (3 if self.minor else 4))
         nats = ending.costs(chord, route)
-        values = (*nats, third, int(third and self.third_endings > 0), int(nats[1] > _RARE_ROUTE_NATS))
-        old = self.ending_values or (0.0, 0.0, 0, 0, 0)
-        names = _ENDING_NAMES[self.minor, ending.closing]
+        if ending.missed(chord, position, seventh):
+            nats = MISSED_WISH, nats[1]
+        values = (*nats, third, int(third and self.third_endings > 0), int(nats[1] > _RARE_ROUTE_NATS),
+                  int(seventh and ending.inner))
+        old = self.ending_values or (0.0, 0.0, 0, 0, 0, 0)
+        names = ending.names(self.minor)
         self.amounts += tuple((name, value - was) for name, value, was in zip(names, values, old) if value != was)
         self.ending_values = values
-        self.closed += ((ending, chord, route, position, origin_position),)
+        self.closed += ((ending, chord, route, position, origin_position, seventh),)
 
     def ending_charge(self, weights):
         """Was für den Zeilenschluss, dessen Fermatenton noch liegt, gerade
@@ -1016,8 +1139,7 @@ class RuleState:
         unter dem Ton kein Schlagklang stand."""
         if self.ending_values is None:
             return 0.0
-        names = _ENDING_NAMES[self.minor, self.ending.closing]
-        return sum(weights[name] * value for name, value in zip(names, self.ending_values))
+        return ending_cost(zip(self.ending.names(self.minor), self.ending_values), weights)
 
     def ending_price(self, ending, weights, feature_weights, named, phase):
         """Was ein Zeilenschluss diesen Kandidaten voraussichtlich kostet,
@@ -1136,7 +1258,8 @@ def feature_counts(tokens, key=None, final=None, endings=None):
     einer Zielsequenz in einem Durchgang: dict Name -> Anzahl; bei
     zeilenschluss_stufe und zeilenschluss_weg die Summe der Nats. Die beiden
     zählen nur mit endings: den Zeilenschlüssen der Melodie samt Bachs
-    Tabelle (phrase_endings.ending_context)."""
+    Tabelle (phrase_endings.ending_context). Ist darunter ein gewählter
+    Klang, steht WISHED dabei."""
     counts = {name: 0 for name in RULE_NAMES + TEXTURE_NAMES}
     for _, names, tex, amounts, _ in _walk(tokens, key, final, endings):
         for name in names:
@@ -1144,7 +1267,7 @@ def feature_counts(tokens, key=None, final=None, endings=None):
         for name in tex:
             counts[name] += 1
         for name, amount in amounts:
-            counts[name] += amount
+            counts[name] = counts.get(name, 0) + amount
     for name in ENDING_FEATURES[2:]:     # Zählungen: Ablösen und Neusetzen heben sich zu ganzen Zahlen auf
         counts[name] = round(counts[name])
     return counts
@@ -1152,9 +1275,10 @@ def feature_counts(tokens, key=None, final=None, endings=None):
 
 def closed_endings(tokens, key, final, endings):
     """Die Zeilenschlüsse eines Satzes, wie die Regelmaschine sie sieht:
-    [(Ending, Klang, Weg, Stellung, Stellung des Klangs davor, gewechselt)] in
-    der Reihenfolge der Fermaten (alles wie in Ending beschrieben; gewechselt:
-    Unter dem Fermatenton standen nacheinander verschiedene Schlagklänge).
+    [(Ending, Klang, Weg, Stellung, Stellung des Klangs davor, gewechselt,
+    Septakkord?)] in der Reihenfolge der Fermaten (alles wie in Ending
+    beschrieben; gewechselt: Unter dem Fermatenton standen nacheinander
+    verschiedene Schlagklänge).
     endings: {Sechzehntel-Schritt des Fermatentons: Ending}; ohne Eintrag gilt
     eine Fermate nicht als Zeilenschluss."""
     last, sounds = {}, {}
@@ -1162,7 +1286,16 @@ def closed_endings(tokens, key, final, endings):
         for item in closed:
             last[id(item[0])] = item        # ein späterer Klang löst den früheren ab
             sounds.setdefault(id(item[0]), set()).add(item[1])
-    return [(*item, len(sounds[number]) > 1) for number, item in last.items() if item[0] is not _BARE_ENDING]
+    return [(*item[:5], len(sounds[number]) > 1, item[5]) for number, item in last.items()
+            if item[0] is not _BARE_ENDING]
+
+
+def missed_wishes(tokens, key, final, endings):
+    """In wie vielen Zeilen der Satz nicht auf dem gewählten Klang schließt (Ending.missed)."""
+    if not any(ending.wish is not None for ending in endings.values()):
+        return 0
+    return sum(ending.missed(chord, position, seventh) for ending, chord, _, position, _, _, seventh
+               in closed_endings(tokens, key, final, endings))
 
 
 def count_rule_violations_by_rule(tokens, key=None, final=None):
@@ -1208,3 +1341,18 @@ def rule_violation_score(tokens, key=None, final=None):
     """Gewichtete Verstoß-Summe eines Satzes: Summe von group_score über alle
     Gruppen (Gewichte: RULE_WEIGHTS, Log-Ratios Modell vs. Bach)."""
     return sum(group_score(names) for _, names, *_ in _walk(tokens, key, final) if names)
+
+
+def search_cost(tokens, key=None, final=None, endings=None):
+    """Was die Suche einem fertigen Satz anrechnet, ohne den Konsens der
+    Partikel: die gewichteten Regelverstöße (group_score) und Textur-Merkmale
+    samt den Zeilenschlüssen (endings: phrase_endings.ending_context).
+    Returns (Kosten, Regelverstöße wie von rule_violation_events)."""
+    cost, events = 0.0, []
+    for gi, names, tex, amounts, _ in _walk(tokens, key, final, endings):
+        if names:
+            cost += group_score(names)
+            events += [(gi, name) for name in names]
+        cost += sum(TEXTURE_WEIGHTS[name] for name in tex)
+        cost += ending_cost(amounts)
+    return cost, events

@@ -17,11 +17,11 @@ dass Bachs Satz auf V schließt; schließt er auf einer anderen Stufe, trifft di
 
 Zeilenschlüsse in A-Dur: Klang davor – Schlussklang, Schlussformel
   Zeile Text                                   Bach           konservativ  ausgewogen  kuehn
-  1     O Welt, sieh' hier dein Leben          V7–I  GS       V7–I  GS     V7–I  GS    V65–I
-  2     am Stamm des Kreuzes schweben,         II7–V  GS (V)  II7–III      IV–V  HS    II2–V  HS
-  3     dein Heil sinkt in den Tod,            I–V  HS        I–V  HS      iii6–V6     vi7–V  HS
-  4     der grosse Fürst der Ehren             viiø7–I        V7–I  GS     V7–I  GS    V7–I  GS
-  5     lässt willig sich beschweren           #ivø7–V  HS    II65–V  HS   vi–V  HS    IV–V  HS
+  1     O Welt, sieh' hier dein Leben          V7–I  GS       V7–I  GS     V65–I       V65–I
+  2     am Stamm des Kreuzes schweben,         II7–V  GS (V)  vi6–III      II65–V  HS  II65–V  HS
+  3     dein Heil sinkt in den Tod,            I–V  HS        vi–V  HS     I–V  HS     iii–V  HS
+  4     der grosse Fürst der Ehren             viiø7–I        viio–I       ii–I        IV–I  PS
+  5     lässt willig sich beschweren           #ivø7–V  HS    II65–V  HS   #ivo–V  HS  IV–V  HS
   6     mit Schlägen, Hohn und grossem Spott.  V–I  GS        V–I  GS      V–I  GS     V–I  GS
   Schlussklang auf derselben Stufe wie bei Bach: konservativ 5 von 6, ausgewogen 6 von 6, kuehn 6 von 6
 
@@ -29,33 +29,33 @@ Stufen je Schlag (· kein Terzklang, | Taktstrich)
   Zeile 1: O Welt, sieh' hier dein Leben
     Bach         I | IV ii I I6 | ii7 V7 I
     konservativ  I | IVmaj7 V2 I V6 | V43 V7 I
-    ausgewogen   I | IV viio6 I V6 | ii7 V7 I
-    kuehn        I | IVmaj7 viio6 I V6 | IV6 V65 I
+    ausgewogen   I | IV viio6 I I6 | IVmaj65 V65 I
+    kuehn        I | I V6 vi iii | IVmaj65 V65 I
   Zeile 2: am Stamm des Kreuzes schweben,
     Bach         I | I6 I6 V I | vi7 II7 V
-    konservativ  I | V6 I V2 III | vi II7 III
-    ausgewogen   I | V6 V7 V6 iii6 | I6 IV V
-    kuehn        I | V6 V V I6 | vi II2 V
+    konservativ  I | V6 V V6 I | · vi6 III
+    ausgewogen   I | iii V43 V6 iii6 | Imaj65 II65 V
+    kuehn        I | V6 V V6 iii6 | I6 II65 V
   Zeile 3: dein Heil sinkt in den Tod,
     Bach         V | I6 viio6 I I | V V
-    konservativ  iii | vi V7 I6 I | V V
-    ausgewogen   I6 | vi ii65 I6 iii6 | V6 V6
-    kuehn        I6 | vi viiø43 · vi7 | V V
+    konservativ  iii | vi V I vi | V V
+    ausgewogen   I6 | vi ii6 I I | V V
+    kuehn        I | vi viio64 I iii | V V
   Zeile 4: der grosse Fürst der Ehren
     Bach         · III | vi iii43 I I | IVmaj65 viiø7 I
-    konservativ  · III6 | vi V I6 I | ii7 V7 I
-    ausgewogen   · III6 | IV6 iii43 I iii | ii7 V7 I
-    kuehn        · III6 | vi2 viio64 iii I7 | viio6 V7 I
+    konservativ  · III6 | vi V65 I V6 | ii viio I
+    ausgewogen   · III6 | vi V6 I iii | ii · I
+    kuehn        · III6 | vi2 viio64 iii VI65 | · IV I
   Zeile 5: lässt willig sich beschweren
     Bach         vi | V6 V6 V iii6 | Imaj65 #ivø7 V
-    konservativ  I | V6 V V6 I | vi2 II65 V
-    ausgewogen   I | V6 V V iii7 | vi · V
-    kuehn        I | V6 V ii6 V64 | I6 IV V
+    konservativ  I | I6 V V6 I | vi2 II65 V
+    ausgewogen   I | I6 V V6 I | vi #ivo V
+    kuehn        I | V6 V iii7 I | I6 IV V
   Zeile 6: mit Schlägen, Hohn und grossem Spott.
     Bach         iii | vi iii65 I6 I6 | iii6 V I
-    konservativ  I6 | vi iii43 I · | I V I
-    ausgewogen   iii | vi iii43 I V6 | I V I
-    kuehn        I6 | vi V7 I I6 | I6 V I
+    konservativ  I6 | vi V I V6 | I V I
+    ausgewogen   I6 | vi V6 I V6 | I V I
+    kuehn        I6 | I6 V I I6 | I64 V I
 
 
 2  Befiehl du deine Wege (BWV 271)
@@ -63,177 +63,177 @@ Stufen je Schlag (· kein Terzklang, | Taktstrich)
 Zeilenschlüsse in fis-phrygisch (Stufen in h-Moll): Klang davor – Schlussklang, Schlussformel
   Zeile Text                         Bach               konservativ        ausgewogen         kuehn
   1     Befiehl du deine Wege,       VII–III  GS (III)  VII–III  GS (III)  VII–III  GS (III)  VII–V  HS
-  2     und was dein Herze kränkt,   V–i  GS            V7–i  GS           V–i  GS            V7–i  GS
-  3     Der Wolken, Luft und Winden  VI64–III           iio6–III           III–III6           i–VI
-  4     gibt Wege, Lauf und Bahn,    iv6–I              VII65–III          VII65–III          iv–I  PS
-  5     der wird auch Wege finden,   IV–VII  GS (VII)   iv–VII             IV–VII  GS (VII)   iv–VII
-  6     da dein Fuss gehen kann.     i–V  HS            VII–III  GS (III)  I–V  HS            i–V  HS
-  Schlussklang auf derselben Stufe wie bei Bach: konservativ 4 von 6, ausgewogen 5 von 6, kuehn 4 von 6
+  2     und was dein Herze kränkt,   V–i  GS            VII–IV             V–i  GS            V7–i  GS
+  3     Der Wolken, Luft und Winden  VI64–III           III6–III           IIImaj7–III        III–VI  GS (VI)
+  4     gibt Wege, Lauf und Bahn,    iv6–I              iiø7–III           iio–III            iv–i  PS
+  5     der wird auch Wege finden,   IV–VII  GS (VII)   IV–VII  GS (VII)   iv–v6              iv–ii
+  6     da dein Fuss gehen kann.     i–V  HS            VII–III  GS (III)  III6–V  HS         i64–V  HS
+  Schlussklang auf derselben Stufe wie bei Bach: konservativ 3 von 6, ausgewogen 4 von 6, kuehn 2 von 6
   Nicht auf dem Grundton der Tonart schließen: konservativ auf III (D-Dur)
 
 Stufen je Schlag (· kein Terzklang, | Taktstrich)
   Zeile 1: Befiehl du deine Wege,
     Bach         III | VI III6 iv III | iv65 VII III
-    konservativ  i | VI vo6 VI6 III43 | iv65 VII III
-    ausgewogen   i | VI v6 VI6 III | iv65 VII III
+    konservativ  i | VI III iv III6 | · VII III
+    ausgewogen   i | VI VII VI6 III | iv65 VII III
     kuehn        i | i6 VII6 iv III6 | iv65 VII V
   Zeile 2: und was dein Herze kränkt,
     Bach         V6 | IIImaj2 i6 · V | i i i
-    konservativ  VII | III6 III V V7 | i i i
-    ausgewogen   VII | III6 i2 ivo7 V | i i i
+    konservativ  iio6 | III III6 VII VII | IV IV IV
+    ausgewogen   VII | i i6 · V | i i i
     kuehn        V | i i6 iiø65 V7 | i i i
   Zeile 3: Der Wolken, Luft und Winden
     Bach         i | iio6 III6 VI iio6 | VI64 III III
-    konservativ  i | iiø65 III6 VI iio6 | III III III
-    ausgewogen   i | v III64 VI iio6 | III III III6
-    kuehn        i | iiø65 III6 VI iio6 | III i VI
+    konservativ  i | v7 v6 VI iio6 | III III6 III
+    ausgewogen   i | v III6 VI iio6 | III IIImaj7 III
+    kuehn        i | iiø43 III6 VI iio6 | III III VI
   Zeile 4: gibt Wege, Lauf und Bahn,
     Bach         III | VI vø2 VImaj2 iv6 | I I I
-    konservativ  III | VI v6 VImaj65 VII65 | III III III
-    ausgewogen   III | VI vo6 VImaj65 VII65 | III III III
-    kuehn        III6 | VI VII7 iiø2 iv | I I I
+    konservativ  III | VI vo6 VImaj65 iiø7 | III III III
+    ausgewogen   III | VI vo6 VImaj65 iio | III III III
+    kuehn        vo7 | VI #iiio64 VImaj65 iv | i i i
   Zeile 5: der wird auch Wege finden,
     Bach         IV65 | VII VII i VII6 | i65 IV VII
-    konservativ  III | VII iv6 i VII | VImaj7 iv VII
-    ausgewogen   III | VII iv6 i · | i65 IV VII
-    kuehn        i | #viio6 #viio7 i6 V | VI iv VII
+    konservativ  i | V #viio7 i V | i6 IV VII
+    ausgewogen   III | VII iv6 III6 VII | iv6 iv v6
+    kuehn        i | #viio6 #viio7 i6 V | VI iv ii
   Zeile 6: da dein Fuss gehen kann.
     Bach         III | iv III6 VII v7 | IIImaj7 i V
-    konservativ  #iiio | iv III6 VII VII | III III III
-    ausgewogen   I6 | iv III6 iiø43 v7 | I · V
-    kuehn        I6 | iv III6 iv65 III6 | i i V
+    konservativ  I6 | iv III6 · VII | III III III
+    ausgewogen   I2 | iv6 i iv65 III6 | V V V
+    kuehn        I6 | iv i iv65 iv | i64 V V
 
 
 3  Jesu, der du meine Seele (BWV 354)
 
 Zeilenschlüsse in b-Moll: Klang davor – Schlussklang, Schlussformel
-  Zeile Text                               Bach               konservativ        ausgewogen         kuehn
-  1     Jesu, der du meine Seele           V–i  GS            V–i  GS            V–i  GS            V–i  GS
-  2     hast durch deinen bittern Tod      i6–V  HS           i6–V  HS           i–V  HS            i6–V  HS
-  3     kräftiglich herausgerissen         IV–VII  GS (VII)   IV–VII  GS (VII)   IV–VII  GS (VII)   i–v
-  4     und mich Solches lassen wissen     VII–III  GS (III)  VII–III  GS (III)  VII–III  GS (III)  iv6–III
-  5     durch dein angenehmes Wort:        i–V  HS            i–V  HS            i64–V  HS          i–V  HS
-  6     sei doch itzt, o Gott, mein Hort.  V–I  GS            V–I  GS            V–I  GS            V7–I  GS
+  Zeile Text                               Bach               konservativ        ausgewogen          kuehn
+  1     Jesu, der du meine Seele           V–i  GS            V–i  GS            V–i  GS             V7–i  GS
+  2     hast durch deinen bittern Tod      i6–V  HS           i6–V  HS           i–V6                i–V  HS
+  3     kräftiglich herausgerissen         IV–VII  GS (VII)   IV–VII  GS (VII)   IV–VII  GS (VII)    i–v
+  4     und mich Solches lassen wissen     VII–III  GS (III)  VII–III  GS (III)  VII7–III  GS (III)  VII–III  GS (III)
+  5     durch dein angenehmes Wort:        i–V  HS            i–V  HS            IV7–V  HS           i64–V  HS
+  6     sei doch itzt, o Gott, mein Hort.  V–I  GS            V–I  GS            V–I  GS             V–I  GS
   Schlussklang auf derselben Stufe wie bei Bach: konservativ 6 von 6, ausgewogen 6 von 6, kuehn 5 von 6
 
 Stufen je Schlag (· kein Terzklang, | Taktstrich)
   Zeile 1: Jesu, der du meine Seele
     Bach         i i6 V i | iv6 iio6 V i
-    konservativ  i i6 V i | iiø7 i6 V i
-    ausgewogen   i i6 V i | iiø7 i6 V i
-    kuehn        i i6 V i | ii7 i6 V i
+    konservativ  i i6 V i | ii7 i6 V i
+    ausgewogen   i i6 V i | iv6 · V i
+    kuehn        III III VII i7 | #viio7 i V7 i
   Zeile 2: hast durch deinen bittern Tod
     Bach         i VI iiø65 VImaj7 | #viio6 i6 V V
-    konservativ  i i6 V VI | V i6 V V
-    ausgewogen   i iv65 iio6 VI | iio7 i V V
-    kuehn        i VI iiø65 VI | iio7 i6 V V
+    konservativ  i VI iiø65 VI | V7 i6 V V
+    ausgewogen   i IV65 VII VI | V i V6 V6
+    kuehn        III6 IV65 VII IV7 | V i V V
   Zeile 3: kräftiglich herausgerissen
     Bach         V i IV6 VII | III6 IIImaj7 IV VII
-    konservativ  V i6 iiø2 V6 | i ii7 IV VII
-    ausgewogen   V i iv6 VII | III6 i65 IV VII
-    kuehn        V i ii vio64 | i · i v
+    konservativ  V i IV6 VII | III6 i65 IV VII
+    ausgewogen   V i iv6 VII | III6 IIImaj7 IV VII
+    kuehn        V i IV6 vio6 | i · i v
   Zeile 4: und mich Solches lassen wissen
     Bach         i v43 III VI | iv III6 VII III
-    konservativ  III6 VII6 III VI | iv v VII III
-    ausgewogen   i VII III III6 | iv7 III VII III
-    kuehn        i VII6 III i | VI III7 iv6 III
+    konservativ  III6 VII6 · VI | iv7 III6 VII III
+    ausgewogen   III6 VII III VI | iv7 III7 VII7 III
+    kuehn        i VII III i | iv6 · VII III
   Zeile 5: durch dein angenehmes Wort:
     Bach         VII III6 VII6 III | #viio7 i V V
-    konservativ  VII #vio6 VII6 III64 | VII i V V
-    ausgewogen   VII III6 VII6 III | iv65 i64 V V
-    kuehn        VII III6 VII III | IV6 i V V
+    konservativ  VII III6 iio6 III | iv6 i V V
+    ausgewogen   VII III6 VII III | iv65 IV7 V V
+    kuehn        VII III6 iio6 III | iv65 i64 V V
   Zeile 6: sei doch itzt, o Gott, mein Hort.
     Bach         i6 V6 i iv6 | iiø65 V I I
-    konservativ  VI V i iv6 | iiø65 V I I
-    ausgewogen   VImaj7 iiø65 i6 iv64 | · V I I
-    kuehn        VI iiø65 i6 iv64 | V V7 I I
+    konservativ  VI iio6 III iiø7 | · V I I
+    ausgewogen   i6 V6 IIImaj2 iv2 | · V I I
+    kuehn        iv6 ivo7 i6 iiø2 | · V I I
 
 
 4  Kommt her zu mir, spricht Gottes Sohn (BWV 74.8)
 
 Zeilenschlüsse in a-Moll: Klang davor – Schlussklang, Schlussformel
-  Zeile Text                                    Bach               konservativ        ausgewogen         kuehn
-  1     Kommt her zu mir, spricht Gottes Sohn,  i–V  HS            IV7–VII  GS (VII)  i–V  HS            i–V  HS
-  2     all die ihr seid beschweret nun,        i–V  HS            i–V  HS            i6–V  HS           i–V  HS
-  3     mit Sünden hart beladen,                IV7–VII  GS (VII)  IV–VII  GS (VII)   IV7–VII  GS (VII)  IV–VII  GS (VII)
-  4     ihr Jungen, Alten, Frau und Mann,       i–V  HS            i–V  HS            i–V  HS            i–V  HS
-  5     ich will euch geben, was ich han,       i–V  HS            i–V  HS            i–V  HS            i6–V  HS
-  6     will heilen euren Schaden.              V7–I  GS           V–I  GS            V7–I  GS           V–I  GS
+  Zeile Text                                    Bach               konservativ        ausgewogen        kuehn
+  1     Kommt her zu mir, spricht Gottes Sohn,  i–V  HS            IV7–VII  GS (VII)  i–V  HS           i–V  HS
+  2     all die ihr seid beschweret nun,        i–V  HS            i–V  HS            i–V  HS           #vio6–V  HS
+  3     mit Sünden hart beladen,                IV7–VII  GS (VII)  IV–VII  GS (VII)   IV–VII  GS (VII)  IV–VII  GS (VII)
+  4     ihr Jungen, Alten, Frau und Mann,       i–V  HS            i–V  HS            i–V  HS           VI–V  HS
+  5     ich will euch geben, was ich han,       i–V  HS            i–V  HS            i–V  HS           iv6–V  HS
+  6     will heilen euren Schaden.              V7–I  GS           V–I  GS            V–I  GS           V–I  GS
   Schlussklang auf derselben Stufe wie bei Bach: konservativ 5 von 6, ausgewogen 6 von 6, kuehn 6 von 6
 
 Stufen je Schlag (· kein Terzklang, | Taktstrich)
   Zeile 1: Kommt her zu mir, spricht Gottes Sohn,
     Bach         i | i VImaj7 i6 iio6 | V6 i V
-    konservativ  i | VI iv III VII6 | IIImaj7 IV7 VII
-    ausgewogen   i | i6 ii7 i #viio6 | i6 i V
-    kuehn        i | VI iv v43 #viio6 | IIImaj7 i V
+    konservativ  i | VI iv III VII6 | III IV7 VII
+    ausgewogen   i | VI VImaj2 III #viio6 | i6 i V
+    kuehn        i | i6 i i6 #viio6 | i i V
   Zeile 2: all die ihr seid beschweret nun,
     Bach         i6 | i V i III | #viio7 i V
-    konservativ  iv | i VII III6 III | VII i V
-    ausgewogen   i | VI iiø65 i i6 | iv2 i6 V
-    kuehn        VI | V+ VII i III6 | IV6 i V
+    konservativ  VI | III6 VII i III64 | IV65 i V
+    ausgewogen   VI | VI6 V65 i i | #viio6 i V
+    kuehn        i | i v6 III6 III | iv65 #vio6 V
   Zeile 3: mit Sünden hart beladen,
     Bach         i | IV6 IV ii v | · IV7 VII
-    konservativ  i | iv7 iiø43 ii7 VII | i65 IV VII
-    ausgewogen   i | i6 IV IV6 VII | IV IV7 VII
-    kuehn        i | i6 IV VII6 VII | i65 IV VII
+    konservativ  i | i65 · IV6 VII | i65 IV VII
+    ausgewogen   i | iv7 iv6 IV6 III6 | i65 IV VII
+    kuehn        i | #vio IV #viio6 VII | i65 IV VII
   Zeile 4: ihr Jungen, Alten, Frau und Mann,
     Bach         III | III6 VII III6 III | #viio6 i V
-    konservativ  VII | III6 VII #vio III | iv i V
-    ausgewogen   III | i v i6 i | IV6 i V
-    kuehn        III | i V6 · IIImaj7 | IV6 i V
+    konservativ  III | i V i III64 | #viio6 i V
+    ausgewogen   III | i V i v6 | IV6 i V
+    kuehn        III | i v i III | iio6 VI V
   Zeile 5: ich will euch geben, was ich han,
     Bach         i | IV65 VII III6 III | iv43 i V
-    konservativ  i | i V65 i III | #viio6 i V
-    ausgewogen   i | i V i III | IV6 i V
-    kuehn        i | i VII2 iv7 III | iv65 i6 V
+    konservativ  i | i V6 i III6 | iv65 i V
+    ausgewogen   VI | i64 V64 i III6 | IV65 i V
+    kuehn        i6 | i iio6 III i6 | iv6 · V
   Zeile 6: will heilen euren Schaden.
     Bach         V | i #iiio6 iv6 iio6 | iio6 i6 V V7 | I I I
-    konservativ  V6 | i i6 IV6 V6 | V V7 iiø65 V | I I I
-    ausgewogen   III | v v6 IV6 V65 | V VImaj7 · V7 | I I I
-    kuehn        III | IIImaj7 i IV6 ii6 | iiø43 VImaj7 iiø65 V | I I I
+    konservativ  III | III i7 IV65 V6 | V VI · V | I I I
+    ausgewogen   V6 | i i6 IV65 V65 | V VI V V | I I I
+    kuehn        V6 | i i6 iv6 ivo7 | V VImaj7 · V | I I I
 
 
 5  Christ lag in Todesbanden (BWV 278)
 
 Zeilenschlüsse in e-dorisch (Stufen in e-Moll): Klang davor – Schlussklang, Schlussformel
-  Zeile Text                              Bach         konservativ   ausgewogen     kuehn
-  1     Christ lag in Todesbanden         #vi65–V  HS  II–v  GS (v)  II7–V  GS (V)  ii–III
-  2     für unser Sünd' gegeben,          V–i  GS      V–i  GS       V–i  GS        V–i  GS
-  3     Dess wir sollen fröhlich sein,    iv6–V  HS    iv6–V  HS     iv6–V  HS      iv65–III
-  4     Gott loben und ihm dankbar sein,  #viø65–v     II–v  GS (v)  II–v  GS (v)   ii–III
-  5     und singen Halleluja,             VII6–IV      V–i  GS       V–i  GS        V–i  GS
-  6     Halleluja!                        iiø65–I      V–I  GS       V–I  GS        V–I  GS
-  Schlussklang auf derselben Stufe wie bei Bach: konservativ 4 von 6, ausgewogen 5 von 6, kuehn 2 von 6
+  Zeile Text                              Bach         konservativ    ausgewogen    kuehn
+  1     Christ lag in Todesbanden         #vi65–V  HS  II–v  GS (v)   II–V  GS (V)  II7–v  GS (v)
+  2     für unser Sünd' gegeben,          V–i  GS      V–i  GS        V7–i  GS      V7–i  GS
+  3     Dess wir sollen fröhlich sein,    iv6–V  HS    iv6–III        iv6–V  HS     iio–V  HS
+  4     Gott loben und ihm dankbar sein,  #viø65–v     II7–v  GS (v)  II–v  GS (v)  II–v  GS (v)
+  5     und singen Halleluja,             VII6–IV      V–i  GS        V7–i  GS      V7–i  GS
+  6     Halleluja!                        iiø65–I      V7–I  GS       V–I  GS       V7–I  GS
+  Schlussklang auf derselben Stufe wie bei Bach: konservativ 3 von 6, ausgewogen 5 von 6, kuehn 4 von 6
 
 Stufen je Schlag (· kein Terzklang, | Taktstrich)
   Zeile 1: Christ lag in Todesbanden
     Bach         i | II2 v6 v #viø2 | III #vi65 V
     konservativ  i | II i VII #vi7 | v II v
-    ausgewogen   i | II i VII #vio7 | v II7 V
-    kuehn        V6 | II7 i6 v IV7 | VII6 ii III
+    ausgewogen   i | io6 v v i6 | v II V
+    kuehn        V | II i VII #viø7 | v6 II7 v
   Zeile 2: für unser Sünd' gegeben,
     Bach         V6 | VI6 iiø7 III i6 | · V i
     konservativ  V6 | i VII6 III i | iiø43 V i
-    ausgewogen   V6 | i ii7 i6 i | iiø65 V i
-    kuehn        V6 | i iv6 V2 i | iiø65 V i
+    ausgewogen   V6 | i VII6 V6 i | iiø43 V7 i
+    kuehn        V6 | i VII6 III i64 | · V7 i
   Zeile 3: Dess wir sollen fröhlich sein,
     Bach         · | i i iv6 IV6 | i iv6 V
-    konservativ  · | i VI iv iv6 | i iv6 V
-    ausgewogen   · | i6 i iv6 iv | i64 iv6 V
-    kuehn        · | i VI iv iv6 | i iv65 III
+    konservativ  · | i VI iv iv6 | i iv6 III
+    ausgewogen   · | i i iv6 iv6 | i iv6 V
+    kuehn        · | i VI iv iv6 | V+ iio V
   Zeile 4: Gott loben und ihm dankbar sein,
     Bach         V | i6 VII6 I6 II6 | III #viø65 v
-    konservativ  i | IV65 VII iv II6 | · II v
-    ausgewogen   i | i6 VII6 i6 II+ | v II v
-    kuehn        III | VI III6 i6 #vi65 | v64 ii III
+    konservativ  III | VI v IV6 VII | II+ II7 v
+    ausgewogen   i | VI VII #vi II | v II v
+    kuehn        i | VI VII2 iv7 VII7 | I7 II v
   Zeile 5: und singen Halleluja,
     Bach         #vio6 | VII III III6 VII | i2 VII6 IV IV
-    konservativ  II | v i VII6 iio6 | i64 V i i
-    ausgewogen   IV | VII6 III VII6 #viio7 | i V i i
-    kuehn        #vio6 | VII6 III VII6 VII6 | III V i i
+    konservativ  io7 | VII6 III v iv6 | i64 V i i
+    ausgewogen   #vio6 | VII6 III VII6 VII7 | imaj2 V7 i i
+    kuehn        II | v · III iio6 | IIImaj65 V7 i i
   Zeile 6: Halleluja!
     Bach         V2 IV2 i iiø65 | I I I
-    konservativ  i iio64 V+ V | I I I
-    ausgewogen   i ii7 i6 V | I I I
-    kuehn        V6 IV6 i V | I I I
+    konservativ  i6 V43 i V7 | I I I
+    ausgewogen   V6 V7 i V | I I I
+    kuehn        i6 #viio7 i V7 | I I I

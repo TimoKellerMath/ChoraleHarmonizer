@@ -1,0 +1,20 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Tochter
+# Zion, freue dich“, Fassung 273296175; Lizenz und Bearbeitung: hymns/README.md. Das Dacapo ist ausgeschrieben.
+#     python chorale_harmonizer.py hymns/songs/tochter-zion-freue-dich.txt --seed 0
+Titel: Tochter Zion, freue dich
+Verfasser: Georg Friedrich Händel, 1747, Text: Heinrich Ranke, um 1820
+Text: Toch- ter _ Zi- on, freu- _ _ _ _ e dich, jauch- _ _ _ _ ze laut, Je- ru- _ _ sa- lem! Sieh, _ _ _ _ dein Kö- nig kömmt _ _ zu dir, ja, _ _ _ _ er kömmt, der Frie- _ _ _ de- fürst. Toch- ter _ Zi- on, freu- _ _ _ _ e dich, jauch- _ _ _ _ ze laut, Je- ru- _ _ sa- lem!
+
+4/4 G:major
+D5 _ _ _ _ _ _ _ B4 _ _ _ _ _ C5 _ | D5 _ _ _ _ _ _ _ G4 _ _ _ _ _ _ _ | A4 _ B4 _ C5 _ D5 _ C5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | D5 _ C5 _ D5 _ E5 _ D5 _ _ _ D5 _ _ _
+| G5 _ _ _ _ _ _ _ D5 _ _ _ _ _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | B4 _ A4 _ B4 _ C5 _ B4 _ _ _ B4 _ _ _
+| A4 _ _ _ _ _ _ _ G4 _ _ _ _ _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | G4 _ F#4 _ G4 _ A4 _ G4 _ _ _ G4 _ _ _
+| E5 _ _ _ _ _ _ _ C#5 _ _ _ _ _ _ _ | D5 _ _ _ E5 _ D5 _ C#5 _ _ _ _ _ D5 _
+| D5^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | D5 _ _ _ _ _ _ _ B4 _ _ _ _ _ C5 _
+| D5 _ _ _ _ _ _ _ G4 _ _ _ _ _ _ _ | A4 _ B4 _ C5 _ D5 _ C5 _ _ _ B4 _ _ _
+| A4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | D5 _ C5 _ D5 _ E5 _ D5 _ _ _ D5 _ _ _
+| G5 _ _ _ _ _ _ _ D5 _ _ _ _ _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _

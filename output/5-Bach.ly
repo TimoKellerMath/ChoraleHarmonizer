@@ -28,8 +28,8 @@ sopran = {
 
 alt = {
   \partial 16*4 g'4 |
-  fis'4. ais'8 h'8 ais'16 h'16 cis''4 |
-  cis''8 h'4 ais'8 fis'4 fis'4 |
+  fis'4. ais'8 h'8 ais'16 h'16 cis''4~ |
+  cis''8 h'4 ais'8 fis'4 fis'4~ |
   fis'8 e'4 dis'16 cis'16 h8 dis'8 e'4 |
   e'8 dis'16 cis'16 dis'4 h4 r4 |
   h4 e'4 e'4. h8 |
@@ -68,7 +68,7 @@ bass = {
   e8 d8 c4 h,4_\fermata h8 a8 |
   g8 fis16 e16 fis8 a8 gis8 cis'8 ais8 fis8 |
   h8 g8 e8 fis8 h,4_\fermata e4 |
-  d4 g,8 a,8 h,8 c8 d4 |
+  d4 g,8 a,8 h,8 c8 d4~ |
   d8 cis8 d8 fis8 a2_\fermata |
   a8 g4 fis8 e8 c8 a,8 h,8 |
   e2._\fermata \bar "|."

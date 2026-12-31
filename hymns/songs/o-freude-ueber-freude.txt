@@ -1,0 +1,16 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „O Freude
+# über Freude“, Fassung 243746054; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor geschlagen.
+#     python chorale_harmonizer.py hymns/songs/o-freude-ueber-freude.txt --seed 0
+Titel: O Freude über Freude
+Verfasser: aus Schlesien, 19. Jahrhundert, Text: aus Schlesien, 19. Jahrhundert
+Text: O Freu- de ü- ber _ Freu- de, ihr Nach- barn, kommt und hört, was mir dort auf der _ Hei- de für Wun- der- ding’ pas- siert! Es kam ein wei- ßer En- gel zu ho- her Mit- ter- _ nacht, der sang mir ein Ge- _ sän- gel, dass mir das Her- ze lacht.
+
+4/4 F:major
+C4 _ _ _ | F4 _ _ _ A4 _ _ _ C5 _ _ _ D5 _ E5 _ | F5 _ _ _ _ _ _ _ C5^ _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ C4 _ _ _
+| F4 _ _ _ A4 _ _ _ C5 _ _ _ D5 _ E5 _ | F5 _ _ _ _ _ _ _ C5^ _ _ _ C5 _ _ _
+| D5 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ _ _ _ _ F4 _ _ _
+| A4 _ _ _ A4 _ _ _ C5 _ _ _ C5 _ _ _ | B-4 _ _ _ _ _ _ _ A4^ _ _ _ F4 _ _ _
+| A4 _ _ _ A4 _ _ _ B-4 _ _ _ A4 _ B-4 _ | C5^ _ _ _ _ _ _ _ _ _ _ _ C4 _ _ _
+| F4 _ _ _ A4 _ _ _ C5 _ _ _ D5 _ E5 _ | F5 _ _ _ _ _ _ _ C5^ _ _ _ B-4 _ _ _
+| A4 _ _ _ F4 _ _ _ G4 _ _ _ E4 _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _

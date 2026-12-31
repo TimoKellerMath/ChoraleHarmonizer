@@ -1,0 +1,16 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „O du
+# fröhliche“, Fassung 273363456; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/o-du-froehliche.txt --seed 0
+Titel: O du fröhliche
+Verfasser: Sizilien, vor 1788, Text: Johannes Daniel Falk, 1816
+Text: O du fröh- li- che, _ o du se- li- ge, _ gna- den- brin- gen- de Weih- nachts- zeit! Welt _ ging ver- lo- _ ren, Christ _ ist ge- bo- _ ren: Freu- _ e, _ freu- e dich, o Chris- ten- heit!
+
+4/4 C:major
+G4 _ _ _ _ _ _ _ A4 _ _ _ _ _ _ _ | G4 _ _ _ _ _ F4 _ E4 _ _ _ F4^ _ _ _ | G4 _ _ _ _ _ _ _ A4 _ _ _ _ _ _ _
+| G4 _ _ _ _ _ F4 _ E4 _ _ _ F4^ _ _ _ | G4 _ _ _ _ _ _ _ G4 _ _ _ _ _ _ _
+| A4 _ _ _ _ _ _ _ B4 _ _ _ C5 _ _ _ | B4 _ _ _ _ _ _ _ A4 _ _ _ _ _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | D4 _ _ _ _ _ E4 _ D4 _ _ _ E4 _ _ _
+| F4 _ _ _ _ _ G4 _ F4^ _ _ _ _ _ _ _ | E4 _ _ _ _ _ F4 _ E4 _ _ _ F4 _ _ _
+| G4 _ _ _ _ _ A4 _ G4^ _ _ _ _ _ _ _ | C5 _ _ _ B4 _ _ _ A4 _ _ _ G4 _ _ _
+| C5 _ _ _ A4 _ _ _ G4 _ _ _ F4 _ _ _ | E4 _ _ _ _ _ _ _ D4 _ _ _ _ _ _ _
+| C4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _

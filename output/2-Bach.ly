@@ -38,14 +38,14 @@ alt = {
   dis'2. e'4 |
   e'4 a'8 gis'8 fis'8 gis'8 a'4 |
   a'4 gis'4 a'4 a4 |
-  e'4 a8 h8 cis'8 d'8 e'4 |
+  e'4 a8 h8 cis'8 d'8 e'4~ |
   e'8 cis'8 d'4 cis'4 \bar "|."
 }
 
 tenor = {
   \partial 16*4 a4 |
   g4 a4 h8 cis'8 d'4 |
-  d'4 cis'4 d'4 cis'4 |
+  d'4 cis'4 d'4 cis'4~ |
   cis'4 h4 h4 ais4 |
   h2. h8 a8 |
   g4 d'8 cis'8 h8 a8 g8 a8 |
@@ -54,7 +54,7 @@ tenor = {
   h2. h4 |
   a8 h8 cis'4 d'4 e'4 |
   fis'4 e'4 e'4 d'8 cis'8 |
-  h8 cis'8 d'4 a8 h8 cis'4 |
+  h8 cis'8 d'4 a8 h8 cis'4~ |
   cis'8 fis8 h4 ais4 \bar "|."
 }
 

@@ -1,0 +1,15 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Maria zu
+# lieben, ist allzeit mein Sinn“, Fassung 253388381; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/maria-zu-lieben-ist-allzeit-mein-sinn.txt --seed 0
+Titel: Maria zu lieben, ist allzeit mein Sinn
+Verfasser: Paderborn 1765, Text: Paderborn 1765
+Text: Ma- ri- a zu lie- ben, ist _ all- zeit mein Sinn, Mein _ Herz, o Ma- ri- _ a, brennt e- wig zu dir, In Lie- be und Freu- de, o _ himm- li- sche Zier.
+Text: In Freu- den und Lei- den ihr _ Die- ner ich bin.
+
+3/4 F:major
+[: C4 _ _ _ | F4 _ _ _ F4 _ _ _ G4 _ _ _ | A4 _ _ _ A4^ _ _ _ A4 _ B-4 _
+| C5 _ _ _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _ :] A4 _ B-4 _
+| C5 _ _ _ A4 _ _ _ C5 _ _ _ | B-4 _ A4 _ G4^ _ _ _ B-4 _ _ _
+| A4 _ _ _ F4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ C4 _ _ _
+| F4 _ _ _ F4 _ _ _ G4 _ _ _ | A4 _ _ _ A4^ _ _ _ A4 _ B-4 _
+| C5 _ _ _ A4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _

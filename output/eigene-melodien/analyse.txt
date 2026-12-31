@@ -17,20 +17,20 @@ morgenlied  Der Tag bricht an
 
 Zeilenschlüsse in G-Dur: Klang davor – Schlussklang, Schlussformel
   Zeile Text                                   ChoraleHarmonizer
-  1     Der Tag bricht an, die Nacht vergeht,  I6–V  HS
-  2     das Licht steigt aus den Wäldern;      IV6–I
-  3     Nun sing, mein Herz, und fang es an,   I6–V  HS
+  1     Der Tag bricht an, die Nacht vergeht,  vi–V6
+  2     das Licht steigt aus den Wäldern;      I64–I
+  3     Nun sing, mein Herz, und fang es an,   I–V  HS
   4     was dieser Tag dir bringen kann,       V–I  GS
   5     mit Dank und frohem Mute.              V–I  GS
 
 Stufen je Schlag (· kein Terzklang, | Taktstrich)
   Zeile 1: Der Tag bricht an, die Nacht vergeht,
-    ChoraleHarmonizer  I | I V6 vi IV | ii I6 V
+    ChoraleHarmonizer  I | I V6 I vi | IV vi V6
   Zeile 2: das Licht steigt aus den Wäldern;
-    ChoraleHarmonizer  V | I IV6 V IV6 | I I I
+    ChoraleHarmonizer  V | I IV6 I6 IV | I64 I I
   Zeile 3: Nun sing, mein Herz, und fang es an,
-    ChoraleHarmonizer  I | V6 I IV iiiø2 | ii I6 V
+    ChoraleHarmonizer  I | V6 I IV V | IV6 I V
   Zeile 4: was dieser Tag dir bringen kann,
-    ChoraleHarmonizer  V6 | I #ivo64 II V6 | · V I
+    ChoraleHarmonizer  V | I I IV64 V6 | vi V I
   Zeile 5: mit Dank und frohem Mute.
-    ChoraleHarmonizer  I6 | IV · ii I6 | V I I
+    ChoraleHarmonizer  I | IV V IV6 I | V I I

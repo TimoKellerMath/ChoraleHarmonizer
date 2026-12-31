@@ -1,0 +1,15 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel
+# „Menschen, die ihr wart verloren“, Fassung 245225847; Lizenz und Bearbeitung: hymns/README.md.
+#     python chorale_harmonizer.py hymns/songs/menschen-die-ihr-wart-verloren.txt --seed 0
+Titel: Menschen, die ihr wart verloren
+Verfasser: Christoph Bernhard Verspoell, 1810, Text: Christoph Bernhard Verspoell, 1810
+Text: Men- _ schen, _ die ihr _ wart _ ver- _ lo- ren, le- bet auf, er- _ freu- et euch! Lasst uns vor ihm nie- _ der- _ fal- len, ihm soll un- ser Dank _ er- _ schal- len: „Eh- re sei Gott, Eh- re sei Gott, Eh- re sei Gott in der Hö- _ he!“
+Text: Heut _ ist _ Got- tes _ Sohn _ ge- _ bo- ren, heut ward er den _ Men- schen gleich.
+
+4/4 C:major
+[: G4 _ C5 _ B4 _ A4 _ G4 _ _ _ F4 _ E4 _ | D4 _ E4 _ F4 _ G4 _ F4 _ _ _ E4^ _ _ _ | C4 _ _ _ E4 _ _ _ A4 _ _ _ B4 _ C5 _
+| D4 _ _ _ F#4 _ _ _ G4^ _ _ _ _ _ _ _ :] | G4 _ _ _ G4 _ _ _ F4 _ _ _ D4 _ _ _
+| E4 _ G4 _ F4 _ E4 _ E4 _ _ _ D4^ _ _ _ | G4 _ _ _ G4 _ _ _ F4 _ _ _ D4 _ _ _
+| E4 _ G4 _ F4 _ E4 _ E4 _ _ _ D4^ _ _ _ | G4 _ _ _ A4 _ B-4 _ A4 _ _ _ _ _ _ _
+| A4 _ _ _ B4 _ C5 _ B4^ _ _ _ _ _ _ _ | C5 _ _ _ C5 _ C5 _ C5 _ _ _ A4 _ F4 _
+| E4 _ _ _ D4 _ _ _ C4^ _ _ _ _ _ _ _

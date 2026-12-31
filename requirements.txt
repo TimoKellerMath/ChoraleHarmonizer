@@ -7,7 +7,7 @@
 #     pip install "tokenizers>=0.23.1,<0.24"
 # The stored data files are rebuilt byte for byte with music21 10.5
 # (tests.py checks this); another version may read the corpus differently.
-torch>=2.1
+torch>=2.3            # train_melody_model.py needs torch.backends.mha
 transformers>=4.46
 accelerate>=0.26      # required by transformers.Trainer
 datasets>=2.14

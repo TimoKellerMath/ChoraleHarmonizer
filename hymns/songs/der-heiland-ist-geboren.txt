@@ -1,0 +1,22 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Der
+# Heiland ist geboren“, Fassung 263019560; Lizenz und Bearbeitung: hymns/README.md. Aus jedem 6/4-Takt sind zwei
+# 3/4-Takte geworden.
+#     python chorale_harmonizer.py hymns/songs/der-heiland-ist-geboren.txt --seed 0
+Titel: Der Heiland ist geboren
+Verfasser: Glatz 1870, Text: Innsbruck 1881
+Text: Der Hei- _ land ist _ ge- bo- _ _ _ ren, freu dich, _ o Chri- _ sten- heit; Freut euch _ von Her- zen, ihr Chri- _ sten all, kommt her _ zum Kind- _ lein in _ dem Stall; freut euch _ von Her- zen, ihr Chri- _ sten _ all, kommt her _ zum Kind- _ lein _ in _ dem Stall.
+Text: sonst wärn _ wir gar _ ver- lo- _ _ _ ren in al- _ le E- _ wig- keit
+
+3/4 F:major
+[: F4 _ _ _ | F4 _ _ _ C4 _ _ _ A4 _ _ _ | F4 _ _ _ C4 _ _ _ A4 _ _ _
+| F4 _ _ _ F5 _ _ _ E5 _ D5 _ | C5^ _ _ _ _ _ _ _ C5 _ _ _
+| B-4 _ _ _ G4 _ _ _ B-4 _ _ _ | A4 _ _ _ F4 _ _ _ A4 _ _ _
+| G4^ _ _ _ _ _ _ _ _ _ _ _ | _ _ _ _ _ _ _ _ :] C5 _ _ _
+| C5 _ _ _ G4 _ _ _ C5 _ _ _ | C5 _ _ _ A4 _ _ _ C5 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ C5 _ _ _
+| C5 _ _ _ G4 _ _ _ C5 _ _ _ | C5 _ _ _ A4 _ _ _ C5 _ _ _
+| C5 _ _ _ B-4 _ _ _ A4 _ _ _ | G4^ _ _ _ _ _ _ _ F4 _ _ _
+| F4 _ _ _ C4 _ _ _ A4 _ _ _ | F4 _ _ _ C4 _ _ _ A4 _ _ _
+| F4 _ _ _ F5 _ _ _ E5 _ D5 _ | C5^ _ _ _ _ _ _ _ C5 _ _ _
+| B-4 _ _ _ G4 _ _ _ C5 _ _ _ | A4 _ _ _ F4 _ _ _ C5 _ D5 _
+| C5 _ _ _ B-4 _ _ _ G4 _ _ _ | F4^ _ _ _ _ _ _ _

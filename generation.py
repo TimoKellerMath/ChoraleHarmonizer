@@ -12,6 +12,7 @@ import inspect
 import math
 import os
 import random
+import time
 import zlib
 
 # Der Cache des Decoders wächst beim Erzeugen mit jedem Token um ein Stück. Der
@@ -25,25 +26,13 @@ os.environ.setdefault('PYTORCH_CUDA_ALLOC_CONF', 'expandable_segments:True')
 import torch  # noqa: E402
 
 import config as C  # noqa: E402
-from audio import musescore_binary  # noqa: E402
-from harmony import classify_pcs  # noqa: E402
-from notation import compare_versions, export_chorale  # noqa: E402
-from rules import (RULE_WEIGHTS, TEXTURE_WEIGHTS, RuleState, beat_sound, group_score, rule_key,  # noqa: E402
-                   search_option)
-from token_format import analyze_source, lower_voices, token_to_midi  # noqa: E402
+from particle_search import Search  # noqa: E402
+from rules import RULE_WEIGHTS, TEXTURE_WEIGHTS, WISHED_ROUTE, beat_sound, search_option  # noqa: E402
+from ties import bach_with_ties, tie_over  # noqa: E402
+from token_format import source_steps, token_to_midi  # noqa: E402
 
 
-# ====== PARTIKEL-SUCHE: HILFSFUNKTIONEN ======
-
-def systematic_resample(weights):
-    """Systematisches Resampling: zieht len(weights) Indizes proportional zu
-    den Gewichten, mit minimaler Varianz (jeder Index i erscheint
-    floor(n*w_i)- oder ceil(n*w_i)-mal)."""
-    n = weights.numel()
-    positions = (torch.rand(1, device=weights.device) + torch.arange(n, device=weights.device)) / n
-    cumulative = torch.cumsum(weights / weights.sum(), dim=0)
-    return torch.searchsorted(cumulative, positions).clamp_(max=n - 1)
-
+# ====== ZUFALL ======
 
 def setting_seed(seed, chorale, run):
     """Startwert des Zufalls für einen einzelnen Satz: aus einem Seed, der
@@ -64,24 +53,6 @@ def reseed(value):
     random.seed(value)
 
 
-def chord_label(pitches):
-    """Harmonische Kurzform eines Klangs für den Konsens der Partikel:
-    (Grundton-Tonklasse, Terz 'M'/'m'/'-'). Die Umkehrung bleibt frei; nicht
-    terzgeschichtete Klänge (Vorhalte, Durchgänge) haben keine Kurzform (None).
-
-    Erprobt und verworfen: Mit dem Basston in der Kurzform bevorzugt die
-    Suche Grundstellungen — der Bass springt mehr, Achtelbewegung und
-    Schlag-Dissonanzen gehen verloren. Nur der Grundton (ohne Terz) lässt den
-    Schluss wieder häufiger in Moll enden."""
-    pcs = {p % 12 for p in pitches if p >= 0}
-    if not pcs:
-        return None
-    _, root = classify_pcs(pcs)
-    if root is None:
-        return None
-    return root, 'M' if (root + 4) % 12 in pcs else 'm' if (root + 3) % 12 in pcs else '-'
-
-
 # ====== HARMONISIERER ======
 
 class ChoraleHarmonizer:
@@ -98,6 +69,7 @@ class ChoraleHarmonizer:
                 f"Modells (Vorschau, config.LOOKAHEAD_STEPS) und Vokabular passen nicht zusammen. Vor dem "
                 f"Aufbau des Vokabulars data_prep.load_model_format(Modellverzeichnis) aufrufen.")
 
+        self.warm = False       # Hat es schon einen Satz geschrieben? Der erste dauert einige Sekunden länger
         self.underscore_id = music_tokenizer.convert_tokens_to_ids('_')
         self.bar_id = music_tokenizer.convert_tokens_to_ids('|')
         self.semicolon_id = music_tokenizer.convert_tokens_to_ids(';')
@@ -134,19 +106,52 @@ class ChoraleHarmonizer:
             }
         return self._tables_cache
 
-    def _decode(self, encoder_outputs, tokens, cache, steps=None):
+    def _encode(self, sequence, n, repeats=None):
+        """Liest die Quelle und stellt sie für n Kandidaten bereit. Returns:
+        Encoder-Ausgabe; bei Modellen mit der Stellung in Takt und Zeile steht
+        ihre Zuordnung danach in self._alignment."""
+        model = self.model
+        source_ids = torch.tensor([self.tokenizer.encode_source(sequence)], device=model.device)
+        if self._aligned:
+            info = None
+            if getattr(model, 'align_repeat', False):
+                # ein Modell mit ALIGN_REPEAT erfährt, welche Zeilen vor einem Wiederholungszeichen enden
+                from data_prep import repeat_marks
+                info = torch.tensor([repeat_marks(sequence, repeats)], device=model.device)
+            alignment = model.source_alignment(source_ids, info)
+            encoder_outputs = model.encode(source_ids, alignment=alignment)
+            self._alignment = {name: value.expand(n, *value.shape[1:]) for name, value in alignment.items()}
+        else:
+            encoder_outputs = model.get_encoder()(input_ids=source_ids)
+        encoder_outputs.last_hidden_state = encoder_outputs.last_hidden_state.expand(n, -1, -1)
+        return encoder_outputs
+
+    def _separator_ids(self, sequence, num_steps):
+        """Trennzeichen vor jedem Schritt: ';' oder, im Vorschau-Format, der
+        Sopranton LOOKAHEAD_STEPS Sechzehntel weiter (ein Token je Vorschau-Weite)."""
+        if C.LOOKAHEAD_STEPS:
+            from data_prep import soprano_preview
+            return [self.tokenizer.convert_tokens_to_ids(list(group)) for group in soprano_preview(sequence)]
+        return [[self.semicolon_id]] * (num_steps + 1)
+
+    def _decode(self, encoder_outputs, tokens, cache, steps=None, every=False):
         """Ein Decoder-Schritt mit KV-Cache; tokens [n, k] sind die k neuen
-        Tokens. steps: je neuem Token der Sechzehntel-Schritt, an dem der
-        Decoder danach schreibt (nur für Modelle mit der Stellung in Takt
-        und Zeile, aligned_model.py).
-        Returns (Logits für das nächste Token [n, V], Cache)."""
-        extra = {}
+        Tokens; n darf kleiner sein als bei _encode (ein Anfang, den alle
+        Kandidaten teilen). steps: je neuem Token der Sechzehntel-Schritt, an
+        dem der Decoder danach schreibt (nur für Modelle mit der Stellung in
+        Takt und Zeile, aligned_model.py).
+        Returns (Logits für das nächste Token [n, V], mit every für das
+        Token nach jedem der k [n, k, V]; Cache)."""
+        n, extra = tokens.size(0), {}
+        if n < encoder_outputs.last_hidden_state.size(0):
+            encoder_outputs = type(encoder_outputs)(last_hidden_state=encoder_outputs.last_hidden_state[:n])
         if self._aligned:
             query = torch.tensor(steps, dtype=torch.long, device=tokens.device)
-            extra['alignment'] = {**self._alignment, 'query_steps': query.unsqueeze(0).expand(tokens.size(0), -1)}
+            extra['alignment'] = {**{name: value[:n] for name, value in self._alignment.items()},
+                                  'query_steps': query.unsqueeze(0).expand(n, -1)}
         out = self.model(encoder_outputs=encoder_outputs, decoder_input_ids=tokens,
                          use_cache=True, **{self._cache_kwarg: cache}, **extra)
-        return out.logits[:, -1].float(), getattr(out, self._cache_kwarg)
+        return (out.logits if every else out.logits[:, -1]).float(), getattr(out, self._cache_kwarg)
 
     def _draw(self, logits, v, before, cur, decided, no_hold, tb):
         """Zieht für alle Partikel das Token der Stimme v (1 = Alt, 2 = Tenor,
@@ -159,11 +164,15 @@ class ChoraleHarmonizer:
         Returns: Token [n]."""
         return self._pick(self._proposal(logits, v, before, cur, decided, no_hold, tb), tb)
 
-    def _proposal(self, logits, v, before, cur, decided, no_hold, tb):
+    def _proposal(self, logits, v, before, cur, decided, no_hold, tb, wished=False):
         """Verteilung des Modells über die Tokens der Stimme v [n, V]: auf
         die erlaubten Tokens der Stimme beschränkt, ohne den Boden des
         Label-Smoothings und mit den Strafen für Tokens, die sofort einen
-        Satzfehler ergäben."""
+        Satzfehler ergäben.
+
+        wished: Hier ist ein Schlussklang vorgegeben. Dann behält jeder Ton,
+        den der Boden wegnähme, ein Hundertstel seiner Wahrscheinlichkeit:
+        Er kommt nur zum Zug, wenn kein anderer in den Klang passt."""
         midi_row = tb['midi'].unsqueeze(0)          # [1, V], -1 = kein Ton
         pitch_row = tb['is_pitch'].unsqueeze(0)
         pv = before[:, v]
@@ -173,7 +182,8 @@ class ChoraleHarmonizer:
         p = torch.softmax(logits, dim=-1)
         if C.SAMPLING_FLOOR > 0.0:
             # Boden des Label-Smoothings abziehen (siehe config.SAMPLING_FLOOR)
-            p = (p - C.SAMPLING_FLOOR).clamp_(min=0.0)
+            clear = (p - C.SAMPLING_FLOOR).clamp_(min=0.0)
+            p = torch.maximum(clear, 0.01 * p) if wished else clear
         mask = tb['no_hold'][v] if no_hold else tb['allowed'][v]
         p = p * mask
 
@@ -271,15 +281,17 @@ class ChoraleHarmonizer:
     # ------------------------------------------------------------------
 
     @staticmethod
-    def _ending_plan(sequence, layout, last_onset, final, repeats):
+    def _ending_plan(sequence, layout, last_onset, final, repeats, closes=None):
         """Was die Suche an den Zeilenschlüssen dieser Melodie tut.
 
         Returns (endings, watch, steer):
           endings: {Schritt des Fermatentons: rules.Ending mit Bachs Tabelle};
                    leer, solange die Merkmale zeilenschluss_stufe,
-                   zeilenschluss_weg, zeilenschluss_weg_selten und
-                   teilschluss_weg_selten kein Gewicht haben und weder
-                   ENDING_LOOKAHEAD noch ENDING_PROPOSAL gesetzt ist
+                   zeilenschluss_weg, zeilenschluss_weg_selten,
+                   teilschluss_weg_selten und zeilenschluss_septakkord kein
+                   Gewicht haben und weder ENDING_LOOKAHEAD noch
+                   ENDING_PROPOSAL gesetzt ist, noch ein Schlussklang
+                   vorgegeben (closes, wie bei phrase_endings.ending_context)
           watch:   {Schritt, an dem umgewichtet wird: (Phase, Ending,
                    Gewichte)}: Dort zählt, was der Schluss voraussichtlich
                    kostet (ENDING_LOOKAHEAD). Phase 'vor': der Schlag vor der
@@ -300,29 +312,37 @@ class ChoraleHarmonizer:
         Wegs); Grundton und Regel nur am Schluss des Chorals, sonst (None, 0).
         Der seltene Weg hat zwei Gewichte: eines für die Zeilen, die einen
         Teil des Chorals beschließen (teilschluss_weg_selten), eines für die
-        übrigen (zeilenschluss_weg_selten)."""
+        übrigen (zeilenschluss_weg_selten).
+
+        In einer Zeile mit vorgegebenem Schlussklang schaut die Suche immer
+        voraus und lenkt immer. Dass sie ihn trifft, wiegt dort 1 (Ending
+        nennt die Kosten), und der Weg WISHED_ROUTE: Das Modell weiß nichts
+        von der Vorgabe, also sagt Bachs Tabelle, von wo aus er dorthin geht."""
         w_chord, w_route = TEXTURE_WEIGHTS['zeilenschluss_stufe'], TEXTURE_WEIGHTS['zeilenschluss_weg']
         w_rare = {False: TEXTURE_WEIGHTS['zeilenschluss_weg_selten'], True: TEXTURE_WEIGHTS['teilschluss_weg_selten']}
         w_home = RULE_WEIGHTS['schluss_nicht_grundton'] if final is not None else 0.0
         look_ahead, propose = search_option('ENDING_LOOKAHEAD'), search_option('ENDING_PROPOSAL')
         endings, later, watch, steer = {}, {}, {}, {}
-        if w_chord or w_route or any(w_rare.values()) or look_ahead or propose:
+        if (w_chord or w_route or any(w_rare.values()) or TEXTURE_WEIGHTS['zeilenschluss_septakkord']
+                or look_ahead or propose or closes):
             from phrase_endings import beats_under, ending_context
-            endings = ending_context(sequence, repeats)
+            endings = ending_context(sequence, repeats, closes=closes)
             later = beats_under(sequence)
         measure_pos, starts = layout['measure_pos'], layout['phrase_start_steps']
         last_step = len(measure_pos) - 1
         for step, ending in endings.items():
-            weights = (w_chord, w_route, *((final, w_home) if step == last_onset else (None, 0.0)),
-                       w_rare[ending.closing])
+            wished = ending.wish is not None
+            ahead, steered = look_ahead or wished, propose or wished
+            weights = (*((1.0, WISHED_ROUTE) if wished else (w_chord, w_route)),
+                       *((ending.final(final), w_home) if step == last_onset else (None, 0.0)), w_rare[ending.closing])
             beats = later.get(step, ())
-            if propose:
+            if steered:
                 # ohne Vorausschau trägt die Suche keinen Klangwechsel unter der Fermate: dann nur ihr erster Schlag
-                under = (step,) + beats if look_ahead else (step,)
+                under = (step,) + beats if ahead else (step,)
                 for number, beat in enumerate(under):
                     steer.setdefault(beat, []).append(('offen' if number < len(under) - 1 else 'schluss',
                                                        ending, weights))
-            if not look_ahead:
+            if not ahead:
                 continue
             # das letzte Umgewichten vor der Fermate (das Ende des Schlags davor) und dieser Schlag selbst
             line_start = max(start for start in starts if start <= step)
@@ -330,7 +350,7 @@ class ChoraleHarmonizer:
             if before is not None:
                 watch[before] = ('vor', ending, weights)
                 beat = next((b for b in range(before, line_start - 1, -1) if measure_pos[b] % 4 == 0), None)
-                if propose and beat is not None:
+                if steered and beat is not None:
                     steer.setdefault(beat, []).append(('davor', ending, weights))
             for s in range(step, last_step + 1):
                 if s < last_step and measure_pos[s + 1] % 4 != 0:
@@ -352,7 +372,9 @@ class ChoraleHarmonizer:
         offen, und gerechnet wird über die Stellungen, in denen Bach solche
         Klänge setzt (rules.Ending.bass_final und Verwandte). Für die zweite
         Stimme zählt der günstigste Klang, den die dritte noch ergänzen kann,
-        für die dritte der Klang selbst (rules.RuleState.ending_price).
+        für die dritte der Klang selbst (rules.RuleState.ending_price). Ist
+        der Klang gewählt, zählt für jede Stimme nur, ob ihr Ton
+        hineinpasst (rules.Ending.tone_price).
 
         entries:  der Eintrag aus steer (_ending_plan)
         sounding: klingende Tonhöhen je Partikel [S, A, T, B] mit den schon
@@ -366,7 +388,11 @@ class ChoraleHarmonizer:
             if row is None:
                 row = known[key] = [0.0] * 12
                 for kind, ending, weights in entries:
-                    if kind == 'grundton':
+                    if ending is not None and ending.wish is not None and kind != 'davor':
+                        others = {pitches[u] % 12 for u in decided if pitches[u] >= 0}
+                        for pc in range(12):
+                            row[pc] += ending.tone_price(pc, others, 3 - len(decided), bass=v == 3)
+                    elif kind == 'grundton':
                         if v == 3:
                             for pc in range(12):
                                 if pc != weights[2]:
@@ -412,7 +438,7 @@ class ChoraleHarmonizer:
         return torch.exp(-C.RULE_PENALTY_WEIGHT * per_token).clamp_(min=1e-30)
 
     @torch.no_grad()
-    def sample(self, sequence, n=None, search=True, repeats=None):
+    def sample(self, sequence, n=None, search=True, repeats=None, closes=None, keep=None):
         """Erzeugt n Sätze zur Sopranstimme.
 
         search=False: n unabhängige Rohproben (misst Modell und Sampling).
@@ -420,6 +446,8 @@ class ChoraleHarmonizer:
           Ende jedes Schlags bekommt jeder ein Gewicht
               exp(− RULE_PENALTY_WEIGHT × (neue Regelverstöße + Textur-Merkmale)
                   + CONSENSUS_WEIGHT × log Anteil der Partikel mit demselben Schlag-Akkord
+                  + ANALYSIS_WEIGHT × log Anteil, den die Analyse der Melodie diesem Akkord gibt
+                    (nur mit ANALYSIS_DECIDES)
                   − Stil-Abweichung am Phrasenende),
           und sobald die Gewichte ungleich genug sind (RESAMPLE_ESS), werden
           die Partikel proportional dazu neu gezogen. Regel- und
@@ -442,272 +470,77 @@ class ChoraleHarmonizer:
 
         repeats: Wiederholungen der Melodie als Paare (erster Ton, letzter
           Ton); None: wie das Verzeichnis der Choräle sie nennt.
+        closes: vorgegebene Schlussklänge [(Zeile ab 0, Tonklasse des
+          Grundtons, Terz 'M' | 'm'), ...] oder None; nur mit search.
+        keep: (stehender Satz, Beginn, Ende): Geschrieben werden nur die
+          Schritte von Beginn bis vor Ende, das sind ganze Schläge. Der Satz
+          davor und dahinter steht fest: je Schritt [Alt, Tenor, Bass] als
+          Token-Ids. Zum Gewicht kommt dann, wie wahrscheinlich das Modell
+          seine nächsten REST_STEPS Schritte nach dem neuen Stück noch
+          findet, und was die Regeln bis zum Schluss dazu sagen. Jeder Satz
+          kommt nur einmal zurück.
 
         Returns: (Sätze als 'S A T B ;'-Strings, bester zuerst; Info-dict mit
         'rule_scores', 'texture_scores' (je Satz die Summe Gewicht mal
         Merkmal, wie die Suche sie angerechnet hat) und 'resamplings')."""
-        model, tok = self.model, self.tokenizer
-        dev = model.device
-        layout = analyze_source(sequence)
-        steps = layout['step_tokens']
-        num_steps = len(steps)
         n = n or max(1, C.GEN_CANDIDATES)
-        if num_steps == 0:
+        if not source_steps(sequence):
             return [''] * n, {}
-        tb = self._tables(dev)
-        id_to_token = tb['tokens']
-        hold_id = self.underscore_id
-        order = ['SATB'.index(name) for name in C.VOICE_ORDER[1:]]  # Stimme je Slot
-        key, final = rule_key(sequence)
-
-        source_ids = torch.tensor([tok.encode_source(sequence)], device=dev)
-        if self._aligned:
-            info = None
-            if getattr(model, 'align_repeat', False):
-                # ein Modell mit ALIGN_REPEAT erfährt, welche Zeilen vor einem Wiederholungszeichen enden
-                from data_prep import repeat_marks
-                info = torch.tensor([repeat_marks(sequence, repeats)], device=dev)
-            alignment = model.source_alignment(source_ids, info)
-            encoder_outputs = model.encode(source_ids, alignment=alignment)
-            self._alignment = {name: value.expand(n, *value.shape[1:]) for name, value in alignment.items()}
-        else:
-            encoder_outputs = model.get_encoder()(input_ids=source_ids)
-        encoder_outputs.last_hidden_state = encoder_outputs.last_hidden_state.expand(n, -1, -1)
-        cache = None
-
-        soprano_id = [tok.convert_tokens_to_ids(t) for t in steps]
-        soprano_midi = [token_to_midi(t) for t in steps]
-        last_onset = max((i for i, t in enumerate(steps) if t != '_'), default=num_steps - 1)
-        endings, watch, steer = (self._ending_plan(sequence, layout, last_onset, final, repeats)
-                                 if search else ({}, {}, {}))
-        phrase_ends = {b - 1 for b in layout['phrase_start_steps'][1:]} | {num_steps - 1}
-        measure_pos = layout['measure_pos']
-
-        style = None
-        if search:
-            try:
-                from style_model import get_style_scorer
-                style = get_style_scorer()
-                if not style.active:
-                    style = None
-            except (FileNotFoundError, KeyError):
-                style = None  # kein Datensatz / keine Statistik: Stil-Terme aus
-
-        cur = torch.full((n, 4), -1, dtype=torch.long, device=dev)   # klingende Tonhöhen
-        chosen = torch.empty((n, num_steps, 3), dtype=torch.long, device=dev)  # A, T, B je Schritt
-        pending = torch.full((n, 1), tok.cls_token_id, dtype=torch.long, device=dev)
-        states = [RuleState(key, final) for _ in range(n)] if search else None
-        rule_total = [0.0] * n                      # Regel-Score je Partikel (ganzes Stück)
-        rule_ref = [0.0] * n                        # Stand beim letzten Neuziehen
-        texture_total = [0.0] * n                   # gewichtete Textur-Merkmale
-        texture_ref = [0.0] * n
-        texture_weights = TEXTURE_WEIGHTS if any(TEXTURE_WEIGHTS.values()) else None
-        closing_seen = [0.0] * n                    # Malus für den Schlussklang, wie er gerade liegt
-        ahead_seen = [0.0] * n                      # Vorausschau auf den Zeilenschluss, die gerade angerechnet ist
-        twist = torch.zeros(n, device=dev)          # Ausgleich für gelenkte Vorschläge (log)
-        twist_ref = torch.zeros(n, device=dev)
-        consensus = torch.zeros(n, device=dev)
-        style_seen = [0.0] * n                      # Stil-Abweichung beim letzten Phrasenende
-        style_ref = [0.0] * n
-        resamplings = 0
-        beat_sound = eighth_sound = None            # Klänge des laufenden Schlags (für den Konsens)
-
-        def settle_endings(i):
-            """Rechnet Partikel i an, was sein letzter Schritt an den
-            Merkmalen der Zeilenschlüsse geändert hat."""
-            if texture_weights:
-                for name, amount in states[i].amounts:
-                    texture_total[i] += texture_weights[name] * amount
-
-        def look_ahead(phase, ending, ending_weights):
-            """Vorausschau auf einen Zeilenschluss (_ending_plan, watch):
-            ersetzt bei jedem Partikel, was zuletzt vorausgerechnet war.
-            Vor der Fermate ist das der erwartete Preis des Schlusses. Unter
-            ihr, solange dort noch ein Schlag folgt, die Differenz zwischen
-            dem erwarteten Preis und dem, was für den Klang, der gerade liegt,
-            schon angerechnet ist (Merkmale und, am Schluss des Chorals, die
-            Schlussregeln)."""
-            last = ending_weights[2] is not None
-            for i, state in enumerate(states):
-                if phase == 'fertig':
-                    value = 0.0
-                elif state.ending_values is None:   # der Schlussklang steht noch aus
-                    value = ending.ahead(state.heard, state.heard_before, ending_weights)
-                else:
-                    stay = state.ending_charge(TEXTURE_WEIGHTS) + (closing_seen[i] if last else 0.0)
-                    value = ending.under(stay, state.heard, state.heard_before, ending_weights) - stay
-                texture_total[i] += value - ahead_seen[i]
-                ahead_seen[i] = value
-
-        def log_weights():
-            rules = torch.tensor([a - b + c - d for a, b, c, d in
-                                  zip(rule_total, rule_ref, texture_total, texture_ref)], device=dev)
-            stil = torch.tensor([a - b for a, b in zip(style_seen, style_ref)], device=dev)
-            return consensus - C.RULE_PENALTY_WEIGHT * rules - stil + twist - twist_ref
-
-        def render(i, upto):
-            rows = chosen[i, :upto].tolist()
-            out = []
-            for s_idx, (a, t_, b) in enumerate(rows):
-                if layout['bar_before'][s_idx]:
-                    out.append('|')
-                out.extend((steps[s_idx], id_to_token[a], id_to_token[t_], id_to_token[b], ';'))
-            return out
-
-        # Trennzeichen vor jedem Schritt: ';' oder, im Vorschau-Format, der
-        # Sopranton LOOKAHEAD_STEPS Sechzehntel weiter (ein Token je Vorschau-Weite)
-        if C.LOOKAHEAD_STEPS:
-            from data_prep import soprano_preview
-            separator_ids = [tok.convert_tokens_to_ids(list(group)) for group in soprano_preview(sequence)]
-        else:
-            separator_ids = [[self.semicolon_id]] * (num_steps + 1)
-
-        for s in range(num_steps):
-            # vorgegebene Tokens füttern: Trennzeichen der vorigen Gruppe, Taktstrich, Sopran
-            forced = ([] if s == 0 else separator_ids[s]) \
-                + ([self.bar_id] if layout['bar_before'][s] else []) + [soprano_id[s]]
-            # Schritt, an dem der Decoder nach jedem dieser Tokens schreibt: Die
-            # Gruppe s-1 ist erst mit ihrem letzten Trennzeichen abgeschlossen
-            closing = 0 if s == 0 else len(separator_ids[s])
-            at_step = [max(0, s - 1)] * closing + [s] * (1 + len(forced) - closing)
-            forced = torch.tensor(forced, dtype=torch.long, device=dev).unsqueeze(0).expand(n, -1)
-            logits, cache = self._decode(encoder_outputs, torch.cat([pending, forced], dim=1), cache, at_step)
-
-            is_beat = measure_pos[s] % 4 == 0
-            is_eighth = measure_pos[s] % 4 == 2
-
-            before = cur.clone()
-            if soprano_midi[s] != '_':
-                cur[:, 0] = soprano_midi[s] if isinstance(soprano_midi[s], int) else -1
-            has_fermata = s in layout['fermata_steps']
-            decided = [0]
-            for k, v in enumerate(order):
-                no_hold = has_fermata and C.FERMATA_FORCE_ONSET
-                if s in steer:
-                    # ein Schlag an einem Zeilenschluss: Modell mal Faktor der Schluss-Merkmale
-                    factor = self._steer_factor(self._steer_costs(steer[s], states, cur.tolist(), v, decided),
-                                                before[:, v], tb)
-                    token, balance = self._pick(self._proposal(logits, v, before, cur, decided, no_hold, tb),
-                                                tb, factor)
-                    twist += balance
-                else:
-                    token = self._draw(logits, v, before, cur, decided, no_hold, tb)
-                chosen[:, s, v - 1] = token
-                is_hold = token == hold_id
-                cur[:, v] = torch.where(is_hold, cur[:, v], tb['midi'][token])
-                decided.append(v)
-                if k < 2:
-                    logits, cache = self._decode(encoder_outputs, token.unsqueeze(1), cache, [s])
-                else:
-                    pending = token.unsqueeze(1)
-            if not search:
-                continue
-
-            # ---- Satzregeln dieser Gruppe ----
-            for i, (a, t_, b) in enumerate(chosen[:, s].tolist()):
-                state = states[i]
-                names = state.advance((steps[s], id_to_token[a], id_to_token[t_], id_to_token[b]),
-                                      is_beat, has_fermata, s == last_onset, is_eighth, endings.get(s))
-                if names:
-                    rule_total[i] += group_score(names)
-                if texture_weights and state.tex:
-                    texture_total[i] += sum(texture_weights[name] for name in state.tex)
-                settle_endings(i)
-                if s >= last_onset:
-                    # Schlussklang: der Malus gilt dem Klang, der gerade liegt, und
-                    # wird ersetzt, wenn sich danach noch eine Stimme bewegt
-                    closing = states[i].closing_events()
-                    malus = group_score(closing) if closing else 0.0
-                    rule_total[i] += malus - closing_seen[i]
-                    closing_seen[i] = malus
-
-            # ---- Konsens: welcher Akkord steht bei den Partikeln auf diesem Schlag? ----
-            use_consensus = C.CONSENSUS_WEIGHT > 0.0 and n > 1
-            if use_consensus and is_beat:
-                beat_sound, eighth_sound = cur.tolist(), None
-            elif use_consensus and measure_pos[s] % 4 == 2 and beat_sound is not None:
-                eighth_sound = cur.tolist()
-
-            # ---- am Schlagende: umgewichten und bei Bedarf neu ziehen ----
-            if s < num_steps - 1 and measure_pos[s + 1] % 4 != 0:
-                continue
-            if s in watch:
-                look_ahead(*watch[s])
-            if use_consensus and beat_sound is not None:
-                # Steht auf dem Schlag ein Vorhalt oder Durchgang, zählt der Klang
-                # der zweiten Achtel (die Auflösung). Partikel ohne benennbaren
-                # Klang bekommen den mittleren Wert: weder Vor- noch Nachteil.
-                labels = [chord_label(row) for row in beat_sound]
-                if eighth_sound is not None:
-                    labels = [label if label is not None else chord_label(row)
-                              for label, row in zip(labels, eighth_sound)]
-                weights = torch.softmax(log_weights(), dim=0).tolist()
-                share = {}
-                for label, w in zip(labels, weights):
-                    if label is not None:
-                        share[label] = share.get(label, 0.0) + w
-                if share:
-                    known = sum(share.values())
-                    logs = {label: math.log(max(w / known, 1e-9)) for label, w in share.items()}
-                    neutral = sum(share[label] / known * logs[label] for label in share)
-                    consensus += C.CONSENSUS_WEIGHT * torch.tensor(
-                        [logs[label] if label is not None else neutral for label in labels], device=dev)
-                beat_sound = None
-            if style is not None and s in phrase_ends:
-                for i in range(n):
-                    style_seen[i] = style.penalty(render(i, s + 1), sequence)
-            if s == num_steps - 1:
-                break
-            weights = torch.softmax(log_weights(), dim=0)
-            if 1.0 / float((weights ** 2).sum()) < C.RESAMPLE_ESS * n:
-                index = systematic_resample(weights)
-                picks = index.tolist()
-                cache.reorder_cache(index)
-                pending, cur, chosen = pending[index], cur[index], chosen[index]
-                seen = set()
-                new_states = []
-                for i in picks:
-                    new_states.append(states[i].copy() if i in seen else states[i])
-                    seen.add(i)
-                states = new_states
-                rule_total = [rule_total[i] for i in picks]
-                closing_seen = [closing_seen[i] for i in picks]
-                ahead_seen = [ahead_seen[i] for i in picks]
-                texture_total = [texture_total[i] for i in picks]
-                style_seen = [style_seen[i] for i in picks]
-                rule_ref, texture_ref, style_ref = rule_total[:], texture_total[:], style_seen[:]
-                twist = twist[index]
-                twist_ref = twist.clone()
-                consensus = torch.zeros(n, device=dev)
-                resamplings += 1
-
-        if search:
-            for i in range(n):  # der Schlussklang ist in closing_seen schon gezählt
-                rest = states[i].finish()
-                if rest:
-                    rule_total[i] += group_score(rest)
-                settle_endings(i)
-            ranking = torch.argsort(log_weights(), descending=True).tolist()
-        else:
-            ranking = list(range(n))
-        outputs = [' '.join(render(i, num_steps)) for i in ranking]
-        return outputs, {'rule_scores': [rule_total[i] for i in ranking],
-                         'texture_scores': [texture_total[i] for i in ranking], 'resamplings': resamplings}
+        particles = Search(self, sequence, n, search, repeats, closes)
+        rows, start, stop = keep or (None, 0, particles.length)
+        if keep:
+            particles.adopt(rows, start)
+        for s in range(start, stop):
+            particles.write(s)
+            if search:
+                particles.account(s)
+                if s + 1 == stop or s + 1 in particles.beats:
+                    particles.weigh(s)
+                    if s + 1 < stop:
+                        particles.resample()
+        if keep:
+            particles.follow(rows, stop)
+        return particles.results()
 
     @torch.no_grad()
-    def transform(self, sequence: str, repeats=None) -> str:
+    def transform(self, sequence: str, repeats=None, closes=None) -> str:
         """Harmonisiert eine Sopranstimme und gibt den besten Satz zurück
-        ('S A T B ;' je Sechzehntel, Taktstriche '|'). repeats: Wiederholungen
-        der Melodie (sample)."""
+        ('S A T B ;' je Sechzehntel, Taktstriche '|'), nachgebessert, wo er
+        gegen eine der Regeln in config.REVISION_RULES verstößt (revision.py).
+        repeats: Wiederholungen der Melodie; closes: vorgegebene
+        Schlussklänge (beides wie bei sample)."""
         n = max(1, C.GEN_CANDIDATES)
-        outputs, info = self.sample(sequence, n, search=n > 1, repeats=repeats)
-        if n > 1:
-            print(f"  Regel-Score {info['rule_scores'][0]:.1f} ({info['resamplings']} Neuziehungen)")
-        return outputs[0]
+        outputs, info = self.sample(sequence, n, search=n > 1 or bool(closes), repeats=repeats, closes=closes)
+        self.warm = True
+        if n == 1:
+            return outputs[0]
+        from revision import revise
+        best, report = revise(self, sequence, outputs[0], repeats=repeats, closes=closes)
+        mended = sum(result is not None for *_, result in report)
+        print(f"  Regel-Score {info['rule_scores'][0]:.1f} ({info['resamplings']} Neuziehungen"
+              f"{f', {mended} von {len(report)} Stellen nachgebessert' if report else ''})")
+        return best
+
+
+def load_harmonizer(model_dir, overrides=None):
+    """Ein fertiges Modell mit seinem Format (data_prep.load_model_format) -> (ChoraleHarmonizer, Datensatz).
+    overrides: Werte für config.py, die dem vorgehen, was das Modell mitbringt."""
+    from aligned_model import load_model
+    from data_prep import build_voice_token_sets, load_model_format, load_raw_dataset
+    from music_tokenizer import MusicTokenizer
+    load_model_format(model_dir)
+    for key, value in (overrides or {}).items():
+        setattr(C, key, value)
+    raw = load_raw_dataset()
+    tokenizer = MusicTokenizer()
+    tokenizer.build_vocab(raw)
+    model = load_model(model_dir)
+    model.to('cuda' if torch.cuda.is_available() else 'cpu').eval()
+    return ChoraleHarmonizer(model, tokenizer, build_voice_token_sets(raw, tokenizer)), raw
 
 
 def write_test_outputs(harmonizer, pairs, output_dir=None, presets=None, infos=None, names=None, seed=None,
-                       overrides=None):
+                       overrides=None, begun=None):
     """Harmonisiert Choräle und exportiert Bachs Satz und die Fassung(en) des
     ChoraleHarmonizers als MIDI, MusicXML, LilyPond, PDF und MP3.
 
@@ -722,7 +555,8 @@ def write_test_outputs(harmonizer, pairs, output_dir=None, presets=None, infos=N
              BWV-Nummer in der Ausgabe und über den Noten, der Liedtext unter
              dem Sopran und die Wiederholungszeichen im Notenbild. Der Eintrag
              einer eigenen Melodie (melody_input.melody_entry) hat statt der
-             BWV-Nummer eine Zeile 'subtitle' und für den Zufall 'seed_id'.
+             BWV-Nummer eine Zeile 'subtitle', für den Zufall 'seed_id' und
+             unter 'closes' die gewählten Schlussklänge.
     names:   je Choral der Anfang der Dateinamen (Standard: 1, 2, 3, ...)
     seed:    None: ein einziger Zufallsstrom läuft durch alle Fassungen; was
              eine Fassung würfelt, hängt dann von allen Fassungen vor ihr ab.
@@ -735,6 +569,11 @@ def write_test_outputs(harmonizer, pairs, output_dir=None, presets=None, infos=N
              etwas ändern.
     overrides: was der Aufruf an config.py überschrieben hat (--set). Es
              steht in saetze.json, damit die Ausgabe sagt, wie sie entstand.
+    begun:   time.perf_counter() vom Beginn des Programms
+
+    Zuletzt bindet das Programm Töne über den Taktstrich, wie Bach es in der
+    Choralsammlung tut (ties.py, config.TIES_LIKE_BWV); Bachs Satz bekommt seine
+    eigenen Bindungen.
 
     Die Sätze stehen zusätzlich als Token-Folgen in <output_dir>/saetze.json,
     zum Lesen im Sechzehntel-Raster mit Stufen und Regelereignissen:
@@ -743,11 +582,16 @@ def write_test_outputs(harmonizer, pairs, output_dir=None, presets=None, infos=N
     Mit config.EXPORT_ANALYSIS stellt <output_dir>/analyse.txt die Fassungen
     jedes Chorals harmonisch nebeneinander (analysis.py): die Schlüsse der
     Zeilen und die Stufen aller Schläge; die Schlüsse stehen auch in der Ausgabe.
+    Wie lange alles gedauert hat, steht in <output_dir>/zeiten.json, für sich,
+    damit derselbe Aufruf dieselbe saetze.json gibt: {'start': Sekunden bis zum
+    ersten Choral, 'warm': Hat das geladene Modell schon vorher gesetzt?,
+    'chorales': {Name: je Fassung [Satz, Noten und Klang]}}.
     Returns: die Einträge von saetze.json."""
     import json
     from pathlib import Path
 
     from data_prep import chorale_label
+    from run_files import (analysis_rows, export_setting, exported_kinds, version_stem, write_analysis, write_settings)
 
     print(f"\n{'#' * 80}")
     print("TESTMATERIAL")
@@ -759,76 +603,58 @@ def write_test_outputs(harmonizer, pairs, output_dir=None, presets=None, infos=N
     infos = list(infos) if infos else [None] * len(pairs)
     names = list(names) if names else [str(i) for i in range(1, len(pairs) + 1)]
     written, analysis = [], []
-
-    def export(src, setting, name, info, by):
-        """Schreibt eine Fassung; ein Fehler beim Notensatz hält den Lauf nicht auf."""
-        heading = {'title': info['title'], 'composer': f'Satz: {by}', 'text': info.get('text'),
-                   'subtitle': f"BWV {info['bwv']}" if 'bwv' in info else info.get('subtitle'),
-                   'repeats': info.get('repeats')} if info else {}
-        try:
-            export_chorale(src, lower_voices(setting), f'{output_dir}/{name}', **heading)
-        except Exception as e:
-            print(e)
-
-    def analyse(src, versions, name, label, info):
-        """Stellt die Fassungen eines Chorals harmonisch nebeneinander: die
-        Schlüsse der Zeilen in die Ausgabe, alles nach analyse.txt."""
-        try:
-            text = info.get('text') if info else None
-            print('\n'.join(compare_versions(src, versions, text, degrees=False)))
-            analysis.extend([f"{name}  {label or ' '.join(src.split()[:2])}", '',
-                             *compare_versions(src, versions, text), '', ''])
-        except Exception as e:
-            print(e)
+    ready = time.perf_counter()
+    times = {'start': round(ready - (begun or ready), 2), 'warm': getattr(harmonizer, 'warm', False),
+             'chorales': {name: [] for name in names}}
 
     for i, ((src, tgt), info, name) in enumerate(zip(pairs, infos, names), 1):
         label = chorale_label(info)
         print(f"─── BEISPIEL {name}{': ' + label if label else ''} ───")
         print(f"Input:          {src}")
         if tgt is not None:
-            export(src, tgt, f'{name}-Bach', info, 'Johann Sebastian Bach')
+            tgt = bach_with_ties(tgt) if C.TIES_LIKE_BWV else tgt
+            export_setting(src, tgt, f"{output_dir}/{version_stem(name, 'Bach')}", info, 'Johann Sebastian Bach')
 
-        outs, files = [], [f'{name}-Bach'] if tgt is not None else []
+        outs, files = [], [version_stem(name, 'Bach')] if tgt is not None else []
         for preset in preset_list:
-            suffix = ''
             if preset is not None:
                 from style_model import set_preset
                 set_preset(preset)
-                suffix = '-' + preset
                 print(f"  [Preset: {preset}]")
             if seed is not None:
                 number = info.get('riemenschneider', info.get('seed_id', i)) if info else i
                 reseed(setting_seed(seed, number, preset_number(preset)))
-            new_output = harmonizer.transform(src, info.get('repeats') if info else None)
+            before = time.perf_counter()
+            repeats, closes = (info.get('repeats'), info.get('closes')) if info else (None, None)
+            new_output = tie_over(src, harmonizer.transform(src, repeats, closes), repeats)
+            found = time.perf_counter()
             outs.append(new_output)
-            export(src, new_output, f'{name}-ChoraleHarmonizer{suffix}', info,
-                   'ChoraleHarmonizer' + (f' ({preset})' if preset else ''))
-            files.append(f'{name}-ChoraleHarmonizer{suffix}')
+            files.append(version_stem(name, preset))
+            export_setting(src, new_output, f'{output_dir}/{files[-1]}', info,
+                           'ChoraleHarmonizer' + (f' ({preset})' if preset else ''))
+            times['chorales'][name].append([round(found - before, 2), round(time.perf_counter() - found, 2)])
         if C.EXPORT_ANALYSIS:
             versions = [('Bach', tgt)] if tgt is not None else []
-            analyse(src, versions + [(preset or 'ChoraleHarmonizer', out) for preset, out in zip(preset_list, outs)],
-                    name, label, info)
+            versions += [(preset or 'ChoraleHarmonizer', out) for preset, out in zip(preset_list, outs)]
+            closes, rows = analysis_rows(src, versions, info.get('text') if info else None)
+            print('\n'.join(closes))
+            analysis.append((f"{name}  {label or ' '.join(src.split()[:2])}", rows))
         entry = {'index': i, 'name': name, 'src': src, 'bach': tgt, 'outs': outs, 'files': files}
         if info:
             # Was eine eigene Melodie mitbringt, steht in keinem Verzeichnis: Es kommt mit in die Datei.
-            keys = ('title', 'bwv', 'riemenschneider') if 'bwv' in info else ('title', 'subtitle', 'text', 'repeats')
+            keys = ('title', 'bwv', 'riemenschneider') if 'bwv' in info \
+                else ('title', 'subtitle', 'text', 'repeats', 'closes')
             entry.update({key: info[key] for key in keys if key in info})
         written.append(entry)
         print()
 
-    with open(Path(output_dir) / 'saetze.json', 'w', encoding='utf-8') as f:
-        json.dump({'meta': {'model_dir': C.MODEL_DIR, 'data_file': C.RAW_DATA_FILE, 'presets': preset_list,
-                            'seed': seed, 'overrides': overrides or {}},
-                   'chorales': written}, f, ensure_ascii=False, indent=1)
-
+    write_settings(output_dir, {'model_dir': C.MODEL_DIR, 'data_file': C.RAW_DATA_FILE, 'presets': preset_list,
+                                'seed': seed, 'overrides': overrides or {}}, written)
+    (Path(output_dir) / 'zeiten.json').write_text(json.dumps(times, ensure_ascii=False), encoding='utf-8')
     if analysis:
-        from analysis import LEGEND
-        head = [f'Harmonische Analyse der Sätze in diesem Verzeichnis (Modell {C.MODEL_DIR})', '', *LEGEND, '', '']
-        (Path(output_dir) / 'analyse.txt').write_text('\n'.join(head + analysis).rstrip('\n') + '\n', encoding='utf-8')
+        write_analysis(output_dir, analysis, C.MODEL_DIR)
 
-    print(f"ÜBERSICHT (Dateien in {output_dir}/, je Fassung .mid, .mxl"
-          + (', .ly' if C.EXPORT_LILYPOND or C.EXPORT_PDF else '') + (', .pdf' if C.EXPORT_PDF else '')
-          + (', .mp3' if C.EXPORT_MP3 and musescore_binary() else '') + ")")
+    print(f"ÜBERSICHT (Dateien in {output_dir}/, je Fassung {exported_kinds()})")
     for entry in written:
         label = f"{entry['title']} (BWV {entry['bwv']}, Riemenschneider {entry['riemenschneider']})" \
             if 'bwv' in entry else entry['title'] if 'title' in entry else ' '.join(entry['src'].split()[:2])
@@ -836,4 +662,7 @@ def write_test_outputs(harmonizer, pairs, output_dir=None, presets=None, infos=N
         print(f"        {', '.join(entry['files'])}")
     if analysis:
         print(f"  Harmonische Analyse aller Fassungen: {output_dir}/analyse.txt")
+    setting, export = (sum(pair[part] for own in times['chorales'].values() for pair in own) for part in (0, 1))
+    print(f"  Gebraucht: {times['start']:.0f} s bis zum ersten Choral, {setting:.0f} s für die Sätze, "
+          f"{export:.0f} s für ihre Noten und Klänge")
     return written

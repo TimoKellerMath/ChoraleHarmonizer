@@ -1,0 +1,16 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Danket
+# dem Herrn! Wir danken dem Herrn“, Fassung 261636881; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton
+# davor geschlagen.
+#     python chorale_harmonizer.py hymns/songs/danket-dem-herrn.txt --seed 0
+Titel: Danket dem Herrn
+Verfasser: Karl Friedrich Schulz, 1810, Text: Karl Friedrich Wilhelm Herrosee, vor 1810
+Text: Dan- ket dem Herrn! Wir dan- ken dem Herrn! Denn er ist freund- lich, und sei- ne Gü- te wäh- ret e- _ wig- _ lich, sie wäh- ret e- wig- lich, sie wäh- ret e- wig- lich.
+
+4/4 B-:major
+B-3 _ _ _ _ _ _ _ D4 _ _ _ B-3 _ _ _ | F4^ _ _ _ _ _ _ _ _ _ _ _ F4 _ _ _ | B-4 _ _ _ _ _ _ _ C5 _ _ _ C5 _ _ _
+| D5^ _ _ _ _ _ _ _ _ _ _ _ D5 _ _ _ | E-5 _ _ _ _ _ _ _ D5 _ _ _ _ _ _ _
+| D5 _ _ _ _ _ _ _ C5^ _ _ _ C5 _ _ _ | D5 _ _ _ C5 _ _ _ B-4 _ _ _ A4 _ _ _
+| G4 _ _ _ _ _ _ _ C5 _ _ _ _ _ _ _ | C5 _ _ _ B-4 _ _ _ B-4 _ _ _ A4 _ _ _
+| B-4^ _ _ _ D5 _ _ _ D5 _ _ _ D5 _ _ _ | E-5 _ _ _ _ _ _ _ C5 _ _ _ _ _ _ _
+| D5^ _ _ _ B-4 _ _ _ B-4 _ _ _ B-4 _ _ _ | C5 _ _ _ _ _ _ _ A4 _ _ _ _ _ _ _
+| B-4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _

@@ -1,0 +1,12 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel „Alle
+# Jahre wieder“, Fassung 269928115; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor geschlagen.
+#     python chorale_harmonizer.py hymns/songs/alle-jahre-wieder.txt --seed 0
+Titel: Alle Jahre wieder
+Verfasser: Friedrich Silcher, 1842, Text: Wilhelm Hey, 1837
+Text: Al- le Jah- re wie- der kommt das _ Chris- tus- kind auf die Er- de nie- der, _ wo wir _ Men- schen sind.
+
+4/4 D:major
+A4 _ _ _ _ _ B4 _ A4 _ _ _ G4 _ _ _ | F#4 _ _ _ _ _ _ _ E4^ _ _ _ _ _ _ _ | D4 _ _ _ E4 _ F#4 _ G4 _ _ _ F#4 _ _ _
+| E4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ | F#4 _ _ _ A4 _ _ _ B4 _ _ _ A4 _ _ _
+| D5 _ _ _ _ _ _ _ C#5 _ _ _ B4^ _ _ _ | A4 _ _ _ G4 _ F#4 _ G4 _ _ _ A4 _ _ _
+| F#4^ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _

@@ -1,0 +1,20 @@
+# Kirchenlied im Token-Format des Datensatzes (melody_input.py). Quelle: deutschsprachige Wikipedia, Artikel
+# „Wunderschön prächtige“, Fassung 267217006; Lizenz und Bearbeitung: hymns/README.md. Pausen sind zum Ton davor
+# geschlagen.
+#     python chorale_harmonizer.py hymns/songs/wunderschoen-praechtige.txt --seed 0
+Titel: Wunderschön prächtige
+Verfasser: 18. Jahrhundert, Text: Marienlied, 18. Jahrhundert
+Text: Wun- der- schön Präch- ti- ge, Gro- ße und Mäch- ti- ge, lieb- reich hold- se- li- ge, himm- _ li- sche Frau; Gut, Blut und Le- _ _ ben will ich ihr ge- _ _ ben; al- les, ja al- les, Ge- dan- ken und Sinn, geb‘ ich mit Freu- den, Ma- ri- _ a, dir hin!
+Text: Wel- cher ich e- wig- lich kind- lich ver- bin- de mich, ja mich mit Leib und mit See- _ le ver- trau!
+
+3/4 E-:major
+[: E-4 _ _ _ E-4 _ _ _ E-4 _ _ _ | E-4 _ _ _ _ _ F4 _ E-4^ _ _ _ | G4 _ _ _ G4 _ _ _ G4 _ _ _
+| G4 _ _ _ _ _ G#4 _ G4^ _ _ _ | B-4 _ _ _ E-5 _ _ _ B-4 _ _ _
+| B-4 _ _ _ _ _ G#4 _ G4 _ _ _ | F4 _ G4 _ G#4 _ _ _ G4 _ _ _
+| F4^ _ _ _ _ _ _ _ _ _ _ _ :] | B-4 _ _ _ G4 _ _ _ B-4 _ _ _
+| B-4 _ _ _ G#4 _ G4 _ G#4^ _ _ _ | G#4 _ _ _ F4 _ _ _ G#4 _ _ _
+| G#4 _ _ _ G4 _ F4 _ G4^ _ _ _ | E-4 _ _ _ B-3 _ _ _ E-4 _ _ _
+| G4 _ _ _ E-4 _ _ _ G4 _ _ _ | B-4 _ _ _ C5 _ _ _ D5 _ _ _
+| E-5^ _ _ _ _ _ _ _ _ _ _ _ | E-5 _ _ _ D5 _ _ _ C5 _ _ _
+| B-4 _ _ _ _ _ G#4 _ G4 _ _ _ | B-4 _ G#4 _ G4 _ _ _ F4 _ _ _
+| E-4^ _ _ _ _ _ _ _ _ _ _ _
